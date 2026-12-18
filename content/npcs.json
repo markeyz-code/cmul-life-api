@@ -1,0 +1,2095 @@
+[
+  {
+    "id": "triage-nurse",
+    "name": "Nurse Halima Bello",
+    "role": "Triage nurse",
+    "zoneId": "luth-ae",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "focused",
+    "x": 1378,
+    "y": 248,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#8D5524",
+      "outfit": "#0E7490",
+      "accessory": "stethoscope",
+      "hair": "braids",
+      "hairColor": "#1C1512"
+    },
+    "prop": "clipboard",
+    "greeting": "Afternoon. If this is a real emergency, alert staff immediately — do not wait in a queue. In this game, tell me what happened.",
+    "ambientLines": [
+      "Triage first, then queue.",
+      "Please keep the walkway clear.",
+      "If the person changes, tell me immediately."
+    ],
+    "topics": [
+      {
+        "id": "emergency",
+        "label": "What counts as an emergency?",
+        "response": "In real life, severe breathing difficulty, collapse, confusion, severe bleeding or another urgent danger needs immediate staff help. Do not use this game to triage a real person. Alert staff or go to the nearest emergency unit.",
+        "xp": 6,
+        "safety": true
+      },
+      {
+        "id": "triage-order",
+        "label": "Why are some people seen first?",
+        "response": "Emergency teams prioritise by clinical urgency, not simply by who arrived first. This is a sample explanation; real decisions belong to the clinical team.",
+        "xp": 5
+      },
+      {
+        "id": "where-next",
+        "label": "Where do relatives wait?",
+        "response": "Follow the direction of staff. Stay reachable and do not block the treatment area. In this game, the waiting point is just outside triage.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "emergency-doctor",
+    "name": "Dr. Yusuf Adeleke",
+    "role": "Medical officer · A&E",
+    "zoneId": "luth-ae",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "busy",
+    "x": 1470,
+    "y": 248,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#F7F1E3",
+      "accessory": "stethoscope",
+      "hair": "short",
+      "hairColor": "#17110D",
+      "facialHair": "beard"
+    },
+    "prop": "stethoscope",
+    "greeting": "I am in the middle of a fictional emergency assessment. Keep your question short and do not enter restricted areas.",
+    "ambientLines": [
+      "We need the senior review now.",
+      "Please clear the corridor.",
+      "Is the family reachable?"
+    ],
+    "topics": [
+      {
+        "id": "escalate",
+        "label": "Why call a senior?",
+        "response": "In real clinical practice, staff escalate early when a patient is outside their competence or deteriorating. This game rewards calling for help rather than improvising.",
+        "xp": 5,
+        "safety": true
+      },
+      {
+        "id": "privacy",
+        "label": "Can I listen?",
+        "response": "No. Clinical areas and patient information are private. Ask staff where relatives should wait.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-tunde",
+    "name": "Tunde A.",
+    "role": "Fictional patient · A&E",
+    "zoneId": "luth-ae",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "worried",
+    "x": 1515,
+    "y": 330,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#1D4ED8",
+      "accessory": "none",
+      "hair": "fade",
+      "hairColor": "#13100D"
+    },
+    "prop": "folder",
+    "greeting": "My brother is inside. They said they will call us. I am just keeping his folder.",
+    "ambientLines": [
+      "They said triage first.",
+      "I’ve been standing here since morning.",
+      "Abeg, make we stay out of the way."
+    ],
+    "topics": [
+      {
+        "id": "waiting",
+        "label": "What happens while you wait?",
+        "response": "Keep the folder and phone reachable, and tell staff if the person’s condition changes. This is a fictional scene, not real medical advice.",
+        "xp": 4
+      },
+      {
+        "id": "respect",
+        "label": "How are people coping?",
+        "response": "It is a busy space. Staff need the corridor clear; relatives need clear directions. This game is showing a composite fictional scene, not a specific hospital day.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "relative-adaeze",
+    "name": "Adaeze O.",
+    "role": "Fictional relative · A&E",
+    "zoneId": "luth-ae",
+    "scene": "hospital",
+    "kind": "relative",
+    "mood": "calm",
+    "x": 1575,
+    "y": 332,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#C68642",
+      "outfit": "#7C3AED",
+      "accessory": "earrings",
+      "hair": "bun",
+      "hairColor": "#1A120C"
+    },
+    "prop": "handbag",
+    "greeting": "I’m waiting for my aunty. They said only one person can go in at a time.",
+    "ambientLines": [
+      "They will call us.",
+      "Please, no crowding at the door."
+    ],
+    "topics": [
+      {
+        "id": "contact",
+        "label": "What should a relative prepare?",
+        "response": "A phone number, identity details and any known allergies or medicines can help staff — but never invent or share details about someone else in the game. Real hospital processes vary.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "wheelchair-emeka",
+    "name": "Emeka N.",
+    "role": "Fictional patient · wheelchair",
+    "zoneId": "luth-ae",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "in_discomfort",
+    "x": 1395,
+    "y": 350,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#6B4226",
+      "outfit": "#FF5A36",
+      "accessory": "none",
+      "hair": "short",
+      "hairColor": "#14100C"
+    },
+    "prop": "wheelchair",
+    "greeting": "They are taking me for a scan soon. I just need someone to help me keep this folder safe.",
+    "ambientLines": [
+      "Small small movement is better than nothing.",
+      "Abeg, help me hold this folder."
+    ],
+    "topics": [
+      {
+        "id": "access",
+        "label": "How can you support a patient with mobility needs?",
+        "response": "Ask staff before moving a wheelchair, keep the pathway clear and follow their instructions. Do not move clinical equipment yourself.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "opd-nurse",
+    "name": "Nurse Blessing Okafor",
+    "role": "Staff nurse · OPD",
+    "zoneId": "outpatient-clinic",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "friendly",
+    "x": 1940,
+    "y": 255,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#8D5524",
+      "outfit": "#0E7490",
+      "accessory": "stethoscope",
+      "hair": "braids",
+      "hairColor": "#201610"
+    },
+    "prop": "none",
+    "greeting": "Good afternoon. Folder and receipt, please. Then find a seat and listen for the clinic name.",
+    "ambientLines": [
+      "Folder first.",
+      "Please keep your phone reachable.",
+      "The doctor will call you."
+    ],
+    "topics": [
+      {
+        "id": "where-wait",
+        "label": "Where should I wait?",
+        "response": "Wait in the outpatient waiting area, keep your folder and receipt, and ask reception if the clinic is delayed well beyond the expected time. This is a sample route; real clinic flow can differ.",
+        "xp": 5
+      },
+      {
+        "id": "hand-hygiene",
+        "label": "What hygiene should visitors follow?",
+        "response": "Use the hand-hygiene points and follow staff instructions. Keep the walkway clear. This is general orientation, not a clinical protocol.",
+        "xp": 3,
+        "safety": true
+      },
+      {
+        "id": "privacy",
+        "label": "Can I ask about another patient?",
+        "response": "No. Visitors should not ask for another person’s clinical information. Speak to the appropriate clinical team and respect privacy.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "opd-doctor",
+    "name": "Dr. Chiamaka Nwosu",
+    "role": "Medical officer · OPD",
+    "zoneId": "outpatient-clinic",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "focused",
+    "x": 2060,
+    "y": 250,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#F7F1E3",
+      "accessory": "stethoscope",
+      "hair": "afro",
+      "hairColor": "#18110C"
+    },
+    "prop": "none",
+    "greeting": "I’m reviewing the fictional clinic list. Please wait to be called; do not enter another patient’s consultation.",
+    "ambientLines": [
+      "Next folder, please.",
+      "You can ask the nurse if anything is unclear.",
+      "Please respect the privacy screen."
+    ],
+    "topics": [
+      {
+        "id": "consult",
+        "label": "What happens in the consultation?",
+        "response": "The clinician reviews the story, examines as appropriate and discusses a plan with you. This game does not provide real diagnosis or treatment. Ask the clinical team for real care.",
+        "xp": 4
+      },
+      {
+        "id": "questions",
+        "label": "Can I ask questions?",
+        "response": "Yes. Ask staff to explain anything unclear. Bring a written medicine and allergy list. Never change real medicines based on a game.",
+        "xp": 5,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-elderly",
+    "name": "Papa Ojo",
+    "role": "Fictional outpatient",
+    "zoneId": "outpatient-clinic",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "tired",
+    "x": 2000,
+    "y": 340,
+    "ageGroup": "elder",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#A16207",
+      "accessory": "glasses",
+      "hair": "short",
+      "hairColor": "#D8D2C4"
+    },
+    "prop": "folder",
+    "greeting": "I have been here since early morning. I’m just waiting for my name.",
+    "ambientLines": [
+      "My folder is here.",
+      "The chairs are full today.",
+      "I hope they call me soon."
+    ],
+    "topics": [
+      {
+        "id": "wait",
+        "label": "How do people pass the time?",
+        "response": "Patients wait, chat quietly, and listen for their names. The game shows a fictional composite, not a real hospital queue.",
+        "xp": 3
+      },
+      {
+        "id": "help",
+        "label": "What can a visitor do?",
+        "response": "Keep the person company, help with permitted non-clinical tasks and ask staff for directions. Do not interfere with care.",
+        "xp": 3,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "mother-baby",
+    "name": "Mama Nkechi",
+    "role": "Fictional caregiver",
+    "zoneId": "outpatient-clinic",
+    "scene": "hospital",
+    "kind": "relative",
+    "mood": "worried",
+    "x": 2085,
+    "y": 340,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#6B4226",
+      "outfit": "#FFC53D",
+      "accessory": "headwrap",
+      "hair": "covered",
+      "hairColor": "#1B120D",
+      "pattern": "ankara"
+    },
+    "prop": "baby",
+    "greeting": "My baby has been fussy. I’m waiting for the nurse to call us. Please, is this the right clinic?",
+    "ambientLines": [
+      "They said we should wait here.",
+      "I’m keeping her close.",
+      "Abeg, help me watch this folder."
+    ],
+    "topics": [
+      {
+        "id": "caregiver",
+        "label": "What does a caregiver need at the clinic?",
+        "response": "A quiet space, the appointment paper, a folder and clear directions from staff. Ask the nurses before bringing food or giving any medicine. Real instructions come from the clinical team.",
+        "xp": 4,
+        "safety": true
+      },
+      {
+        "id": "privacy2",
+        "label": "Can a caregiver share updates?",
+        "response": "Only through appropriate clinical channels and with the patient’s consent. Do not share clinical details with strangers.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "child-tomi",
+    "name": "Tomi",
+    "role": "Fictional child patient",
+    "zoneId": "outpatient-clinic",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "calm",
+    "x": 2160,
+    "y": 350,
+    "ageGroup": "child",
+    "avatar": {
+      "skin": "#C68642",
+      "outfit": "#D7FF3F",
+      "accessory": "none",
+      "hair": "afro",
+      "hairColor": "#1A110B"
+    },
+    "prop": "none",
+    "greeting": "Mummy said I should sit here and not touch the equipment.",
+    "ambientLines": [
+      "I want to go home.",
+      "Mummy has the folder."
+    ],
+    "topics": [
+      {
+        "id": "child",
+        "label": "How can adults help a child in hospital?",
+        "response": "Keep them close, explain what is happening in simple words and ask staff before giving food or medicine. A child should not wander alone in a clinical area.",
+        "xp": 3,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "student-nurse",
+    "name": "Damilola A.",
+    "role": "Student nurse (fictional)",
+    "zoneId": "outpatient-clinic",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "friendly",
+    "x": 2050,
+    "y": 360,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#8D5524",
+      "outfit": "#BFF0D4",
+      "accessory": "lanyard",
+      "hair": "braids",
+      "hairColor": "#1A120D"
+    },
+    "prop": "clipboard",
+    "greeting": "I’m a student nurse in this fictional simulation. My supervisor checks everything I do.",
+    "ambientLines": [
+      "Please ask the nurse if you need help.",
+      "I am still learning, so I ask my supervisor."
+    ],
+    "topics": [
+      {
+        "id": "learning",
+        "label": "What is it like learning on the ward?",
+        "response": "Students work under supervision and escalate when unsure. Asking for help is a strength, not a failure. This game is not a substitute for supervised clinical training.",
+        "xp": 4
+      },
+      {
+        "id": "directions",
+        "label": "Can you point me to records?",
+        "response": "Follow the corridor to the records counter. On the game map, tap records to set a waypoint. Real signage may differ.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "opd-relative",
+    "name": "Sister Bose",
+    "role": "Fictional caregiver · OPD",
+    "zoneId": "outpatient-clinic",
+    "scene": "hospital",
+    "kind": "relative",
+    "mood": "friendly",
+    "x": 1910,
+    "y": 355,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#2F9E44",
+      "accessory": "earrings",
+      "hair": "braids",
+      "hairColor": "#140F0B"
+    },
+    "prop": "handbag",
+    "greeting": "My mother is inside with the doctor. I’m holding her bag and her folder.",
+    "ambientLines": [
+      "One person is inside.",
+      "They said I should wait here."
+    ],
+    "topics": [
+      {
+        "id": "support",
+        "label": "How can I support a relative?",
+        "response": "Hold their documents, listen, follow staff directions and encourage them to ask the clinical team questions. Do not give medical advice yourself.",
+        "xp": 3,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "records-officer",
+    "name": "Mrs. Fola Adeyemi",
+    "role": "Records officer",
+    "zoneId": "records-registration",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "busy",
+    "x": 1378,
+    "y": 580,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#8D5524",
+      "outfit": "#FFC53D",
+      "accessory": "glasses",
+      "hair": "braids",
+      "hairColor": "#1B120D"
+    },
+    "prop": "folder",
+    "greeting": "Afternoon. New card? Appointment paper, your own ID, and tell me what you need. Join the line marked for the service.",
+    "ambientLines": [
+      "Card first, then the clinic.",
+      "Please don’t block the counter.",
+      "If you’re collecting results, that’s a different line."
+    ],
+    "topics": [
+      {
+        "id": "documents",
+        "label": "What should I bring to records?",
+        "response": "For this fictional example, bring the appointment or referral paper, a valid photo ID, and a written list of medicines and allergies. Real LUTH requirements may differ; ask the records officer.",
+        "xp": 6
+      },
+      {
+        "id": "queue",
+        "label": "Which queue should I join?",
+        "response": "Look for the sign for new-patient registration, results collection or enquiries. If unsure, ask staff before joining. The smallest queue is not always the right one.",
+        "xp": 5
+      },
+      {
+        "id": "receipt",
+        "label": "Why keep the receipt?",
+        "response": "The receipt and folder help the clinic track your visit. Keep them safe. Game Naira amounts are fictional.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "records-runner",
+    "name": "Patrick I.",
+    "role": "Records runner",
+    "zoneId": "records-registration",
+    "scene": "hospital",
+    "kind": "support",
+    "mood": "focused",
+    "x": 1488,
+    "y": 660,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#F59E0B",
+      "accessory": "lanyard",
+      "hair": "short",
+      "hairColor": "#17110D"
+    },
+    "prop": "folder",
+    "greeting": "I’m taking these folders to the clinic. Ask the counter if you need a new card.",
+    "ambientLines": [
+      "Please clear the way.",
+      "Folders to OPD!"
+    ],
+    "topics": [
+      {
+        "id": "where",
+        "label": "Where does my folder go?",
+        "response": "The records team routes it to the clinic. Ask the counter if you are unsure where to wait.",
+        "xp": 2
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-bisi",
+    "name": "Bisi O.",
+    "role": "Fictional patient · records",
+    "zoneId": "records-registration",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "tired",
+    "x": 1355,
+    "y": 678,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#6B4226",
+      "outfit": "#FF5A36",
+      "accessory": "earrings",
+      "hair": "bun",
+      "hairColor": "#15100C"
+    },
+    "prop": "folder",
+    "greeting": "I have been in this line for a while. They said my appointment paper is inside the folder.",
+    "ambientLines": [
+      "I hope this line moves.",
+      "I’m keeping my receipt."
+    ],
+    "topics": [
+      {
+        "id": "queue-wait",
+        "label": "What helps in a long queue?",
+        "response": "Keep your documents ready, listen for instructions and ask staff if the delay is unusual. This is a fictional queue; real waiting times vary.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-ibrahim",
+    "name": "Ibrahim S.",
+    "role": "Fictional patient · records",
+    "zoneId": "records-registration",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "calm",
+    "x": 1408,
+    "y": 678,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#1D4ED8",
+      "accessory": "none",
+      "hair": "fade",
+      "hairColor": "#16100D",
+      "facialHair": "beard"
+    },
+    "prop": "folder",
+    "greeting": "They said I should come back with my old card. I’m waiting to ask the officer.",
+    "ambientLines": [
+      "Old card, new sticker.",
+      "No wahala, we wait."
+    ],
+    "topics": [
+      {
+        "id": "old-card",
+        "label": "What if I already have a card?",
+        "response": "Follow the staff instruction for your service; the game cannot tell you an official policy. Bring the old card or file number if you have it.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-efe",
+    "name": "Efe I.",
+    "role": "Fictional patient · records",
+    "zoneId": "records-registration",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "worried",
+    "x": 1465,
+    "y": 678,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#7C3AED",
+      "accessory": "glasses",
+      "hair": "short",
+      "hairColor": "#120D0A"
+    },
+    "prop": "phone",
+    "greeting": "I came for results but I’m not sure if I’m in the right line.",
+    "ambientLines": [
+      "Is this results collection?",
+      "They said different window."
+    ],
+    "topics": [
+      {
+        "id": "results",
+        "label": "Where are results collected?",
+        "response": "Ask records or the laboratory for the official result-collection point. This sample route does not cover every LUTH process.",
+        "xp": 4
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "cashier-ronke",
+    "name": "Mrs. Ronke Balogun",
+    "role": "Cashier",
+    "zoneId": "cashier",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "focused",
+    "x": 1698,
+    "y": 580,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#C68642",
+      "outfit": "#FFC53D",
+      "accessory": "glasses",
+      "hair": "bun",
+      "hairColor": "#1A120C"
+    },
+    "prop": "folder",
+    "greeting": "Please have your payment slip ready. Check the name and service before you pay.",
+    "ambientLines": [
+      "Next person, please.",
+      "Keep your receipt.",
+      "The game amounts are not real fees."
+    ],
+    "topics": [
+      {
+        "id": "pay",
+        "label": "How should I pay?",
+        "response": "Check your name, the service and the fictional amount, then keep the receipt. Real LUTH fees and processes must be confirmed at the official cashier.",
+        "xp": 6,
+        "safety": true
+      },
+      {
+        "id": "wrong",
+        "label": "What if the name is wrong?",
+        "response": "Do not pay a slip with the wrong details. Ask the issuing desk or cashier to correct it through the official process.",
+        "xp": 5,
+        "safety": true
+      },
+      {
+        "id": "change",
+        "label": "Why is the queue slow?",
+        "response": "Cashiers check details and documentation; the game simulates that care. This is not a claim about a real LUTH queue.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-sade",
+    "name": "Sade A.",
+    "role": "Fictional patient · cashier",
+    "zoneId": "cashier",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "tired",
+    "x": 1677,
+    "y": 678,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#2F9E44",
+      "accessory": "earrings",
+      "hair": "braids",
+      "hairColor": "#17110D"
+    },
+    "prop": "handbag",
+    "greeting": "I’m keeping my receipt inside my folder. They said I need it at the clinic.",
+    "ambientLines": [
+      "They said pay first.",
+      "I’m counting the change."
+    ],
+    "topics": [
+      {
+        "id": "receipt2",
+        "label": "Why keep receipts?",
+        "response": "Receipts can be needed at the clinic or pharmacy. Keep them with the folder. Real requirements may differ.",
+        "xp": 2
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-tayo",
+    "name": "Tayo O.",
+    "role": "Fictional patient · cashier",
+    "zoneId": "cashier",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "calm",
+    "x": 1740,
+    "y": 678,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#FF5A36",
+      "accessory": "cap",
+      "hair": "short",
+      "hairColor": "#14100C"
+    },
+    "prop": "folder",
+    "greeting": "My sister is holding my card outside. I’m paying for the sample lab request.",
+    "ambientLines": [
+      "Make I confirm the name first.",
+      "This line is moving small small."
+    ],
+    "topics": [
+      {
+        "id": "ask-price",
+        "label": "Does the game show real prices?",
+        "response": "No. Game Naira is fictional. Never use in-game amounts to plan real hospital payments. Ask official LUTH staff.",
+        "xp": 5,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "lab-scientist",
+    "name": "Mr. Sani Mohammed",
+    "role": "Laboratory scientist",
+    "zoneId": "main-lab",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "focused",
+    "x": 1965,
+    "y": 585,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#14B8A6",
+      "accessory": "glasses",
+      "hair": "fade",
+      "hairColor": "#16100D",
+      "facialHair": "beard"
+    },
+    "prop": "clipboard",
+    "greeting": "Please present the request and confirm your identity before sample collection. Ask us how and when results are collected.",
+    "ambientLines": [
+      "Request form, please.",
+      "Confirm your name for me.",
+      "Ask how results are collected before you leave."
+    ],
+    "topics": [
+      {
+        "id": "lab-request",
+        "label": "What should I check before a lab test?",
+        "response": "Confirm your identity, the test requested, any preparation instructions from the clinician, and where results will be collected. Real preparation instructions must come from your clinician.",
+        "xp": 6,
+        "safety": true
+      },
+      {
+        "id": "results",
+        "label": "How do results work?",
+        "response": "Follow the laboratory’s official process. This game cannot interpret a real result; take it back to the requesting clinical team.",
+        "xp": 5,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "lab-assistant",
+    "name": "Ngozi E.",
+    "role": "Laboratory assistant (fictional)",
+    "zoneId": "main-lab",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "friendly",
+    "x": 2150,
+    "y": 585,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#6B4226",
+      "outfit": "#BFF0D4",
+      "accessory": "lanyard",
+      "hair": "braids",
+      "hairColor": "#1B120D"
+    },
+    "prop": "folder",
+    "greeting": "I’m labelling sample racks. Please keep the request form visible.",
+    "ambientLines": [
+      "Rack three is ready.",
+      "Please don’t enter the bench area."
+    ],
+    "topics": [
+      {
+        "id": "identity",
+        "label": "Why does identity checking matter?",
+        "response": "Samples must be matched to the right person. Confirm your identifiers and speak up if anything is wrong.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-uche",
+    "name": "Uche K.",
+    "role": "Fictional patient · laboratory",
+    "zoneId": "main-lab",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "calm",
+    "x": 2055,
+    "y": 678,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#1D4ED8",
+      "accessory": "none",
+      "hair": "afro",
+      "hairColor": "#14100C"
+    },
+    "prop": "folder",
+    "greeting": "They took the sample. I’m waiting for instructions on how to collect the result.",
+    "ambientLines": [
+      "I’m keeping this small paper.",
+      "They said come back later."
+    ],
+    "topics": [
+      {
+        "id": "results-when",
+        "label": "What should I ask after a test?",
+        "response": "Ask how, where and when the result will be collected, and whether you need to return to the clinic. Confirm with the official laboratory or clinical team.",
+        "xp": 4
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "radiographer",
+    "name": "Ms. Eno Usen",
+    "role": "Radiographer",
+    "zoneId": "radiology",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "focused",
+    "x": 1368,
+    "y": 835,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#0EA5E9",
+      "accessory": "lanyard",
+      "hair": "bun",
+      "hairColor": "#1B120D"
+    },
+    "prop": "clipboard",
+    "greeting": "For the sample imaging room, confirm your identity and the request before you enter. Tell staff if you are unsure about anything.",
+    "ambientLines": [
+      "Please wait outside until called.",
+      "No phones in the imaging room.",
+      "Ask staff before bringing a relative inside."
+    ],
+    "topics": [
+      {
+        "id": "imaging",
+        "label": "How should I prepare for imaging?",
+        "response": "Follow the official instructions given by your clinician and imaging staff. The game does not provide real preparation or safety instructions.",
+        "xp": 5,
+        "safety": true
+      },
+      {
+        "id": "relative",
+        "label": "Can a relative come in?",
+        "response": "Only if staff allow it. Follow local radiation-safety and privacy rules; ask the radiographer.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-kunle",
+    "name": "Kunle F.",
+    "role": "Fictional patient · imaging",
+    "zoneId": "radiology",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "worried",
+    "x": 1460,
+    "y": 920,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#F59E0B",
+      "accessory": "none",
+      "hair": "short",
+      "hairColor": "#15100C"
+    },
+    "prop": "folder",
+    "greeting": "They said I should wait for the radiographer. I’m keeping my request form.",
+    "ambientLines": [
+      "I have never done this before.",
+      "They said no metal."
+    ],
+    "topics": [
+      {
+        "id": "unknown",
+        "label": "What if I don’t understand a test?",
+        "response": "Ask the clinical or imaging staff to explain. Do not rely on a game for real test preparation or results.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "pharmacist",
+    "name": "Pharm. Tunde Ajayi",
+    "role": "Pharmacist",
+    "zoneId": "pharmacy",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "focused",
+    "x": 1698,
+    "y": 835,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#8D5524",
+      "outfit": "#2F9E44",
+      "accessory": "glasses",
+      "hair": "fade",
+      "hairColor": "#19110C"
+    },
+    "prop": "clipboard",
+    "greeting": "Please confirm your name and let me explain the label. Ask me about anything that is unclear.",
+    "ambientLines": [
+      "Name on the packet, please.",
+      "Ask me how to take it.",
+      "This game does not give real doses."
+    ],
+    "topics": [
+      {
+        "id": "label",
+        "label": "How should I check a medicine label?",
+        "response": "Confirm your name, the medicine, the instruction and any warning with the pharmacist. Ask questions before leaving the window. Real dosing and changes must come from your clinician or pharmacist.",
+        "xp": 6,
+        "safety": true
+      },
+      {
+        "id": "friend",
+        "label": "Can I share medicine with someone else?",
+        "response": "No. Never share prescription medicine or use someone else’s dose. This game cannot advise on real treatment.",
+        "xp": 6,
+        "safety": true
+      },
+      {
+        "id": "missing",
+        "label": "What if something is missing?",
+        "response": "Speak to the pharmacist or the prescribing team through the official process. Keep your receipt and folder.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "pharmacy-attendant",
+    "name": "Ijeoma N.",
+    "role": "Pharmacy attendant (fictional)",
+    "zoneId": "pharmacy",
+    "scene": "hospital",
+    "kind": "support",
+    "mood": "friendly",
+    "x": 1815,
+    "y": 835,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#BFF0D4",
+      "accessory": "lanyard",
+      "hair": "braids",
+      "hairColor": "#17110D"
+    },
+    "prop": "folder",
+    "greeting": "Take a seat if you are waiting for a prescription. The pharmacist will call your name.",
+    "ambientLines": [
+      "Keep your receipt.",
+      "Please don’t crowd the window."
+    ],
+    "topics": [
+      {
+        "id": "wait-pharm",
+        "label": "How do I collect a prescription?",
+        "response": "Present the required documents and listen for your name. Confirm the instructions with the pharmacist. Real processes may differ.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-chika",
+    "name": "Chika M.",
+    "role": "Fictional patient · pharmacy",
+    "zoneId": "pharmacy",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "tired",
+    "x": 1758,
+    "y": 920,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#6B4226",
+      "outfit": "#FF5A36",
+      "accessory": "headwrap",
+      "hair": "covered",
+      "hairColor": "#19110C"
+    },
+    "prop": "handbag",
+    "greeting": "I’m waiting for my medicine. I want to ask the pharmacist one question before I go.",
+    "ambientLines": [
+      "They said my name will be called.",
+      "I’m keeping the small bag."
+    ],
+    "topics": [
+      {
+        "id": "questions2",
+        "label": "What should I ask at the pharmacy?",
+        "response": "Ask the pharmacist to explain the label and what to do if something worries you. Do not rely on this game for real medicine instructions.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "matron-grace",
+    "name": "Matron Grace Eze",
+    "role": "Ward matron",
+    "zoneId": "wards",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "focused",
+    "x": 1978,
+    "y": 835,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#F7F1E3",
+      "accessory": "stethoscope",
+      "hair": "braids",
+      "hairColor": "#1C140F"
+    },
+    "prop": "none",
+    "greeting": "Please report at the nurses’ station before going to any bedside. Visiting rules are there to protect patients.",
+    "ambientLines": [
+      "Ward round is in progress.",
+      "Quiet voices, please.",
+      "Hand hygiene before entering."
+    ],
+    "topics": [
+      {
+        "id": "visiting",
+        "label": "What are the visiting rules?",
+        "response": "Report at the nurses’ station, follow hand-hygiene instructions, keep noise down, respect privacy and leave when visiting time ends. Real LUTH rules must be confirmed with staff.",
+        "xp": 6,
+        "safety": true
+      },
+      {
+        "id": "food",
+        "label": "Can I bring food?",
+        "response": "Ask ward staff whether food or drink is allowed and whether there are dietary restrictions. Do not bring medicines from informal sellers.",
+        "xp": 5,
+        "safety": true
+      },
+      {
+        "id": "privacy-ward",
+        "label": "Why can’t I wander around?",
+        "response": "Wards have privacy, infection-control and safety rules. Only visit the person you came for and follow staff direction.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "consultant-adewale",
+    "name": "Dr. Adewale Ogun",
+    "role": "Consultant · fictional ward",
+    "zoneId": "wards",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "busy",
+    "x": 2065,
+    "y": 835,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#F7F1E3",
+      "accessory": "stethoscope",
+      "hair": "fade",
+      "hairColor": "#1B120D"
+    },
+    "prop": "clipboard",
+    "greeting": "I’m on a fictional ward round. Please wait for the team and keep questions for the appropriate moment.",
+    "ambientLines": [
+      "Let’s review the observations.",
+      "Please involve the patient in the plan.",
+      "We escalate to the senior team."
+    ],
+    "topics": [
+      {
+        "id": "ward-round",
+        "label": "What happens on a ward round?",
+        "response": "The team reviews notes, results and the plan, then speaks with the patient. Privacy and clear communication are part of safe care. This game is not clinical training.",
+        "xp": 4
+      },
+      {
+        "id": "family",
+        "label": "How can families get updates?",
+        "response": "Use the agreed clinical channel; staff cannot discuss a patient’s clinical information with anyone who is not authorised. Real processes vary.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "nurse-ebele",
+    "name": "Nurse Ebele Umeh",
+    "role": "Staff nurse · wards",
+    "zoneId": "wards",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "friendly",
+    "x": 2140,
+    "y": 835,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#6B4226",
+      "outfit": "#0E7490",
+      "accessory": "stethoscope",
+      "hair": "bun",
+      "hairColor": "#1B120D"
+    },
+    "prop": "clipboard",
+    "greeting": "The nurses’ station is here. Tell me who you came to see and I’ll tell you whether it is okay to enter.",
+    "ambientLines": [
+      "Keep the corridor clear.",
+      "Please use the hand gel.",
+      "One visitor at a time, please."
+    ],
+    "topics": [
+      {
+        "id": "find-ward",
+        "label": "How do I find the right ward?",
+        "response": "Ask the information desk for the ward location and visiting rules. Report to the nurses’ station before entering. Ward names in this game are sample labels.",
+        "xp": 5
+      },
+      {
+        "id": "handover",
+        "label": "What is a handover?",
+        "response": "The team gives a structured update so the next shift knows what matters. In this game you can practise SBAR in practitioner shifts.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "relative-sikemi",
+    "name": "Mama Sikemi",
+    "role": "Fictional caregiver · wards",
+    "zoneId": "wards",
+    "scene": "hospital",
+    "kind": "relative",
+    "mood": "calm",
+    "x": 2025,
+    "y": 915,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#FFC53D",
+      "accessory": "headwrap",
+      "hair": "covered",
+      "hairColor": "#1A120C",
+      "pattern": "ankara"
+    },
+    "prop": "handbag",
+    "greeting": "I’m here for my daughter. They said I should wait outside while the nurses help her.",
+    "ambientLines": [
+      "I brought water, but I asked first.",
+      "They said only one visitor at a time."
+    ],
+    "topics": [
+      {
+        "id": "relative-support",
+        "label": "What does respectful visiting look like?",
+        "response": "Keep the space calm, follow ward rules, do not touch equipment and ask staff before bringing food or items. Encourage the patient to ask the clinical team questions.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-bola",
+    "name": "Mama Bola",
+    "role": "Fictional inpatient",
+    "zoneId": "wards",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "tired",
+    "x": 2150,
+    "y": 915,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#6B4226",
+      "outfit": "#F7F1E3",
+      "accessory": "earrings",
+      "hair": "bun",
+      "hairColor": "#17100C"
+    },
+    "prop": "folder",
+    "greeting": "I’m resting. The nurses have been checking on me. Please keep your voice low.",
+    "ambientLines": [
+      "I’m waiting for the doctor.",
+      "The curtain should stay closed."
+    ],
+    "topics": [
+      {
+        "id": "rest",
+        "label": "Why is rest important?",
+        "response": "Rest supports recovery, and privacy helps patients feel safe. In a real ward, follow staff guidance and keep noise down.",
+        "xp": 3
+      },
+      {
+        "id": "ask-team",
+        "label": "What should I ask the team?",
+        "response": "Ask the clinical team about your care and next steps. A game character cannot give real medical advice or results.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "porter-musa",
+    "name": "Musa Danjuma",
+    "role": "Porter",
+    "zoneId": "outpatient-clinic",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "friendly",
+    "x": 2060,
+    "y": 430,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#1D4ED8",
+      "accessory": "cap",
+      "hair": "fade",
+      "hairColor": "#19110C",
+      "facialHair": "beard"
+    },
+    "prop": "clipboard",
+    "greeting": "OPD is through that entrance. Records is to your left, cashier further down. Ask if you’re lost.",
+    "ambientLines": [
+      "Mind the trolley.",
+      "OPD is this way.",
+      "Abeg, keep the corridor clear."
+    ],
+    "topics": [
+      {
+        "id": "directions",
+        "label": "Where are records and the pharmacy?",
+        "response": "Records is beside the outpatient wing; cashier and pharmacy are along the clinical corridor. In the game, tap the room to route there. Real LUTH signage may differ.",
+        "xp": 5
+      },
+      {
+        "id": "help",
+        "label": "What if I am lost?",
+        "response": "Ask staff or security. Do not wander into restricted areas. In a real hospital, official signs and staff instructions overrule this game.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "cleaner-risi",
+    "name": "Mama Risi",
+    "role": "Cleaner",
+    "zoneId": "records-registration",
+    "scene": "hospital",
+    "kind": "support",
+    "mood": "busy",
+    "x": 1608,
+    "y": 520,
+    "ageGroup": "elder",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#BFF0D4",
+      "accessory": "headwrap",
+      "hair": "covered",
+      "hairColor": "#16100D"
+    },
+    "prop": "mop",
+    "greeting": "Please let me pass. The floor is wet near the corridor.",
+    "ambientLines": [
+      "Mind your step.",
+      "No blocking the corridor, abeg."
+    ],
+    "topics": [
+      {
+        "id": "hygiene",
+        "label": "How can visitors help keep the hospital clean?",
+        "response": "Use bins, follow hand-hygiene points, keep walkways clear and report spills to staff. These are general respectful behaviours, not a clinical protocol.",
+        "xp": 3,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "security-luth",
+    "name": "Mr. Kunle Adeyemi",
+    "role": "Security · LUTH side",
+    "zoneId": "luth-entrance",
+    "scene": "hospital",
+    "kind": "staff",
+    "mood": "focused",
+    "x": 2000,
+    "y": 1230,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#F7F1E3",
+      "accessory": "cap",
+      "hair": "short",
+      "hairColor": "#15100C",
+      "facialHair": "beard"
+    },
+    "prop": "security-radio",
+    "greeting": "Evening. Main entrance is behind me. If there is an emergency, alert staff immediately.",
+    "ambientLines": [
+      "Keep the gate clear.",
+      "Ask the information desk for directions."
+    ],
+    "topics": [
+      {
+        "id": "security-help",
+        "label": "What should I do if I feel unsafe?",
+        "response": "Alert security or staff. In a real emergency, do not wait for a game. Use official emergency help.",
+        "xp": 5,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "patient-wheelchair-2",
+    "name": "Ayo T.",
+    "role": "Fictional patient · wheelchair",
+    "zoneId": "luth-entrance",
+    "scene": "hospital",
+    "kind": "patient",
+    "mood": "calm",
+    "x": 1980,
+    "y": 1250,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#FF5A36",
+      "accessory": "none",
+      "hair": "short",
+      "hairColor": "#14100C"
+    },
+    "prop": "wheelchair",
+    "greeting": "My brother is pushing me to the outpatient clinic. We are looking for the ramp.",
+    "ambientLines": [
+      "Small ramp, this side.",
+      "Thank you, sir."
+    ],
+    "topics": [
+      {
+        "id": "mobility",
+        "label": "What can help with hospital access?",
+        "response": "Ask staff for step-free routes or assistance. Never move a wheelchair on stairs. Real access points must be checked at the facility.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "security-gate",
+    "name": "Mr. Kunle B.",
+    "role": "Security · main gate",
+    "zoneId": "main-gate",
+    "scene": "campus",
+    "kind": "staff",
+    "mood": "focused",
+    "x": 1110,
+    "y": 1300,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#F7F1E3",
+      "accessory": "cap",
+      "hair": "short",
+      "hairColor": "#16100D",
+      "facialHair": "beard"
+    },
+    "prop": "security-radio",
+    "greeting": "Welcome. Keep your ID handy and ask the information desk if you’re not sure where to go.",
+    "ambientLines": [
+      "Morning.",
+      "Move small, make we no block the gate.",
+      "Information desk is inside."
+    ],
+    "topics": [
+      {
+        "id": "gate",
+        "label": "Where do I start?",
+        "response": "Ask at the information desk if you are unsure. For hospital visits, ask for the records/OPD route. This map is sample data, not official wayfinding.",
+        "xp": 4
+      },
+      {
+        "id": "emergency-gate",
+        "label": "What if there is an emergency?",
+        "response": "Alert security or emergency staff immediately; do not wait in a queue. In real life, go to the nearest emergency unit.",
+        "xp": 5,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "keke-sikiru",
+    "name": "Sikiru K.",
+    "role": "Keke driver",
+    "zoneId": "transport-park",
+    "scene": "campus",
+    "kind": "vendor",
+    "mood": "friendly",
+    "x": 560,
+    "y": 1505,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#FFC53D",
+      "accessory": "cap",
+      "hair": "fade",
+      "hairColor": "#19110C"
+    },
+    "prop": "none",
+    "greeting": "Oga, where you dey go? This one na fictional keke, no real fare. Take your time.",
+    "ambientLines": [
+      "Campus gate? Enter.",
+      "No real money here, o."
+    ],
+    "topics": [
+      {
+        "id": "transport",
+        "label": "How does transport work in the game?",
+        "response": "The game has a fictional transport fare action to practise budgeting. It does not reflect real keke fares or routes.",
+        "xp": 4,
+        "safety": true
+      },
+      {
+        "id": "directions-campus",
+        "label": "Where is the hospital?",
+        "response": "Follow the central road toward the hospital side. Tap a hospital building in the game to set a waypoint. Real directions must come from staff and signs.",
+        "xp": 4
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "food-vendor",
+    "name": "Iya Tope",
+    "role": "Food vendor",
+    "zoneId": "food-stalls",
+    "scene": "campus",
+    "kind": "vendor",
+    "mood": "cheerful",
+    "x": 800,
+    "y": 1510,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#6B4226",
+      "outfit": "#FF5A36",
+      "accessory": "headwrap",
+      "hair": "covered",
+      "hairColor": "#1B120D",
+      "pattern": "ankara"
+    },
+    "prop": "tray",
+    "greeting": "Hot jollof, plantain, water. All prices na Game Naira — no real money. You dey hungry?",
+    "ambientLines": [
+      "Food dey hot.",
+      "Water dey cold.",
+      "No real cash, o."
+    ],
+    "topics": [
+      {
+        "id": "food",
+        "label": "What can I buy?",
+        "response": "In the game, a meal costs fictional Game Naira and restores hunger. Real food prices and choices are different; this is just budgeting practice.",
+        "xp": 3
+      },
+      {
+        "id": "ward-food",
+        "label": "Can I bring food to a patient?",
+        "response": "Ask ward staff first. Some patients have dietary restrictions. The game cannot give real dietary advice.",
+        "xp": 4,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "student-ayo",
+    "name": "Ayo O.",
+    "role": "Student · fictional campus character",
+    "zoneId": "main-gate",
+    "scene": "campus",
+    "kind": "student",
+    "mood": "friendly",
+    "x": 1250,
+    "y": 1395,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#0B3D2E",
+      "accessory": "lanyard",
+      "hair": "afro",
+      "hairColor": "#15100C"
+    },
+    "prop": "handbag",
+    "greeting": "You’re new? I’m also trying to find the OPD. My aunt said records is inside.",
+    "ambientLines": [
+      "The map is confusing at first.",
+      "Let’s ask the info desk."
+    ],
+    "topics": [
+      {
+        "id": "student-help",
+        "label": "How do you learn the campus?",
+        "response": "Walk the route once, ask staff, and keep the guide. The game rewards asking and checking rather than guessing.",
+        "xp": 3
+      },
+      {
+        "id": "study",
+        "label": "Where is the library?",
+        "response": "Follow the academic walk toward the library. The game route will take you there. Real campus directions may differ.",
+        "xp": 2
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "lecturer-bankole",
+    "name": "Prof. Bankole",
+    "role": "Lecturer · fictional",
+    "zoneId": "lecture-theatre-1",
+    "scene": "campus",
+    "kind": "staff",
+    "mood": "focused",
+    "x": 320,
+    "y": 300,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#1D4ED8",
+      "accessory": "glasses",
+      "hair": "fade",
+      "hairColor": "#D8D2C4"
+    },
+    "prop": "clipboard",
+    "greeting": "Class starts on the hour. Phones away, questions at the end — and verify the timetable officially.",
+    "ambientLines": [
+      "Let’s review the learning objectives.",
+      "Ask questions.",
+      "This is sample teaching content."
+    ],
+    "topics": [
+      {
+        "id": "lecture",
+        "label": "Where is my class?",
+        "response": "Check the timetable, confirm the venue and give yourself travel time. This game’s timetable is sample data; verify official CMUL information.",
+        "xp": 4
+      },
+      {
+        "id": "study-tip",
+        "label": "How should I study?",
+        "response": "Use active recall, short practice quizzes and spaced review. Rest matters too. This is general learning advice, not a guarantee of exam performance.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "course-rep-zainab",
+    "name": "Zainab O.",
+    "role": "Course representative · fictional",
+    "zoneId": "cmul-library",
+    "scene": "campus",
+    "kind": "student",
+    "mood": "friendly",
+    "x": 340,
+    "y": 900,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#8D5524",
+      "outfit": "#D7FF3F",
+      "accessory": "headscarf",
+      "hair": "covered",
+      "hairColor": "#1A120C"
+    },
+    "prop": "folder",
+    "greeting": "The study room is free. We’re doing anatomy recall at four. Bring your questions, not just your notes.",
+    "ambientLines": [
+      "Active recall beats rereading.",
+      "Join the study group."
+    ],
+    "topics": [
+      {
+        "id": "study-group",
+        "label": "How do study groups work?",
+        "response": "Join a group in Social, agree a meeting zone and share questions respectfully. This game’s groups are player-run, not official study support.",
+        "xp": 3
+      },
+      {
+        "id": "library",
+        "label": "Where is the library?",
+        "response": "Follow the academic walk. The game map shows the sample library zone. Real library rules and hours must be checked with the university.",
+        "xp": 3
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "hostel-porter-chidi",
+    "name": "Chidi M.",
+    "role": "Hostel porter · fictional",
+    "zoneId": "student-hostel",
+    "scene": "campus",
+    "kind": "support",
+    "mood": "calm",
+    "x": 690,
+    "y": 930,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#A16207",
+      "accessory": "cap",
+      "hair": "short",
+      "hairColor": "#16100D"
+    },
+    "prop": "phone",
+    "greeting": "Hostel is quiet now. If you need rest, go in and rest properly. No noise, abeg.",
+    "ambientLines": [
+      "Lights out is a game rule, not a real hostel rule.",
+      "Rest well."
+    ],
+    "topics": [
+      {
+        "id": "hostel",
+        "label": "Can I rest here?",
+        "response": "Rest restores energy and reduces stress in the game. Real hostel access and rules must be checked with CMUL.",
+        "xp": 4
+      },
+      {
+        "id": "quiet",
+        "label": "Why is quiet important?",
+        "response": "Shared spaces need respect. Keep noise low and follow the hostel’s actual rules.",
+        "xp": 2
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "cafeteria-ekaete",
+    "name": "Mama Ekaete",
+    "role": "Cafeteria vendor · fictional",
+    "zoneId": "cafeteria",
+    "scene": "campus",
+    "kind": "vendor",
+    "mood": "cheerful",
+    "x": 980,
+    "y": 915,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#6B4226",
+      "outfit": "#FFC53D",
+      "accessory": "headwrap",
+      "hair": "covered",
+      "hairColor": "#1B120D",
+      "pattern": "ankara"
+    },
+    "prop": "tray",
+    "greeting": "Rice, beans, plantain. Eat well before you enter that library. All na game money.",
+    "ambientLines": [
+      "Balance your plate.",
+      "Water is over there."
+    ],
+    "topics": [
+      {
+        "id": "budget",
+        "label": "How do I budget food?",
+        "response": "Compare the fictional meal cost with your other expenses. Cheap meals and free study sessions are valid choices.",
+        "xp": 3
+      },
+      {
+        "id": "balance",
+        "label": "What is a healthy study day?",
+        "response": "Eat, rest, move and take breaks. The game rewards balance. Real health concerns should be discussed with a qualified professional.",
+        "xp": 3,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "union-rep-amaka",
+    "name": "Amaka U.",
+    "role": "Student union rep · fictional",
+    "zoneId": "student-union",
+    "scene": "campus",
+    "kind": "student",
+    "mood": "friendly",
+    "x": 650,
+    "y": 1120,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#5C3317",
+      "outfit": "#FF5A36",
+      "accessory": "earrings",
+      "hair": "braids",
+      "hairColor": "#18110C"
+    },
+    "prop": "phone",
+    "greeting": "Welcome to the union hub. Quests and events are on the board — no real money, just game XP.",
+    "ambientLines": [
+      "New here? Start with a wayfinding journey.",
+      "The leaderboard resets weekly."
+    ],
+    "topics": [
+      {
+        "id": "events",
+        "label": "What is happening on campus?",
+        "response": "Check the seasonal events and quests in-game. Events are sample content and do not represent real campus activities.",
+        "xp": 2
+      },
+      {
+        "id": "social",
+        "label": "How do I meet people?",
+        "response": "Open Campus social, add a friend, join a study group or chat in the campus channel. Never share real patient data.",
+        "xp": 3,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "student-bola",
+    "name": "Bola A.",
+    "role": "Student · fictional",
+    "zoneId": "main-gate",
+    "scene": "campus",
+    "kind": "student",
+    "mood": "cheerful",
+    "x": 1020,
+    "y": 1360,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#8D5524",
+      "outfit": "#7C3AED",
+      "accessory": "earrings",
+      "hair": "braids",
+      "hairColor": "#1A120C",
+      "pattern": "ankara"
+    },
+    "prop": "phone",
+    "greeting": "I’m waiting for my friend. Are you new? The info desk is over there.",
+    "ambientLines": [
+      "I think the map is upside down.",
+      "Let’s ask somebody."
+    ],
+    "topics": [
+      {
+        "id": "first-day",
+        "label": "What should a new student do first?",
+        "response": "Check the timetable, walk your route once, and ask at the information desk if you are unsure. Student desk unlocks your classes and quizzes.",
+        "xp": 3
+      },
+      {
+        "id": "friend",
+        "label": "Where do people hang out?",
+        "response": "The cafeteria, union hub and library are good places to meet people. The game’s Social page has study groups and friends.",
+        "xp": 2
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "student-ifeanyi",
+    "name": "Ifeanyi K.",
+    "role": "Student · fictional",
+    "zoneId": "main-gate",
+    "scene": "campus",
+    "kind": "student",
+    "mood": "focused",
+    "x": 1315,
+    "y": 1415,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#3B2219",
+      "outfit": "#0B3D2E",
+      "accessory": "lanyard",
+      "hair": "short",
+      "hairColor": "#14100C"
+    },
+    "prop": "folder",
+    "greeting": "I’m rushing to a practical. If you’re going to the hospital, follow the signs and ask the porter.",
+    "ambientLines": [
+      "I’m late for anatomy.",
+      "Which way is the lab?"
+    ],
+    "topics": [
+      {
+        "id": "route",
+        "label": "How do I find the hospital?",
+        "response": "Use the hospital route on the map. Real direction comes from signs and staff; this game’s map is sample data.",
+        "xp": 3
+      },
+      {
+        "id": "balance",
+        "label": "Do students have time to rest?",
+        "response": "Build rest into the day. The game penalises low energy and high stress for a reason.",
+        "xp": 2
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "water-seller",
+    "name": "Mama Shade",
+    "role": "Water seller · fictional",
+    "zoneId": "food-stalls",
+    "scene": "campus",
+    "kind": "vendor",
+    "mood": "cheerful",
+    "x": 860,
+    "y": 1355,
+    "ageGroup": "adult",
+    "avatar": {
+      "skin": "#6B4226",
+      "outfit": "#FFC53D",
+      "accessory": "headwrap",
+      "hair": "covered",
+      "hairColor": "#1B120D"
+    },
+    "prop": "tray",
+    "greeting": "Cold water, sachet water. Game Naira only, no real money. You look like you need a break.",
+    "ambientLines": [
+      "Cold water!",
+      "Small change, small change."
+    ],
+    "topics": [
+      {
+        "id": "water",
+        "label": "Why does hydration matter?",
+        "response": "In the game, food and rest restore needs. For real health or hydration advice, speak to a qualified professional; this game is not medical advice.",
+        "xp": 3,
+        "safety": true
+      },
+      {
+        "id": "budget2",
+        "label": "How do I save money?",
+        "response": "Compare small repeated purchases with meals and transport. The game gives you a simple budget to practise.",
+        "xp": 2
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  },
+  {
+    "id": "campus-guide-yemi",
+    "name": "Yemi O.",
+    "role": "Campus guide · fictional",
+    "zoneId": "main-gate",
+    "scene": "campus",
+    "kind": "support",
+    "mood": "friendly",
+    "x": 1215,
+    "y": 1260,
+    "ageGroup": "young",
+    "avatar": {
+      "skin": "#C68642",
+      "outfit": "#4FA3C7",
+      "accessory": "cap",
+      "hair": "short",
+      "hairColor": "#16100D"
+    },
+    "prop": "clipboard",
+    "greeting": "Welcome. I’m a fictional campus guide. Tell me what you’re looking for and I’ll point you to a sample route.",
+    "ambientLines": [
+      "Need directions?",
+      "The hospital is that way."
+    ],
+    "topics": [
+      {
+        "id": "start",
+        "label": "Where do I start?",
+        "response": "Try the information desk, set a waypoint, then talk to people when you arrive. Tap blue-green campus people to open a conversation.",
+        "xp": 4
+      },
+      {
+        "id": "emergency2",
+        "label": "What if someone collapses?",
+        "response": "Alert staff immediately and call for emergency help. Do not rely on a game for a real emergency.",
+        "xp": 5,
+        "safety": true
+      }
+    ],
+    "fictional": true,
+    "sampleData": true,
+    "verifyFlag": "Fictional sample character for the CMUL Life educational world. Not a real patient, relative or member of staff. No real patient data."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "season-orientation",
+    "title": "Orientation Week",
+    "description": "New faces, new map. Wayfinding journeys award bonus visibility and orientation quests.",
+    "startsAt": "2026-01-01T00:00:00.000Z",
+    "endsAt": "2027-12-31T23:59:59.000Z",
+    "accent": "#D7FF3F",
+    "active": true,
+    "sampleData": true
+  },
+  {
+    "id": "season-exam",
+    "title": "Exam Season",
+    "description": "Stress climbs faster. Rest and study balance matter. Mock exams unlock carryover practice.",
+    "startsAt": "2026-01-01T00:00:00.000Z",
+    "endsAt": "2027-12-31T23:59:59.000Z",
+    "accent": "#FF5A36",
+    "active": true,
+    "sampleData": true
+  },
+  {
+    "id": "season-convocation",
+    "title": "Convocation Season",
+    "description": "Celebrate the finish line. Cosmetic unlocks and leaderboard spotlights.",
+    "startsAt": "2026-01-01T00:00:00.000Z",
+    "endsAt": "2027-12-31T23:59:59.000Z",
+    "accent": "#FFC53D",
+    "active": true,
+    "sampleData": true
+  }
+]

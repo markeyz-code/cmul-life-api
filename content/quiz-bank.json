@@ -1,0 +1,3657 @@
+[
+  {
+    "id": "q001",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "In the standard anatomical position, the palms of the hands face:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Posteriorly"
+      },
+      {
+        "id": "B",
+        "text": "Laterally"
+      },
+      {
+        "id": "C",
+        "text": "Inferiorly"
+      },
+      {
+        "id": "D",
+        "text": "Anteriorly (forward)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "In the anatomical position the body is upright, feet forward and palms face anteriorly. This standard reference position makes directional terms unambiguous.",
+    "tags": [
+      "anatomical position",
+      "terminology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q002",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Which plane divides the body into right and left portions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coronal plane"
+      },
+      {
+        "id": "B",
+        "text": "Transverse plane"
+      },
+      {
+        "id": "C",
+        "text": "Sagittal plane"
+      },
+      {
+        "id": "D",
+        "text": "Oblique plane"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "A sagittal plane runs vertically front-to-back and divides the body into right and left. A midsagittal plane passes through the midline.",
+    "tags": [
+      "planes",
+      "terminology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q003",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "The term “proximal” means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Further from the trunk"
+      },
+      {
+        "id": "B",
+        "text": "Closer to the point of attachment or trunk"
+      },
+      {
+        "id": "C",
+        "text": "Toward the head"
+      },
+      {
+        "id": "D",
+        "text": "Toward the back"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Proximal describes a structure nearer the trunk or the origin of a limb; distal means further away.",
+    "tags": [
+      "directional terms"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q004",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Which is the longest bone in the human body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Femur"
+      },
+      {
+        "id": "B",
+        "text": "Tibia"
+      },
+      {
+        "id": "C",
+        "text": "Humerus"
+      },
+      {
+        "id": "D",
+        "text": "Fibula"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The femur (thigh bone) is the longest and one of the strongest bones in the body.",
+    "tags": [
+      "skeletal system"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q005",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "The mature bone cell that maintains bone matrix is called a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoblast"
+      },
+      {
+        "id": "B",
+        "text": "Osteoclast"
+      },
+      {
+        "id": "C",
+        "text": "Osteogenic cell"
+      },
+      {
+        "id": "D",
+        "text": "Osteocyte"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Osteoblasts form bone, osteoclasts resorb bone, and osteocytes are mature cells embedded in matrix that maintain it.",
+    "tags": [
+      "bone",
+      "histology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q006",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "How many cervical vertebrae are present in the typical adult vertebral column?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "12"
+      },
+      {
+        "id": "C",
+        "text": "7"
+      },
+      {
+        "id": "D",
+        "text": "8"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "There are 7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral and 3–5 fused coccygeal vertebrae.",
+    "tags": [
+      "vertebral column"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q007",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "The diaphragm is primarily innervated by the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vagus nerve"
+      },
+      {
+        "id": "B",
+        "text": "Phrenic nerve (C3–C5)"
+      },
+      {
+        "id": "C",
+        "text": "Intercostal nerves only"
+      },
+      {
+        "id": "D",
+        "text": "Facial nerve"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The phrenic nerve arises from C3–C5 and provides the main motor innervation to the diaphragm.",
+    "tags": [
+      "thorax",
+      "nerves"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q008",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "The deltoid muscle is supplied by which nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Axillary nerve"
+      },
+      {
+        "id": "B",
+        "text": "Musculocutaneous nerve"
+      },
+      {
+        "id": "C",
+        "text": "Radial nerve"
+      },
+      {
+        "id": "D",
+        "text": "Median nerve"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The axillary nerve (from the posterior cord of the brachial plexus) supplies the deltoid and teres minor.",
+    "tags": [
+      "upper limb",
+      "nerves"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q009",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "In the femoral triangle, which major vessel lies immediately medial to the femoral artery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Femoral nerve"
+      },
+      {
+        "id": "B",
+        "text": "Great saphenous vein"
+      },
+      {
+        "id": "C",
+        "text": "Profunda femoris artery"
+      },
+      {
+        "id": "D",
+        "text": "Femoral vein"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "From lateral to medial the femoral triangle content is nerve, artery, vein, empty space and lymphatics (NAVEL).",
+    "tags": [
+      "lower limb",
+      "femoral triangle"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q010",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "The roots of the brachial plexus are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "C1–C4"
+      },
+      {
+        "id": "B",
+        "text": "T1–T4"
+      },
+      {
+        "id": "C",
+        "text": "C5–T1"
+      },
+      {
+        "id": "D",
+        "text": "C3–C7"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The brachial plexus is formed by the anterior rami of C5–T1.",
+    "tags": [
+      "brachial plexus"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q011",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Which nerve passes through the carpal tunnel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ulnar nerve"
+      },
+      {
+        "id": "B",
+        "text": "Median nerve"
+      },
+      {
+        "id": "C",
+        "text": "Radial nerve"
+      },
+      {
+        "id": "D",
+        "text": "Axillary nerve"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The median nerve passes through the carpal tunnel with the flexor tendons; compression can cause carpal tunnel syndrome.",
+    "tags": [
+      "upper limb",
+      "carpal tunnel"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q012",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Which chamber of the heart has the thickest myocardial wall?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Left ventricle"
+      },
+      {
+        "id": "B",
+        "text": "Right ventricle"
+      },
+      {
+        "id": "C",
+        "text": "Left atrium"
+      },
+      {
+        "id": "D",
+        "text": "Right atrium"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The left ventricle pumps against systemic pressure and therefore has the thickest myocardium.",
+    "tags": [
+      "cardiovascular",
+      "heart"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q013",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "The tricuspid valve lies between the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Left atrium and left ventricle"
+      },
+      {
+        "id": "B",
+        "text": "Right ventricle and pulmonary trunk"
+      },
+      {
+        "id": "C",
+        "text": "Left ventricle and aorta"
+      },
+      {
+        "id": "D",
+        "text": "Right atrium and right ventricle"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The tricuspid valve guards the right atrioventricular opening; the mitral valve guards the left.",
+    "tags": [
+      "heart",
+      "valves"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q014",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Which is the first branch of the aortic arch?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Left common carotid artery"
+      },
+      {
+        "id": "B",
+        "text": "Left subclavian artery"
+      },
+      {
+        "id": "C",
+        "text": "Brachiocephalic trunk"
+      },
+      {
+        "id": "D",
+        "text": "Coronary artery"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The arch normally gives the brachiocephalic trunk, then the left common carotid and left subclavian arteries.",
+    "tags": [
+      "cardiovascular",
+      "aorta"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q015",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Which kidney is usually positioned slightly lower in the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Left kidney"
+      },
+      {
+        "id": "B",
+        "text": "Right kidney"
+      },
+      {
+        "id": "C",
+        "text": "Both are always at the same level"
+      },
+      {
+        "id": "D",
+        "text": "The kidney position cannot vary"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The right kidney is usually slightly lower than the left because of the space occupied by the liver.",
+    "tags": [
+      "abdomen",
+      "kidney"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q016",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Which cranial nerve provides motor supply to the muscles of facial expression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Facial nerve (CN VII)"
+      },
+      {
+        "id": "B",
+        "text": "Trigeminal nerve (CN V)"
+      },
+      {
+        "id": "C",
+        "text": "Glossopharyngeal nerve (CN IX)"
+      },
+      {
+        "id": "D",
+        "text": "Hypoglossal nerve (CN XII)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The facial nerve supplies the muscles of facial expression; the trigeminal nerve is mainly sensory to the face and motor to mastication.",
+    "tags": [
+      "head and neck",
+      "cranial nerves"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q017",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Type I pneumocytes in the alveolar wall are specialised for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Surfactant production"
+      },
+      {
+        "id": "B",
+        "text": "Mucus secretion"
+      },
+      {
+        "id": "C",
+        "text": "Ciliary clearance"
+      },
+      {
+        "id": "D",
+        "text": "Gas exchange"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Type I pneumocytes form a thin barrier for gas exchange; type II pneumocytes produce surfactant.",
+    "tags": [
+      "respiratory",
+      "histology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q018",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Which type of cartilage is most abundant in the human body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Elastic cartilage"
+      },
+      {
+        "id": "B",
+        "text": "Fibrocartilage"
+      },
+      {
+        "id": "C",
+        "text": "Hyaline cartilage"
+      },
+      {
+        "id": "D",
+        "text": "Calcified cartilage"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Hyaline cartilage is the most common type, found in articular surfaces, costal cartilages and parts of the airway.",
+    "tags": [
+      "histology",
+      "cartilage"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q019",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Which structure passes through the foramen magnum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The trachea"
+      },
+      {
+        "id": "B",
+        "text": "The spinal cord (with its meninges and associated vessels)"
+      },
+      {
+        "id": "C",
+        "text": "The oesophagus"
+      },
+      {
+        "id": "D",
+        "text": "The optic nerve"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The foramen magnum is the large opening at the base of the skull through which the medulla/spinal cord passes.",
+    "tags": [
+      "skull",
+      "neuroanatomy"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q020",
+    "courseCode": "ANA101",
+    "courseTitle": "Human Anatomy",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Which muscle is a primary flexor of the elbow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biceps brachii"
+      },
+      {
+        "id": "B",
+        "text": "Triceps brachii"
+      },
+      {
+        "id": "C",
+        "text": "Deltoid"
+      },
+      {
+        "id": "D",
+        "text": "Latissimus dorsi"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The biceps brachii flexes the elbow and supinates the forearm; the triceps extends the elbow.",
+    "tags": [
+      "upper limb",
+      "muscles"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q021",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "The resting membrane potential of a typical neurone is determined mainly by permeability to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcium ions"
+      },
+      {
+        "id": "B",
+        "text": "Chloride ions only"
+      },
+      {
+        "id": "C",
+        "text": "Sodium ions"
+      },
+      {
+        "id": "D",
+        "text": "Potassium ions"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "At rest the membrane is most permeable to K+, so the resting potential lies near the K+ equilibrium potential.",
+    "tags": [
+      "membrane potential"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q022",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "The rapid depolarisation phase of a neuronal action potential is mainly caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potassium ion influx"
+      },
+      {
+        "id": "B",
+        "text": "Calcium ion efflux"
+      },
+      {
+        "id": "C",
+        "text": "Sodium ion influx"
+      },
+      {
+        "id": "D",
+        "text": "Chloride ion influx"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Voltage-gated Na+ channels open, allowing Na+ to enter and depolarise the membrane.",
+    "tags": [
+      "action potential"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q023",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Cardiac output is calculated as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heart rate ÷ stroke volume"
+      },
+      {
+        "id": "B",
+        "text": "Heart rate × stroke volume"
+      },
+      {
+        "id": "C",
+        "text": "Stroke volume ÷ heart rate"
+      },
+      {
+        "id": "D",
+        "text": "Blood pressure × heart rate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Cardiac output is the volume pumped per minute: heart rate multiplied by stroke volume.",
+    "tags": [
+      "cardiovascular"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q024",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Mean arterial pressure is most directly determined by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cardiac output × systemic vascular resistance"
+      },
+      {
+        "id": "B",
+        "text": "Heart rate ÷ stroke volume"
+      },
+      {
+        "id": "C",
+        "text": "Haemoglobin × oxygen saturation"
+      },
+      {
+        "id": "D",
+        "text": "Respiratory rate × tidal volume"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "MAP is influenced by cardiac output and systemic vascular resistance, alongside other factors such as blood volume.",
+    "tags": [
+      "cardiovascular"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q025",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Baroreceptors that help regulate blood pressure are located in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Renal medulla and ureter"
+      },
+      {
+        "id": "B",
+        "text": "Pulmonary alveoli"
+      },
+      {
+        "id": "C",
+        "text": "Liver and spleen"
+      },
+      {
+        "id": "D",
+        "text": "Carotid sinus and aortic arch"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Stretch-sensitive baroreceptors in the carotid sinus and aortic arch detect changes in arterial pressure and trigger reflex responses.",
+    "tags": [
+      "cardiovascular",
+      "homeostasis"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q026",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Most oxygen in blood is transported:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dissolved in plasma"
+      },
+      {
+        "id": "B",
+        "text": "As bicarbonate"
+      },
+      {
+        "id": "C",
+        "text": "Bound to haemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Bound to albumin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The majority of oxygen is carried bound to haemoglobin; a small fraction is dissolved in plasma.",
+    "tags": [
+      "respiratory",
+      "blood"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q027",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Pulmonary surfactant is produced mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Type I pneumocytes"
+      },
+      {
+        "id": "B",
+        "text": "Type II pneumocytes"
+      },
+      {
+        "id": "C",
+        "text": "Alveolar macrophages"
+      },
+      {
+        "id": "D",
+        "text": "Ciliated epithelial cells"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Type II pneumocytes produce surfactant, which reduces alveolar surface tension and helps prevent collapse.",
+    "tags": [
+      "respiratory"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q028",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Tidal volume is the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Volume of air inspired or expired during a quiet breath"
+      },
+      {
+        "id": "B",
+        "text": "Maximum volume exhaled after maximal inspiration"
+      },
+      {
+        "id": "C",
+        "text": "Volume remaining after maximal expiration"
+      },
+      {
+        "id": "D",
+        "text": "Total lung capacity"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Tidal volume is the air moved in or out during a normal quiet breath; vital capacity and residual volume describe other volumes.",
+    "tags": [
+      "respiratory",
+      "spirometry"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q029",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "The majority of filtered sodium and water is reabsorbed in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distal convoluted tubule"
+      },
+      {
+        "id": "B",
+        "text": "Collecting duct"
+      },
+      {
+        "id": "C",
+        "text": "Ureter"
+      },
+      {
+        "id": "D",
+        "text": "Proximal convoluted tubule"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The proximal convoluted tubule reabsorbs the largest fraction of filtered sodium, water and other solutes.",
+    "tags": [
+      "renal physiology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q030",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Antidiuretic hormone (ADH) increases water reabsorption by acting on the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proximal convoluted tubule only"
+      },
+      {
+        "id": "B",
+        "text": "Glomerulus afferent arteriole only"
+      },
+      {
+        "id": "C",
+        "text": "Collecting duct"
+      },
+      {
+        "id": "D",
+        "text": "Loop of Henle ascending limb only"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "ADH increases water permeability in the collecting duct, concentrating urine.",
+    "tags": [
+      "renal physiology",
+      "hormones"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q031",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Insulin lowers blood glucose mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increasing hepatic glucose release"
+      },
+      {
+        "id": "B",
+        "text": "Promoting cellular glucose uptake and storage"
+      },
+      {
+        "id": "C",
+        "text": "Stimulating glycogen breakdown"
+      },
+      {
+        "id": "D",
+        "text": "Increasing intestinal glucose absorption"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Insulin promotes uptake of glucose into tissues and storage as glycogen, while reducing hepatic glucose output.",
+    "tags": [
+      "endocrine",
+      "metabolism"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q032",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Cortisol is secreted by the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adrenal cortex"
+      },
+      {
+        "id": "B",
+        "text": "Adrenal medulla"
+      },
+      {
+        "id": "C",
+        "text": "Pancreatic islets"
+      },
+      {
+        "id": "D",
+        "text": "Thyroid gland"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Cortisol is a glucocorticoid produced in the adrenal cortex; the medulla secretes catecholamines.",
+    "tags": [
+      "endocrine"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q033",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Thyroid hormones generally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease heart rate and metabolic rate"
+      },
+      {
+        "id": "B",
+        "text": "Have no effect on metabolism"
+      },
+      {
+        "id": "C",
+        "text": "Are produced by the parathyroid glands"
+      },
+      {
+        "id": "D",
+        "text": "Increase basal metabolic rate"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Thyroid hormones increase metabolic rate and influence growth and development.",
+    "tags": [
+      "endocrine"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q034",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "The major extracellular buffer system in the blood is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Haemoglobin only"
+      },
+      {
+        "id": "B",
+        "text": "Phosphate only"
+      },
+      {
+        "id": "C",
+        "text": "Bicarbonate–carbonic acid"
+      },
+      {
+        "id": "D",
+        "text": "Protein only"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The bicarbonate–carbonic acid system is the main extracellular buffer, supported by respiratory and renal regulation.",
+    "tags": [
+      "acid-base"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q035",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Chemical digestion of carbohydrates begins in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stomach"
+      },
+      {
+        "id": "B",
+        "text": "Mouth"
+      },
+      {
+        "id": "C",
+        "text": "Duodenum only"
+      },
+      {
+        "id": "D",
+        "text": "Large intestine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Salivary amylase begins starch digestion in the mouth; further digestion continues in the small intestine.",
+    "tags": [
+      "gastrointestinal"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q036",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Bile salts help digestion by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Emulsifying fats"
+      },
+      {
+        "id": "B",
+        "text": "Digesting protein into amino acids"
+      },
+      {
+        "id": "C",
+        "text": "Breaking down starch"
+      },
+      {
+        "id": "D",
+        "text": "Absorbing water in the colon"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Bile salts emulsify fats into smaller droplets, increasing the surface area for lipases.",
+    "tags": [
+      "gastrointestinal"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q037",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Spermatozoa are produced in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epididymis"
+      },
+      {
+        "id": "B",
+        "text": "Prostate gland"
+      },
+      {
+        "id": "C",
+        "text": "Seminal vesicles"
+      },
+      {
+        "id": "D",
+        "text": "Seminiferous tubules"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Sperm production occurs in the seminiferous tubules; the epididymis is a site of maturation and storage.",
+    "tags": [
+      "reproduction"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q038",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Ovulation is triggered by a surge of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Follicle-stimulating hormone (FSH) only"
+      },
+      {
+        "id": "B",
+        "text": "Progesterone only"
+      },
+      {
+        "id": "C",
+        "text": "Luteinising hormone (LH)"
+      },
+      {
+        "id": "D",
+        "text": "Prolactin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "A mid-cycle LH surge triggers ovulation and formation of the corpus luteum.",
+    "tags": [
+      "reproduction",
+      "endocrine"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q039",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "hard",
+    "stem": "Net glomerular filtration pressure is determined by glomerular capillary pressure minus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heart rate and stroke volume"
+      },
+      {
+        "id": "B",
+        "text": "Plasma oncotic pressure and capsular hydrostatic pressure"
+      },
+      {
+        "id": "C",
+        "text": "Haemoglobin and oxygen saturation"
+      },
+      {
+        "id": "D",
+        "text": "Respiratory rate and tidal volume"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Net filtration pressure depends on the balance of hydrostatic and oncotic pressures across the glomerular membrane.",
+    "tags": [
+      "renal physiology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q040",
+    "courseCode": "PHS101",
+    "courseTitle": "Medical Physiology",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Sympathetic stimulation of the heart typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases heart rate"
+      },
+      {
+        "id": "B",
+        "text": "Decreases heart rate"
+      },
+      {
+        "id": "C",
+        "text": "Has no effect on heart rate"
+      },
+      {
+        "id": "D",
+        "text": "Directly stops the sinoatrial node"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Sympathetic activity via beta-1 receptors increases heart rate (positive chronotropy) and contractility.",
+    "tags": [
+      "cardiovascular",
+      "autonomic"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q041",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Most cellular ATP is produced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycolysis in the cytosol alone"
+      },
+      {
+        "id": "B",
+        "text": "The pentose phosphate pathway alone"
+      },
+      {
+        "id": "C",
+        "text": "Beta-oxidation in the nucleus"
+      },
+      {
+        "id": "D",
+        "text": "Oxidative phosphorylation in mitochondria"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The electron transport chain and oxidative phosphorylation in the inner mitochondrial membrane produce most ATP.",
+    "tags": [
+      "bioenergetics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q042",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "The end product of glycolysis under anaerobic conditions is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetyl-CoA"
+      },
+      {
+        "id": "B",
+        "text": "Citrate"
+      },
+      {
+        "id": "C",
+        "text": "Pyruvate (which can be reduced to lactate)"
+      },
+      {
+        "id": "D",
+        "text": "Glucose-6-phosphate"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Glycolysis produces pyruvate; under anaerobic conditions lactate dehydrogenase regenerates NAD+ by converting pyruvate to lactate.",
+    "tags": [
+      "glycolysis"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q043",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "The tricarboxylic acid (TCA) cycle occurs mainly in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytosol"
+      },
+      {
+        "id": "B",
+        "text": "Mitochondrial matrix"
+      },
+      {
+        "id": "C",
+        "text": "Nucleus"
+      },
+      {
+        "id": "D",
+        "text": "Golgi apparatus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "TCA cycle enzymes are largely in the mitochondrial matrix, except succinate dehydrogenase in the inner membrane.",
+    "tags": [
+      "TCA cycle"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q044",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "The rate-limiting enzyme of glycolysis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphofructokinase-1 (PFK-1)"
+      },
+      {
+        "id": "B",
+        "text": "Hexokinase"
+      },
+      {
+        "id": "C",
+        "text": "Pyruvate kinase"
+      },
+      {
+        "id": "D",
+        "text": "Lactate dehydrogenase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "PFK-1 catalyses the committed, rate-limiting step of glycolysis and is tightly regulated.",
+    "tags": [
+      "glycolysis",
+      "enzymes"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q045",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Enzymes speed up reactions by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increasing the reaction equilibrium constant"
+      },
+      {
+        "id": "B",
+        "text": "Providing extra substrate"
+      },
+      {
+        "id": "C",
+        "text": "Changing the reaction products"
+      },
+      {
+        "id": "D",
+        "text": "Lowering the activation energy"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Enzymes lower activation energy and accelerate attainment of equilibrium without changing the equilibrium position.",
+    "tags": [
+      "enzymes"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q046",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "The Michaelis constant (Km) is inversely related to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enzyme molecular weight"
+      },
+      {
+        "id": "B",
+        "text": "Reaction temperature"
+      },
+      {
+        "id": "C",
+        "text": "Enzyme affinity for substrate"
+      },
+      {
+        "id": "D",
+        "text": "Product concentration"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "A lower Km indicates higher affinity because a lower substrate concentration is needed to reach half-maximal velocity.",
+    "tags": [
+      "enzymes",
+      "kinetics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q047",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "hard",
+    "stem": "A competitive inhibitor typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreases Km with unchanged Vmax"
+      },
+      {
+        "id": "B",
+        "text": "Increases Km with unchanged Vmax"
+      },
+      {
+        "id": "C",
+        "text": "Lowers Vmax with unchanged Km"
+      },
+      {
+        "id": "D",
+        "text": "Lowers both Km and Vmax"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Competitive inhibitors compete with substrate, so higher substrate can overcome them: apparent Km rises, Vmax is unchanged.",
+    "tags": [
+      "enzymes",
+      "inhibition"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q048",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "hard",
+    "stem": "Vitamin B12 is a cofactor for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methionine synthase"
+      },
+      {
+        "id": "B",
+        "text": "Pyruvate kinase"
+      },
+      {
+        "id": "C",
+        "text": "Hexokinase"
+      },
+      {
+        "id": "D",
+        "text": "Carbonic anhydrase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Vitamin B12 is required for methionine synthase and methylmalonyl-CoA mutase; deficiency can cause neurological and haematological effects.",
+    "tags": [
+      "vitamins",
+      "cofactors"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q049",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Folate deficiency is most characteristically associated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Microcytic anaemia"
+      },
+      {
+        "id": "B",
+        "text": "Iron overload"
+      },
+      {
+        "id": "C",
+        "text": "Immediate haemolysis"
+      },
+      {
+        "id": "D",
+        "text": "Macrocytic anaemia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Folate is needed for DNA synthesis; deficiency impairs cell division and causes macrocytic anaemia.",
+    "tags": [
+      "vitamins",
+      "haematology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q050",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Vitamin C is required for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synthesis of cholesterol only"
+      },
+      {
+        "id": "B",
+        "text": "Absorption of vitamin B12"
+      },
+      {
+        "id": "C",
+        "text": "Hydroxylation of proline and lysine in collagen"
+      },
+      {
+        "id": "D",
+        "text": "Formation of bile salts"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Vitamin C is a cofactor for prolyl and lysyl hydroxylase, important for collagen cross-linking.",
+    "tags": [
+      "vitamins",
+      "collagen"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q051",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Vitamin D increases:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Renal calcium excretion"
+      },
+      {
+        "id": "B",
+        "text": "Intestinal calcium absorption"
+      },
+      {
+        "id": "C",
+        "text": "Bone resorption only with no other effect"
+      },
+      {
+        "id": "D",
+        "text": "Serum phosphate excretion only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Active vitamin D increases intestinal absorption of calcium and phosphate and has roles in bone and renal handling.",
+    "tags": [
+      "vitamins",
+      "calcium"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q052",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Glycogen is stored mainly in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver and skeletal muscle"
+      },
+      {
+        "id": "B",
+        "text": "Brain and kidney only"
+      },
+      {
+        "id": "C",
+        "text": "Pancreas and spleen only"
+      },
+      {
+        "id": "D",
+        "text": "Adipose tissue only"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Liver glycogen helps maintain blood glucose; muscle glycogen supplies local energy during contraction.",
+    "tags": [
+      "glycogen",
+      "metabolism"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q053",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Ketogenesis occurs mainly in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skeletal muscle cytosol"
+      },
+      {
+        "id": "B",
+        "text": "Nucleus of neurones"
+      },
+      {
+        "id": "C",
+        "text": "Red blood cells"
+      },
+      {
+        "id": "D",
+        "text": "Liver mitochondria"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Ketone bodies are synthesised in liver mitochondria from acetyl-CoA, especially during prolonged fasting.",
+    "tags": [
+      "metabolism",
+      "ketones"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q054",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "The urea cycle converts ammonia into urea mainly in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidney cortex only"
+      },
+      {
+        "id": "B",
+        "text": "Skeletal muscle"
+      },
+      {
+        "id": "C",
+        "text": "Liver"
+      },
+      {
+        "id": "D",
+        "text": "Brain"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The urea cycle occurs mainly in hepatocytes, allowing nitrogen waste to be excreted as urea.",
+    "tags": [
+      "metabolism",
+      "urea"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q055",
+    "courseCode": "BCH101",
+    "courseTitle": "Medical Biochemistry",
+    "phase": "preclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "HbA1c reflects:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The blood glucose at one instant only"
+      },
+      {
+        "id": "B",
+        "text": "Average blood glucose over roughly the previous 2–3 months"
+      },
+      {
+        "id": "C",
+        "text": "Dietary sugar intake in the last 24 hours"
+      },
+      {
+        "id": "D",
+        "text": "Kidney filtration rate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "HbA1c reflects long-term glucose exposure because it forms through non-enzymatic glycation of haemoglobin.",
+    "tags": [
+      "haematology",
+      "diabetes"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q056",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "A classic reversible change in cell injury is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cellular swelling"
+      },
+      {
+        "id": "B",
+        "text": "Nuclear fragmentation"
+      },
+      {
+        "id": "C",
+        "text": "Complete loss of membrane integrity"
+      },
+      {
+        "id": "D",
+        "text": "Extensive calcification"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Cellular swelling due to failure of ion pumps and water influx is a classic reversible change; nuclear fragmentation suggests irreversible injury or apoptosis.",
+    "tags": [
+      "cell injury"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q057",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Apoptosis is best described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uncontrolled necrosis with inflammation"
+      },
+      {
+        "id": "B",
+        "text": "Always pathological"
+      },
+      {
+        "id": "C",
+        "text": "Cell division"
+      },
+      {
+        "id": "D",
+        "text": "Programmed cell death"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Apoptosis is a regulated, energy-dependent process that typically avoids a strong inflammatory response.",
+    "tags": [
+      "cell death"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q058",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "The predominant cell in acute inflammation is typically the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macrophage"
+      },
+      {
+        "id": "B",
+        "text": "Plasma cell"
+      },
+      {
+        "id": "C",
+        "text": "Neutrophil"
+      },
+      {
+        "id": "D",
+        "text": "Mast cell"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Neutrophils are early responders in acute inflammation; macrophages and lymphocytes often predominate later or in chronic inflammation.",
+    "tags": [
+      "inflammation"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q059",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Chronic inflammation is most associated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only neutrophils"
+      },
+      {
+        "id": "B",
+        "text": "Macrophages and lymphocytes"
+      },
+      {
+        "id": "C",
+        "text": "Only red blood cells"
+      },
+      {
+        "id": "D",
+        "text": "Only platelets"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Chronic inflammation features mononuclear cells, especially macrophages and lymphocytes, with tissue repair and fibrosis.",
+    "tags": [
+      "inflammation"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q060",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Caseating granulomas are classically associated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tuberculosis"
+      },
+      {
+        "id": "B",
+        "text": "Acute appendicitis"
+      },
+      {
+        "id": "C",
+        "text": "Iron deficiency anaemia"
+      },
+      {
+        "id": "D",
+        "text": "Simple viral rhinitis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Caseating granulomas are a classic tissue response in tuberculosis, though not exclusive to it.",
+    "tags": [
+      "granuloma",
+      "tuberculosis"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q061",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Virchow’s triad describes contributors to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anaemia"
+      },
+      {
+        "id": "B",
+        "text": "Hypersensitivity"
+      },
+      {
+        "id": "C",
+        "text": "Metaplasia"
+      },
+      {
+        "id": "D",
+        "text": "Thrombosis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Virchow’s triad comprises endothelial injury, abnormal blood flow (stasis/turbulence) and hypercoagulability.",
+    "tags": [
+      "thrombosis"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q062",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "An embolism is best defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Local clot formation in a vein only"
+      },
+      {
+        "id": "B",
+        "text": "Inflammation of a vessel wall"
+      },
+      {
+        "id": "C",
+        "text": "A detached mass travelling in the bloodstream and lodging in a vessel"
+      },
+      {
+        "id": "D",
+        "text": "Rupture of a capillary"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "An embolus is a detached material (thrombus, fat, air, etc.) that travels and obstructs a vessel at a distant site.",
+    "tags": [
+      "embolism"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q063",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "An infarct in the brain commonly undergoes which type of necrosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coagulative necrosis"
+      },
+      {
+        "id": "B",
+        "text": "Liquefactive necrosis"
+      },
+      {
+        "id": "C",
+        "text": "Caseous necrosis"
+      },
+      {
+        "id": "D",
+        "text": "Fat necrosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Brain infarcts typically undergo liquefactive necrosis; most solid organs undergo coagulative necrosis.",
+    "tags": [
+      "necrosis",
+      "infarction"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q064",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Carcinomas most commonly spread initially via:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lymphatic channels"
+      },
+      {
+        "id": "B",
+        "text": "Cerebrospinal fluid only"
+      },
+      {
+        "id": "C",
+        "text": "Bile ducts only"
+      },
+      {
+        "id": "D",
+        "text": "Direct airborne spread"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Carcinomas often spread via lymphatics, while sarcomas more often spread haematogenously.",
+    "tags": [
+      "neoplasia",
+      "metastasis"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q065",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "TP53 is best known as a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oncogene"
+      },
+      {
+        "id": "B",
+        "text": "Proto-oncogene only"
+      },
+      {
+        "id": "C",
+        "text": "Gene for haemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Tumour suppressor gene"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "TP53 encodes p53, a key tumour suppressor involved in DNA damage response, cell cycle arrest and apoptosis.",
+    "tags": [
+      "neoplasia",
+      "genetics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q066",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "RAS is best described as a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tumour suppressor gene"
+      },
+      {
+        "id": "B",
+        "text": "Gene for collagen only"
+      },
+      {
+        "id": "C",
+        "text": "Proto-oncogene"
+      },
+      {
+        "id": "D",
+        "text": "Mitochondrial gene"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Activating mutations in RAS can drive uncontrolled proliferation; it is a classic proto-oncogene.",
+    "tags": [
+      "neoplasia",
+      "genetics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q067",
+    "courseCode": "PTH301",
+    "courseTitle": "Pathology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Anaemia is conventionally defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any reduction in white cell count"
+      },
+      {
+        "id": "B",
+        "text": "A reduction in haemoglobin concentration below the reference range"
+      },
+      {
+        "id": "C",
+        "text": "A rise in platelet count"
+      },
+      {
+        "id": "D",
+        "text": "Increased plasma volume only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Anaemia reflects lower haemoglobin (and often red cell mass) than expected for age, sex and context; reference ranges vary.",
+    "tags": [
+      "haematology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q068",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Bioavailability refers to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The fraction of an administered dose reaching systemic circulation unchanged"
+      },
+      {
+        "id": "B",
+        "text": "The speed of renal excretion"
+      },
+      {
+        "id": "C",
+        "text": "The amount of drug bound to plasma protein"
+      },
+      {
+        "id": "D",
+        "text": "The volume of distribution"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Bioavailability describes the extent of absorption into the systemic circulation; intravenous administration is defined as 100% bioavailable.",
+    "tags": [
+      "pharmacokinetics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q069",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "First-pass metabolism primarily occurs in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidney"
+      },
+      {
+        "id": "B",
+        "text": "Lungs only"
+      },
+      {
+        "id": "C",
+        "text": "Skin"
+      },
+      {
+        "id": "D",
+        "text": "Liver"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Orally absorbed drugs pass through the portal circulation to the liver before reaching the systemic circulation, reducing bioavailability.",
+    "tags": [
+      "pharmacokinetics",
+      "metabolism"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q070",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "The half-life of a drug is the time required for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The drug to be completely eliminated"
+      },
+      {
+        "id": "B",
+        "text": "The dose to double"
+      },
+      {
+        "id": "C",
+        "text": "Plasma concentration to fall by half"
+      },
+      {
+        "id": "D",
+        "text": "The drug to reach its receptor"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Half-life describes the time for plasma concentration to decrease by 50%, assuming first-order kinetics.",
+    "tags": [
+      "pharmacokinetics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q071",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "hard",
+    "stem": "Zero-order elimination means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A constant fraction of drug is eliminated per unit time"
+      },
+      {
+        "id": "B",
+        "text": "A constant amount of drug is eliminated per unit time"
+      },
+      {
+        "id": "C",
+        "text": "The drug is not eliminated"
+      },
+      {
+        "id": "D",
+        "text": "Elimination is independent of concentration at all times"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "In zero-order kinetics elimination pathways are saturated, so a constant amount is removed per time; concentration falls linearly.",
+    "tags": [
+      "pharmacokinetics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q072",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "A competitive antagonist typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shifts the agonist dose–response curve to the right"
+      },
+      {
+        "id": "B",
+        "text": "Shifts the agonist curve down without changing EC50"
+      },
+      {
+        "id": "C",
+        "text": "Increases agonist potency"
+      },
+      {
+        "id": "D",
+        "text": "Causes irreversible receptor destruction"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Competitive antagonism is surmountable with more agonist, producing a rightward shift in the dose–response curve.",
+    "tags": [
+      "pharmacodynamics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q073",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Beta-adrenergic receptor blockers generally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase heart rate directly"
+      },
+      {
+        "id": "B",
+        "text": "Cause immediate bronchodilation"
+      },
+      {
+        "id": "C",
+        "text": "Have no cardiovascular effect"
+      },
+      {
+        "id": "D",
+        "text": "Reduce heart rate and cardiac contractility"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Beta-blockers reduce sympathetic effects on the heart, lowering heart rate and contractility; they are not appropriate for everyone.",
+    "tags": [
+      "cardiovascular",
+      "autonomic"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q074",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "A classic adverse effect of ACE inhibitors is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hair loss"
+      },
+      {
+        "id": "B",
+        "text": "Constipation"
+      },
+      {
+        "id": "C",
+        "text": "Dry cough"
+      },
+      {
+        "id": "D",
+        "text": "Immediate blindness"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "ACE inhibitors can cause a dry cough linked to bradykinin accumulation; this is not personal medical advice.",
+    "tags": [
+      "adverse effects"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q075",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Aspirin’s antiplatelet effect is mainly due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reversible blockade of beta receptors"
+      },
+      {
+        "id": "B",
+        "text": "Irreversible inhibition of cyclooxygenase"
+      },
+      {
+        "id": "C",
+        "text": "Activation of clotting factors"
+      },
+      {
+        "id": "D",
+        "text": "Stimulation of platelet aggregation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Aspirin irreversibly acetylates cyclooxygenase, reducing thromboxane production in platelets for their lifespan.",
+    "tags": [
+      "aspirin",
+      "coagulation"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q076",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Warfarin therapy is typically monitored using the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "INR (international normalised ratio)"
+      },
+      {
+        "id": "B",
+        "text": "Random blood glucose"
+      },
+      {
+        "id": "C",
+        "text": "Serum amylase"
+      },
+      {
+        "id": "D",
+        "text": "Haemoglobin only"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The INR standardises prothrombin time and is used to monitor warfarin effect in clinical practice.",
+    "tags": [
+      "anticoagulation"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q077",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Insulin is commonly administered by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral tablet"
+      },
+      {
+        "id": "B",
+        "text": "Topical cream"
+      },
+      {
+        "id": "C",
+        "text": "Inhalation only"
+      },
+      {
+        "id": "D",
+        "text": "Subcutaneous injection"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Insulin is a peptide and is typically given subcutaneously because it would be digested if swallowed.",
+    "tags": [
+      "diabetes",
+      "routes"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q078",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Penicillins act primarily by inhibiting:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bacterial DNA gyrase"
+      },
+      {
+        "id": "B",
+        "text": "Fungal cell membrane ergosterol"
+      },
+      {
+        "id": "C",
+        "text": "Bacterial cell wall synthesis"
+      },
+      {
+        "id": "D",
+        "text": "Viral reverse transcriptase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Penicillins inhibit transpeptidase enzymes involved in peptidoglycan cross-linking, weakening the bacterial cell wall.",
+    "tags": [
+      "antibiotics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q079",
+    "courseCode": "PHA301",
+    "courseTitle": "Pharmacology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "A Type A adverse drug reaction is best described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Always immune-mediated and unpredictable"
+      },
+      {
+        "id": "B",
+        "text": "Dose-related and predictable"
+      },
+      {
+        "id": "C",
+        "text": "Never dose-related"
+      },
+      {
+        "id": "D",
+        "text": "Only occurring after overdose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Type A reactions are augmented, dose-dependent and predictable from the drug’s pharmacology; Type B reactions are idiosyncratic.",
+    "tags": [
+      "adverse effects"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q080",
+    "courseCode": "MIC301",
+    "courseTitle": "Medical Microbiology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "The main structural polymer of the bacterial cell wall is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peptidoglycan"
+      },
+      {
+        "id": "B",
+        "text": "Chitin"
+      },
+      {
+        "id": "C",
+        "text": "Cellulose"
+      },
+      {
+        "id": "D",
+        "text": "Ergosterol"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Peptidoglycan provides shape and strength to bacterial cell walls and is a major antibiotic target.",
+    "tags": [
+      "bacteria",
+      "cell wall"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q081",
+    "courseCode": "MIC301",
+    "courseTitle": "Medical Microbiology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Gram-positive bacteria typically stain:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pink/red"
+      },
+      {
+        "id": "B",
+        "text": "Green"
+      },
+      {
+        "id": "C",
+        "text": "Colourless"
+      },
+      {
+        "id": "D",
+        "text": "Purple"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Gram-positive organisms retain crystal violet–iodine complex after decolourisation and appear purple; Gram-negative organisms appear pink/red with counterstain.",
+    "tags": [
+      "gram stain"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q082",
+    "courseCode": "MIC301",
+    "courseTitle": "Medical Microbiology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Viruses are best described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Free-living bacteria"
+      },
+      {
+        "id": "B",
+        "text": "Fungi with cell walls"
+      },
+      {
+        "id": "C",
+        "text": "Obligate intracellular parasites"
+      },
+      {
+        "id": "D",
+        "text": "Protozoa"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Viruses require host cellular machinery to replicate and are not free-living organisms.",
+    "tags": [
+      "virology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q083",
+    "courseCode": "MIC301",
+    "courseTitle": "Medical Microbiology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "An autoclave sterilises primarily by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dry heat only"
+      },
+      {
+        "id": "B",
+        "text": "Moist heat under pressure"
+      },
+      {
+        "id": "C",
+        "text": "UV light only"
+      },
+      {
+        "id": "D",
+        "text": "Chemical filtration only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Autoclaving uses saturated steam under pressure to achieve high temperature and kill including spores.",
+    "tags": [
+      "sterilisation",
+      "infection control"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q084",
+    "courseCode": "MIC301",
+    "courseTitle": "Medical Microbiology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Disinfection differs from sterilisation because disinfection:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduces pathogenic organisms on inanimate objects and may not destroy all spores"
+      },
+      {
+        "id": "B",
+        "text": "Always destroys all microorganisms including spores"
+      },
+      {
+        "id": "C",
+        "text": "Is only for living tissue"
+      },
+      {
+        "id": "D",
+        "text": "Is the same as sterilisation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Disinfection reduces pathogens but typically does not guarantee destruction of all microbial life, especially spores.",
+    "tags": [
+      "infection control"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q085",
+    "courseCode": "MIC301",
+    "courseTitle": "Medical Microbiology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "MRSA is best described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A virus resistant to antivirals"
+      },
+      {
+        "id": "B",
+        "text": "A fungus resistant to azoles"
+      },
+      {
+        "id": "C",
+        "text": "A parasite resistant to chloroquine"
+      },
+      {
+        "id": "D",
+        "text": "Staphylococcus aureus resistant to methicillin and related beta-lactams"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "MRSA is methicillin-resistant Staphylococcus aureus; it has important infection-control implications.",
+    "tags": [
+      "antimicrobial resistance",
+      "staphylococcus"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q086",
+    "courseCode": "MIC301",
+    "courseTitle": "Medical Microbiology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Tuberculosis is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Plasmodium falciparum"
+      },
+      {
+        "id": "C",
+        "text": "Mycobacterium tuberculosis"
+      },
+      {
+        "id": "D",
+        "text": "Candida albicans"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Mycobacterium tuberculosis is the main causative agent of tuberculosis in humans.",
+    "tags": [
+      "tuberculosis",
+      "bacteria"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q087",
+    "courseCode": "MIC301",
+    "courseTitle": "Medical Microbiology",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "Malaria is transmitted by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The male Aedes mosquito"
+      },
+      {
+        "id": "B",
+        "text": "The female Anopheles mosquito"
+      },
+      {
+        "id": "C",
+        "text": "Houseflies"
+      },
+      {
+        "id": "D",
+        "text": "Ticks only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Female Anopheles mosquitoes transmit Plasmodium parasites during blood feeding.",
+    "tags": [
+      "malaria",
+      "vectors"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q088",
+    "courseCode": "MIC301",
+    "courseTitle": "Medical Microbiology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "HIV primarily infects which cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CD4+ T lymphocytes"
+      },
+      {
+        "id": "B",
+        "text": "Red blood cells"
+      },
+      {
+        "id": "C",
+        "text": "Platelets"
+      },
+      {
+        "id": "D",
+        "text": "Neurones only"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "HIV binds CD4 and co-receptors on helper T cells and other immune cells, causing progressive immune dysfunction.",
+    "tags": [
+      "hiv",
+      "immunology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q089",
+    "courseCode": "MIC301",
+    "courseTitle": "Medical Microbiology",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Normal flora can protect the host by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Directly producing antibodies"
+      },
+      {
+        "id": "B",
+        "text": "Replacing all immune cells"
+      },
+      {
+        "id": "C",
+        "text": "Preventing all infections"
+      },
+      {
+        "id": "D",
+        "text": "Colonisation resistance against pathogens"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Normal microbiota can occupy niches and compete with pathogens, among other beneficial roles.",
+    "tags": [
+      "microbiota"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q090",
+    "courseCode": "COM301",
+    "courseTitle": "Community Medicine",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Incidence measures:",
+    "options": [
+      {
+        "id": "A",
+        "text": "All existing cases at one point"
+      },
+      {
+        "id": "B",
+        "text": "Deaths from all causes"
+      },
+      {
+        "id": "C",
+        "text": "New cases of a condition occurring in a population over a period"
+      },
+      {
+        "id": "D",
+        "text": "The number of hospital beds"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Incidence captures new cases over time; prevalence captures all existing cases at a point or period.",
+    "tags": [
+      "epidemiology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q091",
+    "courseCode": "COM301",
+    "courseTitle": "Community Medicine",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Sensitivity of a diagnostic test is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The proportion of truly healthy people who test negative"
+      },
+      {
+        "id": "B",
+        "text": "The proportion of truly diseased people who test positive"
+      },
+      {
+        "id": "C",
+        "text": "The proportion of positive tests that are truly diseased"
+      },
+      {
+        "id": "D",
+        "text": "The number of tests performed"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Sensitivity = true positives / (true positives + false negatives). A highly sensitive test is good at ruling out disease when negative.",
+    "tags": [
+      "epidemiology",
+      "screening"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q092",
+    "courseCode": "COM301",
+    "courseTitle": "Community Medicine",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Specificity of a diagnostic test is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The proportion of truly non-diseased people who test negative"
+      },
+      {
+        "id": "B",
+        "text": "The proportion of diseased people who test positive"
+      },
+      {
+        "id": "C",
+        "text": "The proportion of negative tests that are truly healthy"
+      },
+      {
+        "id": "D",
+        "text": "The prevalence of disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Specificity = true negatives / (true negatives + false positives). A highly specific test is good at ruling in disease when positive.",
+    "tags": [
+      "epidemiology",
+      "screening"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q093",
+    "courseCode": "COM301",
+    "courseTitle": "Community Medicine",
+    "phase": "paraclinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Herd immunity describes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A guarantee that no one can be infected"
+      },
+      {
+        "id": "B",
+        "text": "Immunity only in healthcare workers"
+      },
+      {
+        "id": "C",
+        "text": "The absence of any need for vaccination"
+      },
+      {
+        "id": "D",
+        "text": "Indirect protection of susceptible people when enough of the population is immune"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "When a sufficient proportion is immune, transmission is reduced and susceptible individuals gain indirect protection.",
+    "tags": [
+      "immunisation",
+      "public health"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q094",
+    "courseCode": "COM301",
+    "courseTitle": "Community Medicine",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Which is an example of primary prevention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rehabilitation after stroke"
+      },
+      {
+        "id": "B",
+        "text": "Early detection screening"
+      },
+      {
+        "id": "C",
+        "text": "Immunisation before disease occurs"
+      },
+      {
+        "id": "D",
+        "text": "Treating an established infection"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Primary prevention acts before disease develops; screening is secondary prevention and rehabilitation is tertiary.",
+    "tags": [
+      "prevention"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q095",
+    "courseCode": "COM301",
+    "courseTitle": "Community Medicine",
+    "phase": "paraclinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Prevalence is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the number of new cases per year"
+      },
+      {
+        "id": "B",
+        "text": "The proportion of a population with a condition at a given time or period"
+      },
+      {
+        "id": "C",
+        "text": "The number of deaths per 1000 births"
+      },
+      {
+        "id": "D",
+        "text": "The speed of an epidemic"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Prevalence describes all existing cases in a population at a point or over a period.",
+    "tags": [
+      "epidemiology"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q096",
+    "courseCode": "PRO401",
+    "courseTitle": "Professionalism & Ethics",
+    "phase": "clinical",
+    "type": "mcq",
+    "difficulty": "medium",
+    "stem": "Valid informed consent requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capacity, sufficient information and voluntariness"
+      },
+      {
+        "id": "B",
+        "text": "A signature only"
+      },
+      {
+        "id": "C",
+        "text": "A relative’s approval in every adult case"
+      },
+      {
+        "id": "D",
+        "text": "A doctor’s decision alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Informed consent requires a capable person to make a voluntary decision with adequate information; documentation supports but does not replace the process.",
+    "tags": [
+      "consent",
+      "ethics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q097",
+    "courseCode": "PRO401",
+    "courseTitle": "Professionalism & Ethics",
+    "phase": "clinical",
+    "type": "sba",
+    "difficulty": "medium",
+    "stem": "Confidentiality may legitimately be breached when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A colleague is curious"
+      },
+      {
+        "id": "B",
+        "text": "A patient asks for a different doctor"
+      },
+      {
+        "id": "C",
+        "text": "A relative demands all details without consent"
+      },
+      {
+        "id": "D",
+        "text": "There is a serious risk of harm or a legal requirement, following local policy"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Confidentiality is a core duty but may be overridden in specific situations such as serious public-health risk or legal obligation, following proper process.",
+    "tags": [
+      "confidentiality",
+      "ethics"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q098",
+    "courseCode": "PRO401",
+    "courseTitle": "Professionalism & Ethics",
+    "phase": "clinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "In SBAR, the letters stand for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Symptoms, Bloods, Antibiotics, Review"
+      },
+      {
+        "id": "B",
+        "text": "Surgery, Biopsy, Anaesthesia, Recovery"
+      },
+      {
+        "id": "C",
+        "text": "Situation, Background, Assessment, Recommendation"
+      },
+      {
+        "id": "D",
+        "text": "Situation, Bed, Admission, Referral"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "SBAR is a structured communication tool for clear, concise handover and escalation.",
+    "tags": [
+      "communication",
+      "SBAR"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q099",
+    "courseCode": "PRO401",
+    "courseTitle": "Professionalism & Ethics",
+    "phase": "clinical",
+    "type": "mcq",
+    "difficulty": "easy",
+    "stem": "A conflict of interest should be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hidden if it is small"
+      },
+      {
+        "id": "B",
+        "text": "Declared transparently to the relevant body"
+      },
+      {
+        "id": "C",
+        "text": "Ignored if the doctor is senior"
+      },
+      {
+        "id": "D",
+        "text": "Resolved by deleting records"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Declaring conflicts allows appropriate management and preserves trust. Undisclosed conflicts undermine professionalism.",
+    "tags": [
+      "professionalism"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "q100",
+    "courseCode": "PRO401",
+    "courseTitle": "Professionalism & Ethics",
+    "phase": "clinical",
+    "type": "sba",
+    "difficulty": "easy",
+    "stem": "Plagiarism in academic work means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Presenting another person’s work or ideas as one’s own"
+      },
+      {
+        "id": "B",
+        "text": "Citing sources correctly"
+      },
+      {
+        "id": "C",
+        "text": "Working in a study group with acknowledgement"
+      },
+      {
+        "id": "D",
+        "text": "Using public-domain material with attribution"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Plagiarism is the unacknowledged use of others’ work or ideas. Proper citation and attribution are essential.",
+    "tags": [
+      "academic integrity"
+    ],
+    "sampleData": true,
+    "sourceNote": "Original sample question for this game. Not reproduced from any past paper.",
+    "verifyFlag": "Sample question written for CMUL Life. Not an official past question. Verify against official course material and local protocols.",
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  }
+]

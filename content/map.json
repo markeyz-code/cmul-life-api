@@ -1,0 +1,1200 @@
+{
+  "id": "main",
+  "version": 1,
+  "name": "CMUL Life · Idi-Araba Campus",
+  "subtitle": "An illustrative campus + hospital wayfinding sandbox",
+  "disclaimer": "This is an illustrative, unofficial sample layout for a game. It does not describe real room numbers, fees or official patient routes. Verify all navigation with official LUTH or CMUL sources.",
+  "width": 2400,
+  "height": 1600,
+  "spawn": {
+    "x": 1180,
+    "y": 1300
+  },
+  "locations": [
+    {
+      "id": "main-gate",
+      "name": "CMUL / LUTH Main Gate",
+      "shortName": "Main Gate",
+      "category": "Gate & transport",
+      "kind": "transport",
+      "x": 1080,
+      "y": 1250,
+      "w": 200,
+      "h": 100,
+      "color": "#FFC53D",
+      "icon": "gate",
+      "description": "Sample main entrance area connecting the campus to Idi-Araba. Security and wayfinding start here.",
+      "entrance": {
+        "x": 1180,
+        "y": 1360
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "eat",
+        "fun",
+        "transport",
+        "work"
+      ]
+    },
+    {
+      "id": "staff-bungalow",
+      "name": "Staff Bungalow (sample)",
+      "shortName": "Staff Bungalow",
+      "category": "Residence",
+      "kind": "residential",
+      "x": 160,
+      "y": 1205,
+      "w": 190,
+      "h": 105,
+      "color": "#E9C46A",
+      "icon": "home",
+      "houseStyle": "bungalow",
+      "description": "A fictional staff bungalow with a hip roof, porch, water tank, generator and small garden. Not a real residence.",
+      "entrance": {
+        "x": 255,
+        "y": 1310
+      },
+      "unlockLevel": 1,
+      "actions": [
+        "rest"
+      ],
+      "sampleData": true,
+      "verifyFlag": "Sample residence only. This is a fictional house for the game; verify all real addresses, access and facilities with the institution."
+    },
+    {
+      "id": "idi-araba-family-house",
+      "name": "Idi-Araba Family House (sample)",
+      "shortName": "Family House",
+      "category": "Residence",
+      "kind": "residential",
+      "x": 390,
+      "y": 1198,
+      "w": 200,
+      "h": 112,
+      "color": "#E76F51",
+      "icon": "home",
+      "houseStyle": "duplex",
+      "description": "A fictional two-storey family house with balconies, a gate, compound and parked car. Not a real family or address.",
+      "entrance": {
+        "x": 490,
+        "y": 1310
+      },
+      "unlockLevel": 1,
+      "actions": [
+        "rest"
+      ],
+      "sampleData": true,
+      "verifyFlag": "Sample residence only. This is a fictional house for the game; verify all real addresses, access and facilities with the institution."
+    },
+    {
+      "id": "guest-house",
+      "name": "CMUL Guest House (sample)",
+      "shortName": "Guest House",
+      "category": "Residence",
+      "kind": "residential",
+      "x": 710,
+      "y": 1205,
+      "w": 170,
+      "h": 105,
+      "color": "#2A9D8F",
+      "icon": "home",
+      "houseStyle": "bungalow",
+      "description": "A fictional guest house for the game with a porch, water tank and gated compound. Not a real booking or residence.",
+      "entrance": {
+        "x": 795,
+        "y": 1310
+      },
+      "unlockLevel": 1,
+      "actions": [
+        "rest",
+        "shower",
+        "toilet"
+      ],
+      "sampleData": true,
+      "verifyFlag": "Sample residence only. This is a fictional house for the game; verify all real addresses, access and facilities with the institution."
+    },
+    {
+      "id": "security-post",
+      "name": "Security Post",
+      "shortName": "Security",
+      "category": "Gate & transport",
+      "kind": "support",
+      "x": 900,
+      "y": 1170,
+      "w": 150,
+      "h": 90,
+      "color": "#F7F1E3",
+      "icon": "security",
+      "description": "Sample security point. Ask for directions if you are lost or need help after hours.",
+      "entrance": {
+        "x": 975,
+        "y": 1270
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": []
+    },
+    {
+      "id": "idi-araba",
+      "name": "Idi-Araba Junction",
+      "shortName": "Idi-Araba",
+      "category": "Gate & transport",
+      "kind": "outdoor",
+      "x": 1100,
+      "y": 1470,
+      "w": 260,
+      "h": 95,
+      "color": "#FFC53D",
+      "icon": "bus",
+      "description": "Sample surrounding neighbourhood context: transport, food and everyday campus errands.",
+      "entrance": {
+        "x": 1230,
+        "y": 1455
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "eat",
+        "fun",
+        "transport",
+        "work"
+      ]
+    },
+    {
+      "id": "transport-park",
+      "name": "Transport Park",
+      "shortName": "Transport",
+      "category": "Gate & transport",
+      "kind": "transport",
+      "x": 420,
+      "y": 1470,
+      "w": 260,
+      "h": 95,
+      "color": "#FFB020",
+      "icon": "bus",
+      "description": "Sample bus and keke gathering point. Transport delays are simulated in-game.",
+      "entrance": {
+        "x": 550,
+        "y": 1455
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "transport",
+        "work"
+      ]
+    },
+    {
+      "id": "food-stalls",
+      "name": "Idi-Araba Food Stalls",
+      "shortName": "Food Stalls",
+      "category": "Food",
+      "kind": "social",
+      "x": 700,
+      "y": 1470,
+      "w": 180,
+      "h": 95,
+      "color": "#FF5A36",
+      "icon": "food",
+      "description": "Sample food stalls for a quick meal. All prices in CMUL Life are fictional Game Naira.",
+      "entrance": {
+        "x": 790,
+        "y": 1455
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "eat",
+        "work",
+        "fun"
+      ]
+    },
+    {
+      "id": "market",
+      "name": "Idi-Araba Market",
+      "shortName": "Market",
+      "category": "Food",
+      "kind": "social",
+      "x": 900,
+      "y": 1470,
+      "w": 180,
+      "h": 95,
+      "color": "#FF7043",
+      "icon": "market",
+      "description": "Sample market area for food and supplies. This is not a real vendor directory.",
+      "entrance": {
+        "x": 990,
+        "y": 1455
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "eat",
+        "work"
+      ]
+    },
+    {
+      "id": "info-desk",
+      "name": "Information Desk",
+      "shortName": "Info Desk",
+      "category": "Support",
+      "kind": "support",
+      "x": 1320,
+      "y": 1210,
+      "w": 190,
+      "h": 95,
+      "color": "#F7F1E3",
+      "icon": "info",
+      "description": "Sample information point. A good first stop when you do not know which clinic or office to visit.",
+      "entrance": {
+        "x": 1415,
+        "y": 1320
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": []
+    },
+    {
+      "id": "luth-entrance",
+      "name": "LUTH Entrance (sample)",
+      "shortName": "LUTH Gate",
+      "category": "Gate & transport",
+      "kind": "transport",
+      "x": 1950,
+      "y": 1180,
+      "w": 250,
+      "h": 100,
+      "color": "#1D4ED8",
+      "icon": "gate",
+      "description": "Sample hospital-side entrance marker for wayfinding practice. Verify the real entrance in person.",
+      "entrance": {
+        "x": 2075,
+        "y": 1290
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": []
+    },
+    {
+      "id": "lecture-theatre-1",
+      "name": "Lecture Theatre 1",
+      "shortName": "LT 1",
+      "category": "Lecture",
+      "kind": "academic",
+      "x": 180,
+      "y": 180,
+      "w": 280,
+      "h": 160,
+      "color": "#0B3D2E",
+      "icon": "book",
+      "description": "Sample lecture theatre used for MBBS lectures and timed lecture sprints.",
+      "entrance": {
+        "x": 320,
+        "y": 360
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "study"
+      ]
+    },
+    {
+      "id": "lecture-theatre-2",
+      "name": "Lecture Theatre 2",
+      "shortName": "LT 2",
+      "category": "Lecture",
+      "kind": "academic",
+      "x": 520,
+      "y": 180,
+      "w": 260,
+      "h": 160,
+      "color": "#0B3D2E",
+      "icon": "book",
+      "description": "Sample second lecture theatre for paraclinical and clinical teaching sessions.",
+      "entrance": {
+        "x": 650,
+        "y": 360
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "study"
+      ]
+    },
+    {
+      "id": "anatomy-dissection",
+      "name": "Anatomy Dissection Hall",
+      "shortName": "Dissection",
+      "category": "Laboratory",
+      "kind": "academic",
+      "x": 180,
+      "y": 450,
+      "w": 280,
+      "h": 180,
+      "color": "#7C3AED",
+      "icon": "flask",
+      "description": "Sample anatomy practical space for dissection-bench challenges. All cases are fictional.",
+      "entrance": {
+        "x": 320,
+        "y": 660
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "study"
+      ]
+    },
+    {
+      "id": "physiology-lab",
+      "name": "Physiology Laboratory",
+      "shortName": "Physio Lab",
+      "category": "Laboratory",
+      "kind": "academic",
+      "x": 520,
+      "y": 450,
+      "w": 240,
+      "h": 170,
+      "color": "#0EA5E9",
+      "icon": "flask",
+      "description": "Sample physiology practical lab for learning stations and data interpretation drills.",
+      "entrance": {
+        "x": 640,
+        "y": 650
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "study"
+      ]
+    },
+    {
+      "id": "biochemistry-lab",
+      "name": "Biochemistry Laboratory",
+      "shortName": "Biochem Lab",
+      "category": "Laboratory",
+      "kind": "academic",
+      "x": 810,
+      "y": 450,
+      "w": 250,
+      "h": 170,
+      "color": "#14B8A6",
+      "icon": "flask",
+      "description": "Sample biochemistry lab for metabolic pathway and sample-handling mini-games.",
+      "entrance": {
+        "x": 935,
+        "y": 650
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "study"
+      ]
+    },
+    {
+      "id": "cmul-library",
+      "name": "CMUL Library",
+      "shortName": "Library",
+      "category": "Learning",
+      "kind": "academic",
+      "x": 180,
+      "y": 780,
+      "w": 320,
+      "h": 160,
+      "color": "#1D4ED8",
+      "icon": "book",
+      "description": "Sample study space. Study sessions here raise knowledge but cost energy and time.",
+      "entrance": {
+        "x": 340,
+        "y": 970
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "study"
+      ]
+    },
+    {
+      "id": "student-union",
+      "name": "Student Union Hub",
+      "shortName": "Union",
+      "category": "Social",
+      "kind": "social",
+      "x": 560,
+      "y": 1020,
+      "w": 230,
+      "h": 140,
+      "color": "#FF5A36",
+      "icon": "people",
+      "description": "Sample student hub for social events, clubs and catching your breath between classes.",
+      "entrance": {
+        "x": 675,
+        "y": 1180
+      },
+      "unlockLevel": 3,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "fun",
+        "study"
+      ]
+    },
+    {
+      "id": "sports-field",
+      "name": "Sports Field",
+      "shortName": "Sports",
+      "category": "Social",
+      "kind": "outdoor",
+      "x": 180,
+      "y": 1020,
+      "w": 300,
+      "h": 140,
+      "color": "#2F9E44",
+      "icon": "ball",
+      "description": "Sample open field for fun and stress relief. Movement in the game is free.",
+      "entrance": {
+        "x": 330,
+        "y": 1180
+      },
+      "unlockLevel": 2,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "fun"
+      ]
+    },
+    {
+      "id": "student-hostel",
+      "name": "Student Hostel (sample)",
+      "shortName": "Hostel",
+      "category": "Residence",
+      "kind": "residential",
+      "x": 560,
+      "y": 780,
+      "w": 260,
+      "h": 180,
+      "color": "#A16207",
+      "icon": "home",
+      "description": "A fictional student residence block with balconies, rooms, water tank and a compound. Rest, shower and reset here; real hostel rules are not depicted.",
+      "entrance": {
+        "x": 690,
+        "y": 980
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "rest",
+        "shower",
+        "toilet",
+        "eat",
+        "fun",
+        "study"
+      ],
+      "houseStyle": "hostel"
+    },
+    {
+      "id": "cafeteria",
+      "name": "Cafeteria",
+      "shortName": "Cafeteria",
+      "category": "Food",
+      "kind": "social",
+      "x": 860,
+      "y": 780,
+      "w": 240,
+      "h": 170,
+      "color": "#FFC53D",
+      "icon": "food",
+      "description": "Sample cafeteria. Buy a fictional meal, socialise, or pick up a side hustle shift.",
+      "entrance": {
+        "x": 980,
+        "y": 970
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "eat",
+        "fun",
+        "work"
+      ]
+    },
+    {
+      "id": "restrooms",
+      "name": "Restrooms",
+      "shortName": "WC",
+      "category": "Amenity",
+      "kind": "support",
+      "x": 1020,
+      "y": 1020,
+      "w": 110,
+      "h": 120,
+      "color": "#F7F1E3",
+      "icon": "restroom",
+      "description": "Sample restroom block. Use the toilet or freshen up; healthy habits earn small rewards.",
+      "entrance": {
+        "x": 1075,
+        "y": 1160
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "toilet",
+        "shower"
+      ]
+    },
+    {
+      "id": "chapel",
+      "name": "Chapel",
+      "shortName": "Chapel",
+      "category": "Worship",
+      "kind": "spiritual",
+      "x": 800,
+      "y": 1020,
+      "w": 130,
+      "h": 130,
+      "color": "#F7F1E3",
+      "icon": "church",
+      "description": "Sample quiet space for reflection. No real service times are represented.",
+      "entrance": {
+        "x": 865,
+        "y": 1170
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": []
+    },
+    {
+      "id": "mosque",
+      "name": "Mosque",
+      "shortName": "Mosque",
+      "category": "Worship",
+      "kind": "spiritual",
+      "x": 960,
+      "y": 1020,
+      "w": 150,
+      "h": 130,
+      "color": "#0B3D2E",
+      "icon": "mosque",
+      "description": "Sample prayer space for reflection and a pause in the day. No real prayer times are represented.",
+      "entrance": {
+        "x": 1035,
+        "y": 1170
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": []
+    },
+    {
+      "id": "luth-ae",
+      "name": "LUTH Accident & Emergency (sample)",
+      "shortName": "A&E",
+      "category": "Emergency",
+      "kind": "clinical",
+      "x": 1320,
+      "y": 185,
+      "w": 320,
+      "h": 200,
+      "color": "#D7263D",
+      "icon": "heart",
+      "description": "A fictional A&E cutaway with a triage bay, stretchers, curtains, relatives and staff. In a real emergency, alert staff immediately — this is not a live queue.",
+      "entrance": {
+        "x": 1480,
+        "y": 400
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [],
+      "interior": true
+    },
+    {
+      "id": "ambulance-bay",
+      "name": "Ambulance Bay",
+      "shortName": "Ambulance",
+      "category": "Emergency",
+      "kind": "clinical",
+      "x": 1680,
+      "y": 190,
+      "w": 170,
+      "h": 120,
+      "color": "#D7263D",
+      "icon": "ambulance",
+      "description": "Sample ambulance bay for emergency flow scenarios. Educational only.",
+      "entrance": {
+        "x": 1765,
+        "y": 330
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": []
+    },
+    {
+      "id": "outpatient-clinic",
+      "name": "Outpatient Clinics",
+      "shortName": "OPD",
+      "category": "Outpatient",
+      "kind": "clinical",
+      "x": 1880,
+      "y": 185,
+      "w": 340,
+      "h": 210,
+      "color": "#1D4ED8",
+      "icon": "stethoscope",
+      "description": "A fictional OPD waiting area with plastic chairs, folders, ceiling fans and several queues. Walk inside and tap patients or staff to talk.",
+      "entrance": {
+        "x": 2050,
+        "y": 400
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [],
+      "interior": true
+    },
+    {
+      "id": "records-registration",
+      "name": "Records & Registration",
+      "shortName": "Records",
+      "category": "Records",
+      "kind": "support",
+      "x": 1320,
+      "y": 550,
+      "w": 260,
+      "h": 160,
+      "color": "#F59E0B",
+      "icon": "folder",
+      "description": "Fictional records counter with a new-card queue, folder runners and results enquiries. Confirm every real requirement with LUTH staff.",
+      "entrance": {
+        "x": 1450,
+        "y": 725
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [],
+      "interior": true
+    },
+    {
+      "id": "cashier",
+      "name": "Cashier & Payments",
+      "shortName": "Cashier",
+      "category": "Payments",
+      "kind": "support",
+      "x": 1640,
+      "y": 550,
+      "w": 210,
+      "h": 160,
+      "color": "#F59E0B",
+      "icon": "cash",
+      "description": "Fictional cashier windows for practising payment flow. All amounts are Game Naira; no real fees or payments are processed.",
+      "entrance": {
+        "x": 1745,
+        "y": 725
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "work"
+      ],
+      "interior": true
+    },
+    {
+      "id": "main-lab",
+      "name": "Main Laboratory",
+      "shortName": "Lab",
+      "category": "Diagnostics",
+      "kind": "clinical",
+      "x": 1900,
+      "y": 550,
+      "w": 300,
+      "h": 160,
+      "color": "#14B8A6",
+      "icon": "flask",
+      "description": "A fictional laboratory bench for practising identity checks, sample routing and result-collection questions. Real tests require clinical staff.",
+      "entrance": {
+        "x": 2050,
+        "y": 725
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [],
+      "interior": true
+    },
+    {
+      "id": "radiology",
+      "name": "Radiology & Imaging",
+      "shortName": "Radiology",
+      "category": "Diagnostics",
+      "kind": "clinical",
+      "x": 1320,
+      "y": 800,
+      "w": 250,
+      "h": 150,
+      "color": "#0EA5E9",
+      "icon": "scan",
+      "description": "A fictional imaging room with a scanner and control desk. Follow official imaging instructions in real life; this is not a real scan.",
+      "entrance": {
+        "x": 1445,
+        "y": 965
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [],
+      "interior": true
+    },
+    {
+      "id": "pharmacy",
+      "name": "Pharmacy",
+      "shortName": "Pharmacy",
+      "category": "Pharmacy",
+      "kind": "clinical",
+      "x": 1640,
+      "y": 800,
+      "w": 220,
+      "h": 150,
+      "color": "#2F9E44",
+      "icon": "pill",
+      "description": "Fictional pharmacy shelves and a dispensing window. Ask the pharmacist about labels in real life; the game never gives real dosing.",
+      "entrance": {
+        "x": 1750,
+        "y": 965
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [],
+      "interior": true
+    },
+    {
+      "id": "wards",
+      "name": "Inpatient Wards",
+      "shortName": "Wards",
+      "category": "Wards",
+      "kind": "clinical",
+      "x": 1920,
+      "y": 795,
+      "w": 300,
+      "h": 160,
+      "color": "#1D4ED8",
+      "icon": "bed",
+      "description": "A fictional ward cutaway with beds, curtains, a nurses station and visitors. Respect privacy, hand hygiene and staff direction.",
+      "entrance": {
+        "x": 2070,
+        "y": 970
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [],
+      "interior": true
+    },
+    {
+      "id": "theatre-complex",
+      "name": "Theatre Complex",
+      "shortName": "Theatres",
+      "category": "Theatre",
+      "kind": "clinical",
+      "x": 1320,
+      "y": 1020,
+      "w": 300,
+      "h": 150,
+      "color": "#7C3AED",
+      "icon": "scalpel",
+      "description": "A fictional restricted theatre suite. It is locked in the game and only shown as a sample cutaway.",
+      "entrance": {
+        "x": 1470,
+        "y": 1190
+      },
+      "unlockLevel": 5,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [],
+      "interior": true
+    },
+    {
+      "id": "doctors-quarters",
+      "name": "Doctors’ Quarters",
+      "shortName": "Quarters",
+      "category": "Quarters",
+      "kind": "residential",
+      "x": 1680,
+      "y": 1020,
+      "w": 260,
+      "h": 150,
+      "color": "#A16207",
+      "icon": "home",
+      "description": "A fictional staff duplex with a balcony, parked car, generator and small compound. Not a real LUTH residence.",
+      "entrance": {
+        "x": 1810,
+        "y": 1190
+      },
+      "unlockLevel": 4,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "rest",
+        "shower",
+        "toilet"
+      ],
+      "houseStyle": "duplex"
+    },
+    {
+      "id": "chemist-kiosk",
+      "name": "Idi-Araba Chemist (sample)",
+      "shortName": "Chemist",
+      "category": "Support",
+      "kind": "support",
+      "x": 1390,
+      "y": 1470,
+      "w": 150,
+      "h": 95,
+      "color": "#2F9E44",
+      "icon": "pill",
+      "description": "Sample neighbourhood chemist kiosk for orientation practice. It is not a real pharmacy directory or medicine source.",
+      "entrance": {
+        "x": 1465,
+        "y": 1455
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": []
+    },
+    {
+      "id": "print-charge",
+      "name": "Print & Charge Point",
+      "shortName": "Print",
+      "category": "Support",
+      "kind": "support",
+      "x": 1560,
+      "y": 1470,
+      "w": 160,
+      "h": 95,
+      "color": "#F59E0B",
+      "icon": "info",
+      "description": "Sample printing, photocopy and phone-charging spot. Useful for document errands around campus.",
+      "entrance": {
+        "x": 1640,
+        "y": 1455
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": []
+    },
+    {
+      "id": "shoe-shine",
+      "name": "Shoe Shine Corner",
+      "shortName": "Shoe Shine",
+      "category": "Social",
+      "kind": "social",
+      "x": 1740,
+      "y": 1470,
+      "w": 140,
+      "h": 95,
+      "color": "#A16207",
+      "icon": "people",
+      "description": "Sample hustle spot. Work here for fictional Game Naira and a lesson in budgeting time.",
+      "entrance": {
+        "x": 1810,
+        "y": 1455
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "work"
+      ]
+    },
+    {
+      "id": "keke-rank",
+      "name": "Idi-Araba Keke Rank",
+      "shortName": "Keke Rank",
+      "category": "Gate & transport",
+      "kind": "transport",
+      "x": 1900,
+      "y": 1470,
+      "w": 170,
+      "h": 95,
+      "color": "#FFC53D",
+      "icon": "bus",
+      "description": "Sample tricycle rank for transport-delay scenarios. No real routes or fares are represented.",
+      "entrance": {
+        "x": 1985,
+        "y": 1455
+      },
+      "unlockLevel": 1,
+      "sampleData": true,
+      "verifyFlag": "Sample layout only. Verify with official LUTH or CMUL signage and staff before relying on this route.",
+      "actions": [
+        "transport",
+        "work"
+      ]
+    }
+  ],
+  "roads": [
+    {
+      "x": 0,
+      "y": 1340,
+      "w": 2400,
+      "h": 110,
+      "label": "IDI-ARABA ROAD",
+      "orientation": "h"
+    },
+    {
+      "x": 1170,
+      "y": 150,
+      "w": 80,
+      "h": 1190,
+      "label": "CAMPUS WAY",
+      "orientation": "v"
+    },
+    {
+      "x": 120,
+      "y": 380,
+      "w": 1090,
+      "h": 55,
+      "label": "ACADEMIC WALK",
+      "orientation": "h"
+    },
+    {
+      "x": 120,
+      "y": 690,
+      "w": 1090,
+      "h": 55,
+      "label": "",
+      "orientation": "h"
+    },
+    {
+      "x": 120,
+      "y": 960,
+      "w": 1090,
+      "h": 50,
+      "label": "",
+      "orientation": "h"
+    },
+    {
+      "x": 1250,
+      "y": 420,
+      "w": 1100,
+      "h": 55,
+      "label": "HEALTH WAY",
+      "orientation": "h"
+    },
+    {
+      "x": 1250,
+      "y": 745,
+      "w": 1100,
+      "h": 55,
+      "label": "",
+      "orientation": "h"
+    },
+    {
+      "x": 1250,
+      "y": 960,
+      "w": 1100,
+      "h": 50,
+      "label": "",
+      "orientation": "h"
+    },
+    {
+      "x": 1250,
+      "y": 1200,
+      "w": 1100,
+      "h": 55,
+      "label": "CLINIC LINK",
+      "orientation": "h"
+    },
+    {
+      "x": 130,
+      "y": 1308,
+      "w": 760,
+      "h": 30,
+      "label": "RESIDENTIAL CLOSE"
+    }
+  ],
+  "ponds": [
+    {
+      "x": 1080,
+      "y": 560,
+      "w": 58,
+      "h": 95
+    },
+    {
+      "x": 220,
+      "y": 300,
+      "w": 42,
+      "h": 35
+    }
+  ],
+  "trees": [
+    {
+      "x": 160,
+      "y": 390,
+      "r": 14
+    },
+    {
+      "x": 470,
+      "y": 390,
+      "r": 16
+    },
+    {
+      "x": 790,
+      "y": 390,
+      "r": 14
+    },
+    {
+      "x": 1000,
+      "y": 360,
+      "r": 12
+    },
+    {
+      "x": 160,
+      "y": 720,
+      "r": 13
+    },
+    {
+      "x": 480,
+      "y": 720,
+      "r": 15
+    },
+    {
+      "x": 1080,
+      "y": 760,
+      "r": 14
+    },
+    {
+      "x": 850,
+      "y": 960,
+      "r": 12
+    },
+    {
+      "x": 480,
+      "y": 975,
+      "r": 12
+    },
+    {
+      "x": 1120,
+      "y": 1000,
+      "r": 11
+    },
+    {
+      "x": 1520,
+      "y": 460,
+      "r": 13
+    },
+    {
+      "x": 1780,
+      "y": 460,
+      "r": 12
+    },
+    {
+      "x": 2200,
+      "y": 460,
+      "r": 14
+    },
+    {
+      "x": 1540,
+      "y": 770,
+      "r": 12
+    },
+    {
+      "x": 1860,
+      "y": 770,
+      "r": 14
+    },
+    {
+      "x": 2270,
+      "y": 770,
+      "r": 12
+    },
+    {
+      "x": 1560,
+      "y": 990,
+      "r": 11
+    },
+    {
+      "x": 1880,
+      "y": 990,
+      "r": 12
+    },
+    {
+      "x": 2300,
+      "y": 990,
+      "r": 12
+    },
+    {
+      "x": 1600,
+      "y": 1210,
+      "r": 12
+    },
+    {
+      "x": 2050,
+      "y": 1210,
+      "r": 13
+    },
+    {
+      "x": 700,
+      "y": 1300,
+      "r": 13
+    },
+    {
+      "x": 1500,
+      "y": 1300,
+      "r": 12
+    },
+    {
+      "x": 250,
+      "y": 1290,
+      "r": 14
+    },
+    {
+      "x": 1300,
+      "y": 1550,
+      "r": 12
+    },
+    {
+      "x": 1500,
+      "y": 1560,
+      "r": 10
+    },
+    {
+      "x": 700,
+      "y": 1565,
+      "r": 11
+    },
+    {
+      "x": 2250,
+      "y": 1500,
+      "r": 13
+    },
+    {
+      "x": 2300,
+      "y": 1560,
+      "r": 10
+    }
+  ],
+  "updatedAt": "2026-10-27T00:00:00.000Z"
+}

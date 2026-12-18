@@ -1,0 +1,123 @@
+[
+  {
+    "id": "osce-hand-hygiene",
+    "title": "Hand hygiene sequence",
+    "courseCode": "IPC",
+    "scenario": "Order the sample hand-hygiene steps used at the start of an OSCE station. This is an educational sequence; follow local infection-control policy in real life.",
+    "timeLimitSeconds": 90,
+    "steps": [
+      "Wet hands with water",
+      "Apply enough soap",
+      "Rub palms and backs of hands",
+      "Clean between fingers and thumbs",
+      "Rinse thoroughly",
+      "Dry with a single-use towel"
+    ],
+    "correctOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "teachingPoint": "Effective hand hygiene covers all surfaces and uses a clean drying method. Verify the local technique with infection-control staff.",
+    "sampleData": true
+  },
+  {
+    "id": "osce-bp",
+    "title": "Blood pressure station",
+    "courseCode": "PHS",
+    "scenario": "Order the sample steps for a BP measurement station. Educational only; real technique must be taught and supervised.",
+    "timeLimitSeconds": 120,
+    "steps": [
+      "Introduce yourself and gain consent",
+      "Rest the patient and position the arm",
+      "Select correct cuff and palpate the brachial artery",
+      "Place cuff and stethoscope correctly",
+      "Inflate, deflate and record the reading",
+      "Thank the patient and document"
+    ],
+    "correctOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "teachingPoint": "Consent, positioning, correct cuff size and accurate documentation are all assessed. Use your local clinical skills protocol.",
+    "sampleData": true
+  },
+  {
+    "id": "osce-history",
+    "title": "Structured history station",
+    "courseCode": "MED",
+    "scenario": "Order the opening sequence for a generic history station. This is not a substitute for real communication-skills teaching.",
+    "timeLimitSeconds": 120,
+    "steps": [
+      "Introduce yourself and confirm identity",
+      "Gain consent and ensure privacy",
+      "Explore the presenting complaint and timeline",
+      "Ask relevant systems and red-flag questions",
+      "Explore impact and patient concerns",
+      "Summarise and agree next steps"
+    ],
+    "correctOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "teachingPoint": "Patient-centred communication, consent and a clear summary are core skills. Verify the expected structure with your clinical skills tutors.",
+    "sampleData": true
+  },
+  {
+    "id": "osce-sbar",
+    "title": "SBAR escalation call",
+    "courseCode": "PRO",
+    "scenario": "Put the SBAR elements into the expected order for a fictional escalation call. No real patient identifiers belong in this game.",
+    "timeLimitSeconds": 90,
+    "steps": [
+      "Situation: identify yourself and the concern",
+      "Background: relevant history and results",
+      "Assessment: what you think is happening",
+      "Recommendation: what you need and by when"
+    ],
+    "correctOrder": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "teachingPoint": "SBAR reduces ambiguity in escalation. Practise with your local team and never enter real patient data here.",
+    "sampleData": true
+  },
+  {
+    "id": "osce-sterile-gloves",
+    "title": "Sterile gloves station",
+    "courseCode": "SUR",
+    "scenario": "Order the sample steps for opening and donning sterile gloves in a simulated skills lab. Educational only; supervised practice is required.",
+    "timeLimitSeconds": 120,
+    "steps": [
+      "Check package integrity and size",
+      "Perform hand hygiene",
+      "Open outer pack on a clean surface",
+      "Don first glove without touching outer surface",
+      "Don second glove using gloved hand",
+      "Check gloves and maintain sterile field"
+    ],
+    "correctOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "teachingPoint": "Sterile technique requires supervised practice. Verify every step with your skills lab and infection-control policy.",
+    "sampleData": true
+  }
+]

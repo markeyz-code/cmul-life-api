@@ -1,0 +1,17 @@
+node_modules
+**/node_modules
+dist
+**/dist
+.git
+.github
+.pnpm-home
+coverage
+*.log
+*.tsbuildinfo
+.env
+.env.*
+.DS_Store
+apps/api/data
+apps/api/uploads
+apps/api/test-results
+docs/screenshots

@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "patient-new-opd-card",
+    "title": "New outpatient card & first clinic visit",
+    "summary": "A fictional adult with a chronic cough attends a first outpatient visit. Practise the sample sequence: information, records, payment, clinic, pharmacy and follow-up. This does not describe real fees or official LUTH procedures.",
+    "mode": "patient",
+    "difficulty": "starter",
+    "estimatedMinutes": 45,
+    "xpReward": 90,
+    "tags": [
+      "registration",
+      "outpatient",
+      "records",
+      "cashier",
+      "pharmacy",
+      "wayfinding"
+    ],
+    "fictionalCase": true,
+    "disclaimer": "Fictional educational scenario for orientation and learning only — not medical advice. No real patient data is used. In an emergency go to the nearest emergency unit.",
+    "verifyFlag": "Sample route and sample case content. Verify with official LUTH or CMUL signage, staff and local protocols.",
+    "startZoneId": "main-gate",
+    "steps": [
+      {
+        "id": "p1-info",
+        "title": "Ask at the information desk",
+        "instruction": "You have a new outpatient appointment paper. Start by asking where new-patient records and registration are handled today.",
+        "type": "navigate",
+        "guide": "Look for the information desk near the main gate. Staff can point you to records.",
+        "why": "The information desk is a sensible first stop when signs or service points have changed.",
+        "targetZoneIds": [
+          "info-desk"
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "p1-docs",
+        "title": "What do you carry to records?",
+        "instruction": "Choose the most useful set of items for a new-patient records visit in this fictional scenario.",
+        "type": "choose",
+        "guide": "Carry the appointment or referral paper, a valid photo ID, and a written list of current medicines and allergies.",
+        "why": "Bringing the right documents reduces repeat trips. Real requirements may differ — ask records staff.",
+        "choices": [
+          {
+            "id": "p1-docs-a",
+            "label": "Appointment/referral paper + photo ID + medicine and allergy list",
+            "correct": true,
+            "feedback": "Correct. You have the core items records staff are likely to ask for."
+          },
+          {
+            "id": "p1-docs-b",
+            "label": "Only a phone photo of a friend’s card",
+            "correct": false,
+            "feedback": "That is not your document and could cause a privacy problem. Use your own identification and appointment paper."
+          },
+          {
+            "id": "p1-docs-c",
+            "label": "Nothing — you can remember everything",
+            "correct": false,
+            "feedback": "A written medicine and allergy list is safer than memory. Ask staff what else is needed."
+          }
+        ],
+        "minutes": 2
+      },
+      {
+        "id": "p1-records",
+        "title": "Find records and registration",
+        "instruction": "Follow the sample signs to the records and registration area. Confirm the correct counter before joining a queue.",
+        "type": "navigate",
+        "guide": "At records, check the signs for new-patient registration or ask a records officer.",
+        "why": "Reading the counter sign before joining saves queue time and wrong turns.",
+        "targetZoneIds": [
+          "records-registration"
+        ],
+        "minutes": 6
+      },
+      {
+        "id": "p1-queue",
+        "title": "Choose the right records queue",
+        "instruction": "There are three queues: new patient registration, results collection, and enquiries. Which do you join?",
+        "type": "queue",
+        "guide": "Join the new-patient registration queue if that is the labelled counter. If unsure, ask a records officer — do not join a queue at random.",
+        "why": "Queues are service-specific. Confirm the label before you commit.",
+        "choices": [
+          {
+            "id": "p1-queue-a",
+            "label": "New-patient registration queue, after confirming the sign",
+            "correct": true,
+            "feedback": "Correct. You confirmed the service before joining.",
+            "minutes": 10
+          },
+          {
+            "id": "p1-queue-b",
+            "label": "Shortest queue, even if it is results collection",
+            "correct": false,
+            "feedback": "The shortest queue may send you back to the start. Match the queue to the service you need."
+          },
+          {
+            "id": "p1-queue-c",
+            "label": "Ask another patient to queue for you",
+            "correct": false,
+            "feedback": "Avoid asking patients to handle your documents. Use the correct service queue or ask staff."
+          }
+        ],
+        "minutes": 5
+      },
+      {
+        "id": "p1-cashier",
+        "title": "Go to the cashier",
+        "instruction": "The records officer gives you a fictional payment slip. Follow the sample route to the cashier and keep the receipt.",
+        "type": "navigate",
+        "guide": "Game Naira payments are fictional. In real life, never assume a fee from this game; confirm at the official cashier.",
+        "why": "Payment points differ by service. Keep every receipt and verify the official amount in real life.",
+        "targetZoneIds": [
+          "cashier"
+        ],
+        "cost": 150,
+        "minutes": 7
+      },
+      {
+        "id": "p1-pay",
+        "title": "Confirm before paying",
+        "instruction": "At the cashier, what is the safest action with a fictional payment slip?",
+        "type": "choose",
+        "guide": "Check your name, the service and the fictional amount before paying, then keep the receipt. This game does not show real fees.",
+        "why": "Checking details before paying prevents paying for the wrong service. Real LUTH fees are not represented here.",
+        "choices": [
+          {
+            "id": "p1-pay-a",
+            "label": "Check name, service and amount; keep the receipt",
+            "correct": true,
+            "feedback": "Correct. You verified the slip and kept proof of payment.",
+            "cost": 150,
+            "minutes": 4
+          },
+          {
+            "id": "p1-pay-b",
+            "label": "Pay quickly without reading the slip",
+            "correct": false,
+            "feedback": "You could pay the wrong bill. Confirm the details first."
+          },
+          {
+            "id": "p1-pay-c",
+            "label": "Throw the receipt away immediately",
+            "correct": false,
+            "feedback": "Keep receipts — you may need them at the clinic or pharmacy."
+          }
+        ],
+        "minutes": 2
+      },
+      {
+        "id": "p1-opd",
+        "title": "Walk to the outpatient clinic",
+        "instruction": "Take the sample route to the outpatient clinic shown on your fictional slip. Look for the clinic name on the board.",
+        "type": "navigate",
+        "guide": "Use the clinic board or ask at the clinic reception. Do not enter a consulting room uninvited.",
+        "why": "Matching the clinic name on the slip to the clinic board prevents waiting in the wrong area.",
+        "targetZoneIds": [
+          "outpatient-clinic"
+        ],
+        "minutes": 8
+      },
+      {
+        "id": "p1-checkin",
+        "title": "Check in at clinic reception",
+        "instruction": "You arrive at the outpatient clinic. What do you do with your folder and receipt?",
+        "type": "choose",
+        "guide": "Present your folder/receipt to the clinic reception or records nurse and follow their instruction about where to wait.",
+        "why": "Clinic teams control the queue. Handing in your folder at the right desk helps you get into the correct queue.",
+        "choices": [
+          {
+            "id": "p1-checkin-a",
+            "label": "Present folder and receipt, then follow the waiting instruction",
+            "correct": true,
+            "feedback": "Correct. The clinic team can now route your folder."
+          },
+          {
+            "id": "p1-checkin-b",
+            "label": "Sit anywhere without telling anyone you arrived",
+            "correct": false,
+            "feedback": "The team may not know you are waiting. Check in first."
+          },
+          {
+            "id": "p1-checkin-c",
+            "label": "Enter the consulting room to find a doctor",
+            "correct": false,
+            "feedback": "That can breach privacy and disrupt care. Wait to be called or ask reception."
+          }
+        ],
+        "minutes": 3
+      },
+      {
+        "id": "p1-wait",
+        "title": "Wait to be called",
+        "instruction": "The waiting area is busy. What helps the clinic run smoothly?",
+        "type": "queue",
+        "guide": "Keep your folder/receipt with you, listen for your name, and ask reception if you have waited far beyond the expected time.",
+        "why": "Listening for your name and asking staff politely is better than repeatedly entering clinical areas.",
+        "choices": [
+          {
+            "id": "p1-wait-a",
+            "label": "Keep documents, listen, and ask reception after a long delay",
+            "correct": true,
+            "feedback": "Correct. You stayed visible to the queue while respecting the clinical area.",
+            "minutes": 25
+          },
+          {
+            "id": "p1-wait-b",
+            "label": "Loudly demand to jump the queue",
+            "correct": false,
+            "feedback": "Disruptive behaviour does not improve triage or clinic flow. Ask staff for help instead."
+          },
+          {
+            "id": "p1-wait-c",
+            "label": "Leave the clinic without telling anyone",
+            "correct": false,
+            "feedback": "You may miss your turn. Tell reception if you must leave."
+          }
+        ],
+        "minutes": 10
+      },
+      {
+        "id": "p1-pharmacy",
+        "title": "Collect any prescribed medicine",
+        "instruction": "The fictional consultation ends with a prescription. Follow the sample route to the pharmacy and confirm the instructions with the pharmacist.",
+        "type": "navigate",
+        "guide": "At the pharmacy, confirm your name and ask the pharmacist to explain how to take the medicine and what to do if something worries you.",
+        "why": "Pharmacists are the right people to explain dispensing instructions. This game never gives medicine instructions.",
+        "targetZoneIds": [
+          "pharmacy"
+        ],
+        "minutes": 10
+      },
+      {
+        "id": "p1-meds",
+        "title": "Learn the medicine label",
+        "instruction": "What is the best pharmacy action in this fictional case?",
+        "type": "choose",
+        "guide": "Confirm your name and ask the pharmacist to explain the label and any warning signs; ask questions if anything is unclear.",
+        "why": "Understanding the label and asking questions supports safer medicine use. Real medicine instructions must come from your clinician and pharmacist.",
+        "choices": [
+          {
+            "id": "p1-meds-a",
+            "label": "Ask the pharmacist to explain the label and check your name",
+            "correct": true,
+            "feedback": "Correct. You used the pharmacist as the medicines expert.",
+            "minutes": 5
+          },
+          {
+            "id": "p1-meds-b",
+            "label": "Copy a friend’s dose because it worked for them",
+            "correct": false,
+            "feedback": "Never use another person’s medicine or dose. Ask your own clinician or pharmacist."
+          },
+          {
+            "id": "p1-meds-c",
+            "label": "Skip the label because the game is not real",
+            "correct": false,
+            "feedback": "The game is not medical advice, but practising label-checking is the lesson."
+          }
+        ],
+        "minutes": 2
+      },
+      {
+        "id": "p1-followup",
+        "title": "Book the next visit",
+        "instruction": "Before leaving, find out how your fictional follow-up appointment should be booked.",
+        "type": "choose",
+        "guide": "Ask the clinic or records officer for the official follow-up process, date window and what to bring. Follow that process.",
+        "why": "Confirming the follow-up route while still on site saves a return trip. Real booking rules must be verified with LUTH/CMUL.",
+        "choices": [
+          {
+            "id": "p1-followup-a",
+            "label": "Ask clinic/records for the official follow-up process and date window",
+            "correct": true,
+            "feedback": "Correct. You left with a clear next step.",
+            "minutes": 5
+          },
+          {
+            "id": "p1-followup-b",
+            "label": "Assume the same time next week without confirming",
+            "correct": false,
+            "feedback": "Do not assume appointment dates. Confirm through official channels."
+          },
+          {
+            "id": "p1-followup-c",
+            "label": "Ask a stranger in the corridor to book it",
+            "correct": false,
+            "feedback": "Use official staff and systems for appointments."
+          }
+        ],
+        "minutes": 3
+      }
+    ],
+    "guide": [
+      {
+        "order": 1,
+        "action": "Ask at the information desk",
+        "note": "Ask where new-patient records and registration are being handled.",
+        "zoneId": "info-desk",
+        "zoneName": "Information Desk"
+      },
+      {
+        "order": 2,
+        "action": "Prepare documents",
+        "note": "Carry your own appointment/referral paper, photo ID, and a written medicine/allergy list."
+      },
+      {
+        "order": 3,
+        "action": "Go to records & registration",
+        "note": "Confirm the new-patient counter before joining any queue.",
+        "zoneId": "records-registration",
+        "zoneName": "Records & Registration"
+      },
+      {
+        "order": 4,
+        "action": "Pay at the cashier if instructed",
+        "note": "The game uses fictional Game Naira. Confirm real fees only with official LUTH/CMUL sources.",
+        "zoneId": "cashier",
+        "zoneName": "Cashier & Payments"
+      },
+      {
+        "order": 5,
+        "action": "Check in at outpatients",
+        "note": "Present the folder/receipt at clinic reception and wait to be called.",
+        "zoneId": "outpatient-clinic",
+        "zoneName": "Outpatient Clinics"
+      },
+      {
+        "order": 6,
+        "action": "Collect medicine at pharmacy",
+        "note": "Confirm the label and ask the pharmacist questions.",
+        "zoneId": "pharmacy",
+        "zoneName": "Pharmacy"
+      },
+      {
+        "order": 7,
+        "action": "Confirm follow-up",
+        "note": "Ask clinic/records for the official follow-up route before leaving.",
+        "zoneId": "records-registration",
+        "zoneName": "Records & Registration"
+      }
+    ],
+    "passScore": 650,
+    "sampleData": true,
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "patient-fever-lab",
+    "title": "Fever, tests & results follow-up",
+    "summary": "A fictional non-emergency fever pathway that teaches the difference between routine care and emergency warning signs, then practises labs, results and pharmacy. Educational only.",
+    "mode": "patient",
+    "difficulty": "intermediate",
+    "estimatedMinutes": 55,
+    "xpReward": 110,
+    "tags": [
+      "fever",
+      "laboratory",
+      "results",
+      "triage",
+      "emergency",
+      "pharmacy"
+    ],
+    "fictionalCase": true,
+    "disclaimer": "Fictional educational scenario for orientation and learning only — not medical advice. No real patient data is used. In an emergency go to the nearest emergency unit.",
+    "verifyFlag": "Sample route and sample case content. Verify with official LUTH or CMUL signage, staff and local protocols.",
+    "startZoneId": "main-gate",
+    "steps": [
+      {
+        "id": "p2-info",
+        "title": "Clarify the right service",
+        "instruction": "For a non-emergency fever follow-up, ask at the information desk which outpatient service handles the appointment on your sample paper.",
+        "type": "navigate",
+        "guide": "Ask for the clinic named on your appointment paper, not just “the doctor”.",
+        "why": "The named clinic and appointment paper are safer anchors than guessing.",
+        "targetZoneIds": [
+          "info-desk"
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "p2-redflags",
+        "title": "Check for emergency warning signs in the scenario",
+        "instruction": "Before settling into a queue, the fictional case asks you to check for red flags. What is the right in-game action?",
+        "type": "choose",
+        "guide": "If this were real and the person had severe breathing difficulty, collapse, confusion or other emergency signs, seek emergency help immediately. Otherwise follow the appointment route.",
+        "why": "Emergency care must not wait for a routine appointment. This is orientation education, not a real triage tool.",
+        "choices": [
+          {
+            "id": "p2-redflags-a",
+            "label": "If emergency warning signs are present, go straight to the nearest emergency unit; otherwise continue the clinic route",
+            "correct": true,
+            "feedback": "Correct. Emergency needs override routine queueing."
+          },
+          {
+            "id": "p2-redflags-b",
+            "label": "Always finish the outpatient queue first, even if the person collapses",
+            "correct": false,
+            "feedback": "That is unsafe. In a real emergency, get immediate help."
+          },
+          {
+            "id": "p2-redflags-c",
+            "label": "Search the game for a diagnosis instead of seeking help",
+            "correct": false,
+            "feedback": "The game cannot diagnose. Seek real clinical help."
+          }
+        ],
+        "minutes": 2
+      },
+      {
+        "id": "p2-triage",
+        "title": "Report to outpatient triage",
+        "instruction": "Follow the sample route to the outpatient clinic. At triage, give a clear story and today’s concern.",
+        "type": "navigate",
+        "guide": "Triage is a clinical prioritisation step. Be honest and concise; do not exaggerate or hide symptoms.",
+        "why": "The triage team, not the loudest voice, decides clinical priority.",
+        "targetZoneIds": [
+          "outpatient-clinic"
+        ],
+        "minutes": 8
+      },
+      {
+        "id": "p2-lab-request",
+        "title": "Understand the test request",
+        "instruction": "The fictional clinician asks for a laboratory test. What should you check before going to the lab?",
+        "type": "choose",
+        "guide": "Check your identity details, which test is requested, any preparation instructions and where to go. Ask staff if unclear.",
+        "why": "Correct identification and preparation reduce rejected samples and repeat visits. Real instructions must come from your clinician.",
+        "choices": [
+          {
+            "id": "p2-lab-request-a",
+            "label": "Check identity, test name, preparation and location with staff",
+            "correct": true,
+            "feedback": "Correct. You clarified the request before leaving the clinic."
+          },
+          {
+            "id": "p2-lab-request-b",
+            "label": "Guess which test is needed from the form",
+            "correct": false,
+            "feedback": "Ask the clinician or lab staff. Guessing can lead to the wrong test or a repeat trip."
+          },
+          {
+            "id": "p2-lab-request-c",
+            "label": "Skip preparations because the game is fictional",
+            "correct": false,
+            "feedback": "The point is to practise confirming preparatory instructions. Always follow your real clinician’s instructions."
+          }
+        ],
+        "minutes": 3
+      },
+      {
+        "id": "p2-lab",
+        "title": "Go to specimen collection",
+        "instruction": "Take the sample route to the main laboratory. Confirm the right window and wait for your turn.",
+        "type": "navigate",
+        "guide": "At the lab, present the request and confirm your identity. Tell staff if you feel unwell during the procedure.",
+        "why": "Lab staff need the request and correct identity to match samples.",
+        "targetZoneIds": [
+          "main-lab"
+        ],
+        "minutes": 10
+      },
+      {
+        "id": "p2-lab-check",
+        "title": "Protect sample identity",
+        "instruction": "What is the best in-game action at specimen collection?",
+        "type": "choose",
+        "guide": "Confirm your name and identifiers, ask what to do next, and follow staff instructions about after-care and result collection.",
+        "why": "Identity checks and clear after-care instructions protect patients and samples.",
+        "choices": [
+          {
+            "id": "p2-lab-check-a",
+            "label": "Confirm identity and ask how/when results will be available",
+            "correct": true,
+            "feedback": "Correct. You clarified the result collection route.",
+            "minutes": 8
+          },
+          {
+            "id": "p2-lab-check-b",
+            "label": "Take someone else’s labelled sample by mistake",
+            "correct": false,
+            "feedback": "Raise any mismatch immediately. Never accept an unverified sample."
+          },
+          {
+            "id": "p2-lab-check-c",
+            "label": "Leave without asking how results are collected",
+            "correct": false,
+            "feedback": "You may create another trip. Ask the lab or clinic how results are returned."
+          }
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "p2-review",
+        "title": "Return to the clinic with your result",
+        "instruction": "Follow staff instructions for collecting the fictional result, then return to the clinic that requested it.",
+        "type": "navigate",
+        "guide": "Do not try to interpret the result alone. Take it back to the requesting clinical team.",
+        "why": "Results belong with the requesting clinician who can interpret them with the full history.",
+        "targetZoneIds": [
+          "outpatient-clinic"
+        ],
+        "minutes": 12
+      },
+      {
+        "id": "p2-pharmacy",
+        "title": "Collect medicine safely",
+        "instruction": "The fictional clinician prescribes medicine. Go to the pharmacy and confirm the label and instructions.",
+        "type": "navigate",
+        "guide": "Ask the pharmacist to explain the label, timing, and what to do if you are worried. This game does not provide real doses.",
+        "why": "The pharmacy is the correct place to clarify dispensing instructions.",
+        "targetZoneIds": [
+          "pharmacy"
+        ],
+        "minutes": 10
+      },
+      {
+        "id": "p2-followup",
+        "title": "Book follow-up",
+        "instruction": "Before leaving, ask how the follow-up should be booked and what warning signs should prompt earlier return in this fictional plan.",
+        "type": "choose",
+        "guide": "Ask the clinic for the official follow-up route and which symptoms should prompt urgent help. Write it down.",
+        "why": "A clear follow-up plan and safety-net advice are part of a safe discharge conversation.",
+        "choices": [
+          {
+            "id": "p2-followup-a",
+            "label": "Ask for official follow-up route and warning signs to return sooner",
+            "correct": true,
+            "feedback": "Correct. You confirmed the next step and safety net.",
+            "minutes": 5
+          },
+          {
+            "id": "p2-followup-b",
+            "label": "Assume no follow-up is needed because the queue was long",
+            "correct": false,
+            "feedback": "Do not assume. Ask the clinical team what the plan is."
+          },
+          {
+            "id": "p2-followup-c",
+            "label": "Ask a cleaner to explain your test result",
+            "correct": false,
+            "feedback": "Use the requesting clinical team or lab for result instructions."
+          }
+        ],
+        "minutes": 3
+      }
+    ],
+    "guide": [
+      {
+        "order": 1,
+        "action": "Information desk",
+        "note": "Ask where the named clinic is and check for emergency signs first.",
+        "zoneId": "info-desk",
+        "zoneName": "Information Desk"
+      },
+      {
+        "order": 2,
+        "action": "Outpatient clinic & triage",
+        "note": "Report to the correct clinic, give a clear history and follow triage directions.",
+        "zoneId": "outpatient-clinic",
+        "zoneName": "Outpatient Clinics"
+      },
+      {
+        "order": 3,
+        "action": "Clarify the test request",
+        "note": "Confirm identity, test name, preparation and location before leaving clinic."
+      },
+      {
+        "order": 4,
+        "action": "Main laboratory",
+        "note": "Present the request, confirm identity and ask how results will be collected.",
+        "zoneId": "main-lab",
+        "zoneName": "Main Laboratory"
+      },
+      {
+        "order": 5,
+        "action": "Return to the requesting clinic",
+        "note": "Take the result back to the clinical team that requested it.",
+        "zoneId": "outpatient-clinic",
+        "zoneName": "Outpatient Clinics"
+      },
+      {
+        "order": 6,
+        "action": "Pharmacy",
+        "note": "Confirm the label and ask the pharmacist about instructions.",
+        "zoneId": "pharmacy",
+        "zoneName": "Pharmacy"
+      },
+      {
+        "order": 7,
+        "action": "Follow-up",
+        "note": "Ask for the official follow-up route and warning symptoms before leaving.",
+        "zoneId": "records-registration",
+        "zoneName": "Records & Registration"
+      }
+    ],
+    "passScore": 650,
+    "sampleData": true,
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "patient-emergency-route",
+    "title": "Emergency route: find help fast",
+    "summary": "A fictional emergency at the gate. Learn why routine queues must be bypassed and how to locate and report to the emergency area. This is not medical advice or a real triage tool.",
+    "mode": "patient",
+    "difficulty": "starter",
+    "estimatedMinutes": 15,
+    "xpReward": 100,
+    "tags": [
+      "emergency",
+      "A&E",
+      "triage",
+      "safety",
+      "wayfinding"
+    ],
+    "fictionalCase": true,
+    "disclaimer": "Fictional emergency orientation scenario. This is not medical advice, triage guidance or an emergency service. In a real emergency, alert staff and go to the nearest emergency unit immediately.",
+    "verifyFlag": "Sample route and sample case content. Verify with official LUTH or CMUL signage, staff and local protocols.",
+    "startZoneId": "main-gate",
+    "steps": [
+      {
+        "id": "p3-decide",
+        "title": "Choose the emergency response",
+        "instruction": "In this fictional emergency scenario, a person near the gate becomes suddenly unwell. What is the first priority?",
+        "type": "choose",
+        "guide": "Alert security or emergency staff immediately and head to the nearest emergency unit. Do not wait in a routine records or pharmacy queue.",
+        "why": "Real emergencies need immediate help. This game is not a triage tool; call for local emergency help.",
+        "choices": [
+          {
+            "id": "p3-decide-a",
+            "label": "Alert security/emergency staff and go straight to the nearest emergency unit",
+            "correct": true,
+            "feedback": "Correct. You prioritised immediate help over routine queues.",
+            "minutes": 2
+          },
+          {
+            "id": "p3-decide-b",
+            "label": "Join the records queue first",
+            "correct": false,
+            "feedback": "Routine registration must not delay emergency help. Alert staff immediately."
+          },
+          {
+            "id": "p3-decide-c",
+            "label": "Buy water at the food stalls and wait",
+            "correct": false,
+            "feedback": "Do not delay emergency help. Alert staff."
+          }
+        ],
+        "minutes": 2
+      },
+      {
+        "id": "p3-ae",
+        "title": "Find the emergency department",
+        "instruction": "Follow the sample signs to the Accident & Emergency area. In real life, go to the nearest emergency unit and alert staff.",
+        "type": "navigate",
+        "guide": "Look for the emergency signage and staff. Ask security if you cannot locate it.",
+        "why": "Emergency departments are designed for urgent assessment, not routine queueing.",
+        "targetZoneIds": [
+          "luth-ae"
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "p3-triage",
+        "title": "Report to triage",
+        "instruction": "At the emergency area, who do you speak to and what do you say?",
+        "type": "choose",
+        "guide": "Speak to the triage nurse or emergency clinician, state what happened, when it started, and give identity and emergency contact details.",
+        "why": "Clear, concise information helps the team. Do not hide or exaggerate symptoms.",
+        "choices": [
+          {
+            "id": "p3-triage-a",
+            "label": "Tell the triage nurse what happened and when, with identity/contact details",
+            "correct": true,
+            "feedback": "Correct. The team can start prioritising care."
+          },
+          {
+            "id": "p3-triage-b",
+            "label": "Wait silently in the corner until someone notices",
+            "correct": false,
+            "feedback": "Speak up immediately in an emergency."
+          },
+          {
+            "id": "p3-triage-c",
+            "label": "Argue that you arrived before ambulances",
+            "correct": false,
+            "feedback": "Triage prioritises clinical urgency, not arrival time."
+          }
+        ],
+        "minutes": 2
+      },
+      {
+        "id": "p3-priority",
+        "title": "Understand triage priority",
+        "instruction": "The fictional waiting area has several patients. How should the queue work?",
+        "type": "queue",
+        "guide": "Triage staff prioritise by clinical urgency. Follow their direction and do not obstruct care.",
+        "why": "Emergency triage is not first-come-first-served. Staff may reassess patients as conditions change.",
+        "choices": [
+          {
+            "id": "p3-priority-a",
+            "label": "Follow triage priority and tell staff if the person’s condition changes",
+            "correct": true,
+            "feedback": "Correct. You respected clinical prioritisation and escalation.",
+            "minutes": 6
+          },
+          {
+            "id": "p3-priority-b",
+            "label": "Insist on first-come-first-served for everyone",
+            "correct": false,
+            "feedback": "Emergency care uses urgency-based prioritisation."
+          },
+          {
+            "id": "p3-priority-c",
+            "label": "Block the treatment area until you are seen",
+            "correct": false,
+            "feedback": "That can harm others and delay care. Speak calmly to staff."
+          }
+        ],
+        "minutes": 6
+      },
+      {
+        "id": "p3-follow",
+        "title": "Follow the team’s instructions",
+        "instruction": "The fictional team asks a relative to provide more information and wait in a designated area. What do you do?",
+        "type": "choose",
+        "guide": "Follow instructions, stay reachable, give accurate information, and ask a staff member where to wait and for updates.",
+        "why": "Emergency teams need space. Staying reachable and calm helps them contact you.",
+        "choices": [
+          {
+            "id": "p3-follow-a",
+            "label": "Give accurate details, stay reachable and wait where staff direct",
+            "correct": true,
+            "feedback": "Correct. You supported the team without obstructing care."
+          },
+          {
+            "id": "p3-follow-b",
+            "label": "Wander into restricted areas looking for answers",
+            "correct": false,
+            "feedback": "Restricted clinical areas can compromise privacy and safety. Ask staff."
+          },
+          {
+            "id": "p3-follow-c",
+            "label": "Leave without telling anyone how to reach you",
+            "correct": false,
+            "feedback": "The team may need consent or information. Stay reachable."
+          }
+        ],
+        "minutes": 5
+      }
+    ],
+    "guide": [
+      {
+        "order": 1,
+        "action": "Alert staff immediately",
+        "note": "Tell security/emergency staff, call for local emergency help, and do not queue for routine services."
+      },
+      {
+        "order": 2,
+        "action": "Go to the nearest emergency unit",
+        "note": "In game: follow signs to the sample A&E. In real life: nearest emergency unit.",
+        "zoneId": "luth-ae",
+        "zoneName": "LUTH Accident & Emergency (sample)"
+      },
+      {
+        "order": 3,
+        "action": "Report to triage",
+        "note": "Give a clear account of what happened, when, and emergency contact details.",
+        "zoneId": "luth-ae",
+        "zoneName": "LUTH Accident & Emergency (sample)"
+      },
+      {
+        "order": 4,
+        "action": "Respect triage priority",
+        "note": "Clinical urgency determines order. Tell staff if the person changes."
+      },
+      {
+        "order": 5,
+        "action": "Stay reachable",
+        "note": "Follow directions, avoid restricted areas, and ask staff where to wait."
+      }
+    ],
+    "passScore": 700,
+    "sampleData": true,
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "visitor-find-relative",
+    "title": "Finding a relative on the ward",
+    "summary": "A fictional caregiver arrives to visit a relative. Learn the sample route, privacy expectations and respectful ward behaviour. Ward names and visiting rules must be verified in real life.",
+    "mode": "visitor",
+    "difficulty": "starter",
+    "estimatedMinutes": 30,
+    "xpReward": 75,
+    "tags": [
+      "visitor",
+      "wards",
+      "privacy",
+      "visiting-rules",
+      "wayfinding"
+    ],
+    "fictionalCase": true,
+    "disclaimer": "Fictional educational scenario for orientation and learning only — not medical advice. No real patient data is used. In an emergency go to the nearest emergency unit.",
+    "verifyFlag": "Sample route and sample case content. Verify with official LUTH or CMUL signage, staff and local protocols.",
+    "startZoneId": "main-gate",
+    "steps": [
+      {
+        "id": "v1-info",
+        "title": "Ask for the ward and visiting rules",
+        "instruction": "You are visiting a fictional relative. Start at the information desk and ask for the ward location and current visiting rules.",
+        "type": "navigate",
+        "guide": "Ask at the information desk rather than wandering through clinical areas.",
+        "why": "A clear first stop reduces wrong turns and respects ward security.",
+        "targetZoneIds": [
+          "info-desk"
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "v1-privacy",
+        "title": "Share only what is needed",
+        "instruction": "What should you say at the information desk?",
+        "type": "choose",
+        "guide": "Give the relative’s name and the ward/bed details you were given. Do not demand clinical information or share unnecessary personal data.",
+        "why": "Privacy matters. Hospitals may limit what they disclose over the counter or by phone. Respect their process.",
+        "choices": [
+          {
+            "id": "v1-privacy-a",
+            "label": "Give the relative’s name and known ward details; ask about visiting rules",
+            "correct": true,
+            "feedback": "Correct. You shared only what was needed."
+          },
+          {
+            "id": "v1-privacy-b",
+            "label": "Demand the relative’s full medical record at the front desk",
+            "correct": false,
+            "feedback": "Clinical information is handled through appropriate clinical channels and consent."
+          },
+          {
+            "id": "v1-privacy-c",
+            "label": "Ask other visitors to find the ward for you",
+            "correct": false,
+            "feedback": "Use staff and official signage; other visitors cannot verify your access."
+          }
+        ],
+        "minutes": 2
+      },
+      {
+        "id": "v1-ward",
+        "title": "Walk to the ward",
+        "instruction": "Follow the sample route to the inpatient wards. Look for the ward name and the nurses’ station.",
+        "type": "navigate",
+        "guide": "Find the ward entrance and report to the nurses’ station before entering a bay.",
+        "why": "Wards have restricted areas and infection-control rules. Report first.",
+        "targetZoneIds": [
+          "wards"
+        ],
+        "minutes": 8
+      },
+      {
+        "id": "v1-station",
+        "title": "Report at the nurses’ station",
+        "instruction": "You reach the ward. What should you do before going to the bedside?",
+        "type": "choose",
+        "guide": "Report at the nurses’ station, confirm visiting rules, and ask whether it is safe to enter. Follow any hand-hygiene or personal protective equipment instructions.",
+        "why": "Nurses coordinate ward access and can tell you if care is in progress or restrictions apply.",
+        "choices": [
+          {
+            "id": "v1-station-a",
+            "label": "Report at the nurses’ station and follow their instructions",
+            "correct": true,
+            "feedback": "Correct. You protected privacy and ward flow."
+          },
+          {
+            "id": "v1-station-b",
+            "label": "Walk straight to any bed with the same number",
+            "correct": false,
+            "feedback": "Bed numbers can change; ask staff and respect patient privacy."
+          },
+          {
+            "id": "v1-station-c",
+            "label": "Bring loud music to entertain the ward",
+            "correct": false,
+            "feedback": "Keep noise down and follow ward rules."
+          }
+        ],
+        "minutes": 3
+      },
+      {
+        "id": "v1-rules",
+        "title": "Choose respectful visiting behaviour",
+        "instruction": "Which set of actions fits ward visiting rules in this fictional scenario?",
+        "type": "choose",
+        "guide": "Keep noise low, follow hand-hygiene instructions, respect privacy screens, do not touch equipment or other patients, and leave when visiting time ends.",
+        "why": "These behaviours reduce infection risk and protect patient dignity. Real ward rules may differ; follow staff.",
+        "choices": [
+          {
+            "id": "v1-rules-a",
+            "label": "Quiet voice, hand hygiene, privacy, no equipment handling, leave on time",
+            "correct": true,
+            "feedback": "Correct. You respected privacy, safety and ward flow.",
+            "minutes": 15
+          },
+          {
+            "id": "v1-rules-b",
+            "label": "Take photos of other patients for social media",
+            "correct": false,
+            "feedback": "Never photograph patients or clinical areas without explicit permission."
+          },
+          {
+            "id": "v1-rules-c",
+            "label": "Bring children to wander around the ward unattended",
+            "correct": false,
+            "feedback": "Follow ward restrictions and supervise any visitor allowed in."
+          }
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "v1-leave",
+        "title": "Leave well",
+        "instruction": "Visiting time ends. What is the best exit?",
+        "type": "choose",
+        "guide": "Tell the relative and staff you are leaving, follow hand-hygiene directions, and leave by the visitor route quietly.",
+        "why": "Simple closure helps the ward know who is present and keeps the environment calm.",
+        "choices": [
+          {
+            "id": "v1-leave-a",
+            "label": "Tell the relative and staff, then leave by the visitor route",
+            "correct": true,
+            "feedback": "Correct. You closed the visit respectfully.",
+            "minutes": 4
+          },
+          {
+            "id": "v1-leave-b",
+            "label": "Hide in the bathroom until after the ward locks down",
+            "correct": false,
+            "feedback": "That creates a safety and privacy problem. Leave when visiting time ends."
+          },
+          {
+            "id": "v1-leave-c",
+            "label": "Use a restricted staff corridor for a shortcut",
+            "correct": false,
+            "feedback": "Use visitor routes or ask staff."
+          }
+        ],
+        "minutes": 3
+      }
+    ],
+    "guide": [
+      {
+        "order": 1,
+        "action": "Information desk",
+        "note": "Ask for ward location and current visiting rules.",
+        "zoneId": "info-desk",
+        "zoneName": "Information Desk"
+      },
+      {
+        "order": 2,
+        "action": "Share only needed details",
+        "note": "Give the relative’s name and known ward details; respect privacy."
+      },
+      {
+        "order": 3,
+        "action": "Go to wards",
+        "note": "Follow sample signs and find the nurses’ station.",
+        "zoneId": "wards",
+        "zoneName": "Inpatient Wards"
+      },
+      {
+        "order": 4,
+        "action": "Report at nurses’ station",
+        "note": "Confirm visiting rules, hand hygiene and whether it is safe to enter.",
+        "zoneId": "wards",
+        "zoneName": "Inpatient Wards"
+      },
+      {
+        "order": 5,
+        "action": "Visit respectfully",
+        "note": "Quiet voice, privacy, no equipment, leave at the end of visiting time."
+      },
+      {
+        "order": 6,
+        "action": "Leave well",
+        "note": "Tell staff and follow the visitor route."
+      }
+    ],
+    "passScore": 650,
+    "sampleData": true,
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "visitor-caregiver-run",
+    "title": "Caregiver support run",
+    "summary": "A fictional caregiver plans a visit, checks ward rules, buys permitted supplies, supports respectfully and confirms the next step. All facilities and rules are sample data.",
+    "mode": "visitor",
+    "difficulty": "intermediate",
+    "estimatedMinutes": 40,
+    "xpReward": 95,
+    "tags": [
+      "visitor",
+      "caregiver",
+      "wards",
+      "cafeteria",
+      "records",
+      "privacy"
+    ],
+    "fictionalCase": true,
+    "disclaimer": "Fictional educational scenario for orientation and learning only — not medical advice. No real patient data is used. In an emergency go to the nearest emergency unit.",
+    "verifyFlag": "Sample route and sample case content. Verify with official LUTH or CMUL signage, staff and local protocols.",
+    "startZoneId": "main-gate",
+    "steps": [
+      {
+        "id": "v2-info",
+        "title": "Plan the visit and support run",
+        "instruction": "Ask the information desk for the relative’s ward location, current visiting hours and what items are permitted on the ward.",
+        "type": "navigate",
+        "guide": "Get the visiting window and item rules before buying food or supplies.",
+        "why": "Planning prevents waste and awkward trips back through security.",
+        "targetZoneIds": [
+          "info-desk"
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "v2-ask",
+        "title": "What should you confirm?",
+        "instruction": "Which questions are appropriate at the information desk?",
+        "type": "choose",
+        "guide": "Ask about ward location, visiting hours and permitted items. Ask the clinical team — not the front desk — for clinical updates.",
+        "why": "Front-desk staff can give logistics. Clinical information follows privacy and consent rules.",
+        "choices": [
+          {
+            "id": "v2-ask-a",
+            "label": "Ask about ward location, visiting hours and permitted items",
+            "correct": true,
+            "feedback": "Correct. You kept the request to logistics."
+          },
+          {
+            "id": "v2-ask-b",
+            "label": "Demand a diagnosis over the counter",
+            "correct": false,
+            "feedback": "Clinical updates go through appropriate clinical channels."
+          },
+          {
+            "id": "v2-ask-c",
+            "label": "Ask another visitor to share patient information",
+            "correct": false,
+            "feedback": "Do not seek or share patient information informally."
+          }
+        ],
+        "minutes": 2
+      },
+      {
+        "id": "v2-ward",
+        "title": "Go to the ward",
+        "instruction": "Follow the sample route to the ward and report at the nurses’ station.",
+        "type": "navigate",
+        "guide": "Report at the nurses’ station before bringing items to a bedside.",
+        "why": "Ward staff can confirm whether food or items are safe for the patient.",
+        "targetZoneIds": [
+          "wards"
+        ],
+        "minutes": 8
+      },
+      {
+        "id": "v2-food-rules",
+        "title": "Check before bringing food",
+        "instruction": "You plan to buy food for your relative. What should you do first?",
+        "type": "choose",
+        "guide": "Ask the nurses’ station whether food or drink is allowed and whether there are dietary restrictions. Follow their answer.",
+        "why": "Some patients have restrictions. Ward staff are the right people to confirm. The game does not give dietary advice.",
+        "choices": [
+          {
+            "id": "v2-food-rules-a",
+            "label": "Ask ward staff about permitted food and dietary restrictions first",
+            "correct": true,
+            "feedback": "Correct. You checked before buying."
+          },
+          {
+            "id": "v2-food-rules-b",
+            "label": "Buy a large spicy meal without checking",
+            "correct": false,
+            "feedback": "Check first — restrictions may apply."
+          },
+          {
+            "id": "v2-food-rules-c",
+            "label": "Bring medicine from a roadside seller",
+            "correct": false,
+            "feedback": "Never source medicines informally. Use official pharmacy and clinical channels."
+          }
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "v2-food",
+        "title": "Buy food and water",
+        "instruction": "Walk to the cafeteria and buy a sealed meal/drink for yourself or as permitted. Keep the receipt.",
+        "type": "navigate",
+        "guide": "Use the sample cafeteria. Food and money are fictional game elements; no real menu or prices are represented.",
+        "why": "Keeping receipts and choosing sealed items is helpful in a busy hospital environment.",
+        "targetZoneIds": [
+          "cafeteria"
+        ],
+        "cost": 250,
+        "minutes": 8
+      },
+      {
+        "id": "v2-return",
+        "title": "Return with the items",
+        "instruction": "Return to the ward and follow hand hygiene and staff instructions before entering.",
+        "type": "navigate",
+        "guide": "Report back at the nurses’ station with what you bought. Enter only when staff confirm it is okay.",
+        "why": "Check again before entering — the clinical situation may have changed while you were away.",
+        "targetZoneIds": [
+          "wards"
+        ],
+        "minutes": 8
+      },
+      {
+        "id": "v2-visit",
+        "title": "Support respectfully",
+        "instruction": "During the visit, what is the best support you can give?",
+        "type": "choose",
+        "guide": "Help with permitted non-clinical tasks, listen, keep the space calm, and encourage the patient to ask the clinical team about their care.",
+        "why": "Support is valuable, but clinical decisions belong with the patient and clinical team.",
+        "choices": [
+          {
+            "id": "v2-visit-a",
+            "label": "Help with non-clinical tasks and encourage questions to the clinical team",
+            "correct": true,
+            "feedback": "Correct. You supported without interfering in care.",
+            "minutes": 12
+          },
+          {
+            "id": "v2-visit-b",
+            "label": "Tell the patient to stop a medicine because you read something online",
+            "correct": false,
+            "feedback": "Never advise stopping or changing prescribed medicine. Direct concerns to the clinical team."
+          },
+          {
+            "id": "v2-visit-c",
+            "label": "Move equipment to make more space",
+            "correct": false,
+            "feedback": "Do not move clinical equipment. Ask staff for help."
+          }
+        ],
+        "minutes": 5
+      },
+      {
+        "id": "v2-next",
+        "title": "Find the follow-up/support route",
+        "instruction": "Before leaving, find out how the relative’s next appointment or support errand should be handled.",
+        "type": "navigate",
+        "guide": "Ask at records or the clinic for the official follow-up route. Do not assume a date.",
+        "why": "Confirming the next step with official staff prevents missed appointments.",
+        "targetZoneIds": [
+          "records-registration"
+        ],
+        "minutes": 8
+      },
+      {
+        "id": "v2-close",
+        "title": "Close the support run",
+        "instruction": "What should you take away and who should you tell?",
+        "type": "choose",
+        "guide": "Write down the official next-step information, ask any permitted logistics questions, and tell the ward you are leaving.",
+        "why": "A written next step and a clear handover of information to the patient/caregiver reduces confusion.",
+        "choices": [
+          {
+            "id": "v2-close-a",
+            "label": "Write down the official next step and tell the ward you are leaving",
+            "correct": true,
+            "feedback": "Correct. You closed the loop.",
+            "minutes": 5
+          },
+          {
+            "id": "v2-close-b",
+            "label": "Leave without telling staff",
+            "correct": false,
+            "feedback": "Tell ward staff when leaving the visiting area."
+          },
+          {
+            "id": "v2-close-c",
+            "label": "Promise the patient a diagnosis",
+            "correct": false,
+            "feedback": "Do not make clinical promises. Encourage discussion with the clinical team."
+          }
+        ],
+        "minutes": 3
+      }
+    ],
+    "guide": [
+      {
+        "order": 1,
+        "action": "Information desk",
+        "note": "Ask for ward, visiting hours and permitted items.",
+        "zoneId": "info-desk",
+        "zoneName": "Information Desk"
+      },
+      {
+        "order": 2,
+        "action": "Ward",
+        "note": "Report at nurses’ station and check food/items rules.",
+        "zoneId": "wards",
+        "zoneName": "Inpatient Wards"
+      },
+      {
+        "order": 3,
+        "action": "Cafeteria",
+        "note": "Buy only permitted, sealed items; keep receipts.",
+        "zoneId": "cafeteria",
+        "zoneName": "Cafeteria"
+      },
+      {
+        "order": 4,
+        "action": "Return to ward",
+        "note": "Hand hygiene, report to nurses, respect privacy.",
+        "zoneId": "wards",
+        "zoneName": "Inpatient Wards"
+      },
+      {
+        "order": 5,
+        "action": "Records / clinic",
+        "note": "Confirm the official follow-up or support route.",
+        "zoneId": "records-registration",
+        "zoneName": "Records & Registration"
+      },
+      {
+        "order": 6,
+        "action": "Leave well",
+        "note": "Write down next steps and tell ward staff you are leaving."
+      }
+    ],
+    "passScore": 650,
+    "sampleData": true,
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "shift-ae-night",
+    "title": "House officer: A&E night call",
+    "summary": "A fictional night-shift simulation about triage, escalation, teamwork, referral writing and handover. It deliberately avoids real clinical instructions and is not a protocol.",
+    "mode": "practitioner",
+    "difficulty": "intermediate",
+    "estimatedMinutes": 40,
+    "xpReward": 130,
+    "tags": [
+      "practitioner",
+      "A&E",
+      "triage",
+      "SBAR",
+      "referral",
+      "handover",
+      "teamwork"
+    ],
+    "fictionalCase": true,
+    "disclaimer": "Fictional educational scenario for orientation and learning only — not medical advice. No real patient data is used. In an emergency go to the nearest emergency unit.",
+    "verifyFlag": "Sample route and sample case content. Verify with official LUTH or CMUL signage, staff and local protocols.",
+    "startZoneId": "luth-ae",
+    "steps": [
+      {
+        "id": "s1-triage",
+        "title": "Prioritise the sickest patient",
+        "instruction": "You are a fictional house officer starting a night shift. Two patients arrive: one is talking and walking, another looks critically unwell. Who do you assess first after calling for senior help?",
+        "type": "choose",
+        "guide": "Call for senior help and assess the critically unwell patient first, starting with danger signs and ABCDE. Never practise outside your competence or supervision.",
+        "why": "Triage is based on clinical urgency. In real life, follow local protocols and escalate early.",
+        "choices": [
+          {
+            "id": "s1-triage-a",
+            "label": "Call for senior help and assess the critically unwell patient first using ABCDE",
+            "correct": true,
+            "feedback": "Correct. Urgency and early escalation come first."
+          },
+          {
+            "id": "s1-triage-b",
+            "label": "See the walking patient first because they are calmer",
+            "correct": false,
+            "feedback": "Calm does not mean well. Assess urgency, not noise."
+          },
+          {
+            "id": "s1-triage-c",
+            "label": "Wait for the queue to sort itself out",
+            "correct": false,
+            "feedback": "A clinician must activate the emergency response and escalate."
+          }
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "s1-identity",
+        "title": "Confirm identity and consent",
+        "instruction": "Before assessment, what must you confirm?",
+        "type": "choose",
+        "guide": "Confirm patient identity, explain who you are and what you are doing, and seek consent where possible. Use an interpreter if needed.",
+        "why": "Identity and consent are core safety steps, even in emergencies where care may proceed under local policy.",
+        "choices": [
+          {
+            "id": "s1-identity-a",
+            "label": "Confirm identity, introduce yourself, explain and seek consent",
+            "correct": true,
+            "feedback": "Correct. Safety and communication are clinical skills."
+          },
+          {
+            "id": "s1-identity-b",
+            "label": "Skip introductions to save time on every patient",
+            "correct": false,
+            "feedback": "Communication is part of safe care."
+          },
+          {
+            "id": "s1-identity-c",
+            "label": "Assume the patient knows who you are",
+            "correct": false,
+            "feedback": "Introduce yourself and your role."
+          }
+        ],
+        "minutes": 3
+      },
+      {
+        "id": "s1-escalate",
+        "title": "Escalate early",
+        "instruction": "The fictional patient’s condition is outside your current competence. What do you do?",
+        "type": "choose",
+        "guide": "Call your senior/appropriate specialty immediately using SBAR, start only the interventions within your competence and local protocol, and document.",
+        "why": "Early escalation is safer than improvised care. The game does not teach real clinical interventions.",
+        "choices": [
+          {
+            "id": "s1-escalate-a",
+            "label": "Call senior/specialty with SBAR and follow local emergency protocol",
+            "correct": true,
+            "feedback": "Correct. You escalated clearly and early."
+          },
+          {
+            "id": "s1-escalate-b",
+            "label": "Try a procedure you have never done to save time",
+            "correct": false,
+            "feedback": "Never practise outside competence. Escalate."
+          },
+          {
+            "id": "s1-escalate-c",
+            "label": "Wait until the end of the shift to mention it",
+            "correct": false,
+            "feedback": "Escalate immediately when concern arises."
+          }
+        ],
+        "minutes": 5
+      },
+      {
+        "id": "s1-teamwork",
+        "title": "Coordinate the team",
+        "instruction": "The nurse, porter and senior are all involved. What makes the team work?",
+        "type": "choose",
+        "guide": "Use closed-loop communication, name roles, confirm instructions, share a mental model and speak up when something is unsafe.",
+        "why": "Closed-loop communication and psychological safety reduce error in high-pressure teams.",
+        "choices": [
+          {
+            "id": "s1-teamwork-a",
+            "label": "Name roles, confirm instructions back and invite concerns",
+            "correct": true,
+            "feedback": "Correct. Clear communication reduces error."
+          },
+          {
+            "id": "s1-teamwork-b",
+            "label": "Give several verbal orders at once without confirmation",
+            "correct": false,
+            "feedback": "Use closed-loop communication and prioritise."
+          },
+          {
+            "id": "s1-teamwork-c",
+            "label": "Ignore the nurse’s concern because of hierarchy",
+            "correct": false,
+            "feedback": "Speak up and listen — hierarchy must not silence safety concerns."
+          }
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "s1-referral",
+        "title": "Write the referral",
+        "instruction": "You need a fictional specialty review. Which referral is strongest?",
+        "type": "choose",
+        "guide": "A concise SBAR referral stating the situation, relevant background, assessment and a clear recommendation/request, with urgency and contact details.",
+        "why": "SBAR makes referrals actionable and reduces call-backs.",
+        "choices": [
+          {
+            "id": "s1-referral-a",
+            "label": "SBAR with urgency, relevant background and a clear request",
+            "correct": true,
+            "feedback": "Correct. The referral is structured and actionable."
+          },
+          {
+            "id": "s1-referral-b",
+            "label": "“Patient is sick, please come” with no details",
+            "correct": false,
+            "feedback": "Include enough structured information for the receiving team."
+          },
+          {
+            "id": "s1-referral-c",
+            "label": "Send a full 20-page chart without a question",
+            "correct": false,
+            "feedback": "Be concise and state the question."
+          }
+        ],
+        "minutes": 5
+      },
+      {
+        "id": "s1-handover",
+        "title": "Write the shift handover",
+        "instruction": "Write a short SBAR handover for the fictional patient. Include at least three of: situation, background, assessment, recommendation, escalation plan, pending results. This is documentation practice, not real patient data.",
+        "type": "write",
+        "guide": "Use SBAR. Do not include real patient identifiers anywhere in the game.",
+        "why": "A structured handover improves continuity and patient safety.",
+        "expectedTerms": [
+          "situation",
+          "background",
+          "assessment",
+          "recommendation",
+          "escalation",
+          "pending"
+        ],
+        "minutes": 8
+      }
+    ],
+    "guide": [
+      {
+        "order": 1,
+        "action": "Triage and escalate",
+        "note": "Call for senior help; assess urgent patients first using ABCDE within your competence.",
+        "zoneId": "luth-ae",
+        "zoneName": "LUTH Accident & Emergency (sample)"
+      },
+      {
+        "order": 2,
+        "action": "Identity and consent",
+        "note": "Introduce yourself, confirm identity and explain."
+      },
+      {
+        "order": 3,
+        "action": "Use SBAR",
+        "note": "Situation, Background, Assessment, Recommendation for referrals."
+      },
+      {
+        "order": 4,
+        "action": "Teamwork",
+        "note": "Closed-loop communication, named roles, speak up for safety."
+      },
+      {
+        "order": 5,
+        "action": "Handover",
+        "note": "Structured SBAR; include escalation and pending results.",
+        "zoneId": "wards",
+        "zoneName": "Inpatient Wards"
+      }
+    ],
+    "passScore": 700,
+    "sampleData": true,
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "shift-ward-round",
+    "title": "Ward round & safe discharge",
+    "summary": "A fictional ward-round shift covering preparation, safety checks, pharmacist collaboration, discharge teach-back, referral letters and handover. Educational only; not a clinical protocol.",
+    "mode": "practitioner",
+    "difficulty": "advanced",
+    "estimatedMinutes": 45,
+    "xpReward": 140,
+    "tags": [
+      "practitioner",
+      "ward-round",
+      "discharge",
+      "referral",
+      "pharmacy",
+      "handover"
+    ],
+    "fictionalCase": true,
+    "disclaimer": "Fictional educational scenario for orientation and learning only — not medical advice. No real patient data is used. In an emergency go to the nearest emergency unit.",
+    "verifyFlag": "Sample route and sample case content. Verify with official LUTH or CMUL signage, staff and local protocols.",
+    "startZoneId": "wards",
+    "steps": [
+      {
+        "id": "s2-prep",
+        "title": "Prepare for the ward round",
+        "instruction": "Before the fictional ward round, what preparation is most useful?",
+        "type": "choose",
+        "guide": "Review the patient list, recent notes, results and pending tasks; confirm your role; prepare a structured way to present. Avoid identifiable real patient data in the game.",
+        "why": "Preparation makes ward rounds safer and more efficient.",
+        "choices": [
+          {
+            "id": "s2-prep-a",
+            "label": "Prepare list, notes, results, pending tasks and a structured presentation",
+            "correct": true,
+            "feedback": "Correct. You arrived prepared."
+          },
+          {
+            "id": "s2-prep-b",
+            "label": "Guess the plan before reading the notes",
+            "correct": false,
+            "feedback": "Review the actual documentation and discuss with the team."
+          },
+          {
+            "id": "s2-prep-c",
+            "label": "Bring real patient records into the game",
+            "correct": false,
+            "feedback": "Never enter real patient data into this educational game."
+          }
+        ],
+        "minutes": 5
+      },
+      {
+        "id": "s2-safety",
+        "title": "Check safety essentials",
+        "instruction": "At the bedside, which checks belong in your routine?",
+        "type": "choose",
+        "guide": "Confirm identity, check allergies and current medicines, review observations and notes, and involve the patient in the plan. Follow local documentation standards.",
+        "why": "Allergies, medicines and identity are high-risk areas. The game gives no dosing or prescribing advice.",
+        "choices": [
+          {
+            "id": "s2-safety-a",
+            "label": "Identity + allergies + current medicines + observations + patient involvement",
+            "correct": true,
+            "feedback": "Correct. These are core safety checks."
+          },
+          {
+            "id": "s2-safety-b",
+            "label": "Only check the patient’s name and move on",
+            "correct": false,
+            "feedback": "Allergies, medicines and observations matter too."
+          },
+          {
+            "id": "s2-safety-c",
+            "label": "Change a medicine without checking the chart or senior",
+            "correct": false,
+            "feedback": "Never change medicines outside your competence and local process."
+          }
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "s2-pharmacy",
+        "title": "Work with the pharmacist",
+        "instruction": "A fictional medication question arises on the round. What is the best action?",
+        "type": "choose",
+        "guide": "Clarify with the pharmacist and the prescribing clinician using the chart, following local policy. Do not guess doses or give real prescribing advice.",
+        "why": "Pharmacists are key partners in medication safety.",
+        "choices": [
+          {
+            "id": "s2-pharmacy-a",
+            "label": "Clarify with pharmacist and prescriber, checking the chart and local policy",
+            "correct": true,
+            "feedback": "Correct. You used the medicines safety pathway."
+          },
+          {
+            "id": "s2-pharmacy-b",
+            "label": "Guess the dose from memory",
+            "correct": false,
+            "feedback": "Never guess. Check with the appropriate team and references."
+          },
+          {
+            "id": "s2-pharmacy-c",
+            "label": "Ask another student to prescribe it",
+            "correct": false,
+            "feedback": "Stay within role and supervision."
+          }
+        ],
+        "minutes": 4
+      },
+      {
+        "id": "s2-discharge",
+        "title": "Plan a safe discharge discussion",
+        "instruction": "The fictional patient may go home. What must the discharge conversation cover?",
+        "type": "choose",
+        "guide": "Confirm understanding, medicines and allergies, follow-up plan, warning signs and who to contact; use teach-back and document. Follow official local processes.",
+        "why": "Teach-back and a written follow-up plan reduce confusion. The game does not give personal medical advice.",
+        "choices": [
+          {
+            "id": "s2-discharge-a",
+            "label": "Use teach-back for medicines, follow-up and warning signs; document",
+            "correct": true,
+            "feedback": "Correct. You checked understanding and closed the loop."
+          },
+          {
+            "id": "s2-discharge-b",
+            "label": "Hand over a prescription and walk away",
+            "correct": false,
+            "feedback": "Explain and confirm understanding; involve the pharmacist."
+          },
+          {
+            "id": "s2-discharge-c",
+            "label": "Tell the patient to return “if they feel bad” with no specifics",
+            "correct": false,
+            "feedback": "Use the clinical team’s official safety-net plan, not vague advice."
+          }
+        ],
+        "minutes": 6
+      },
+      {
+        "id": "s2-letter",
+        "title": "Draft the referral letter",
+        "instruction": "A fictional referral letter is needed. What should it contain?",
+        "type": "choose",
+        "guide": "Reason for referral, relevant concise history, examination and results, treatment so far, specific question, urgency and contact details. Avoid real patient identifiers.",
+        "why": "A clear referral question helps the receiving team respond appropriately.",
+        "choices": [
+          {
+            "id": "s2-letter-a",
+            "label": "Reason, relevant history/exam/results, treatment, specific question, urgency",
+            "correct": true,
+            "feedback": "Correct. The letter is structured and useful."
+          },
+          {
+            "id": "s2-letter-b",
+            "label": "A blank template with “please see and advise” only",
+            "correct": false,
+            "feedback": "Give context and a specific question."
+          },
+          {
+            "id": "s2-letter-c",
+            "label": "Every note ever written, unfiltered",
+            "correct": false,
+            "feedback": "Be concise and relevant; attach only what is needed."
+          }
+        ],
+        "minutes": 7
+      },
+      {
+        "id": "s2-handover",
+        "title": "Write the ward handover",
+        "instruction": "Write a short fictional SBAR handover for the next team. Include at least three of: situation, background, assessment, recommendation, allergies, pending results, escalation plan. Do not include real patient data.",
+        "type": "write",
+        "guide": "Use SBAR with pending tasks and escalation. Never put real patient details into the game.",
+        "why": "Structured handover supports continuity of care.",
+        "expectedTerms": [
+          "situation",
+          "background",
+          "assessment",
+          "recommendation",
+          "allergy",
+          "pending",
+          "escalation"
+        ],
+        "minutes": 8
+      }
+    ],
+    "guide": [
+      {
+        "order": 1,
+        "action": "Prepare",
+        "note": "Review list, notes, results and pending tasks.",
+        "zoneId": "wards",
+        "zoneName": "Inpatient Wards"
+      },
+      {
+        "order": 2,
+        "action": "Bedside safety",
+        "note": "Identity, allergies, medicines, observations, patient involvement.",
+        "zoneId": "wards",
+        "zoneName": "Inpatient Wards"
+      },
+      {
+        "order": 3,
+        "action": "Medicines",
+        "note": "Clarify with pharmacist and prescriber; never guess.",
+        "zoneId": "pharmacy",
+        "zoneName": "Pharmacy"
+      },
+      {
+        "order": 4,
+        "action": "Discharge",
+        "note": "Teach-back, medicines, follow-up, warning signs, documentation."
+      },
+      {
+        "order": 5,
+        "action": "Referral letter",
+        "note": "Reason, relevant details, treatment, specific question, urgency."
+      },
+      {
+        "order": 6,
+        "action": "Handover",
+        "note": "SBAR with pending results and escalation."
+      }
+    ],
+    "passScore": 700,
+    "sampleData": true,
+    "updatedAt": "2026-10-27T00:00:00.000Z"
+  }
+]

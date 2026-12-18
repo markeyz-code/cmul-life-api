@@ -1,0 +1,500 @@
+[
+  {
+    "id": "clerking-fever-uti",
+    "title": "Fever & burning urination",
+    "posting": "Internal Medicine",
+    "presentation": "A fictional 34-year-old teacher presents with 3 days of fever and burning when passing urine. No real patient is represented. Practise the clerking sequence, not a real diagnosis.",
+    "fictionalCase": true,
+    "stages": [
+      {
+        "id": "history",
+        "title": "History",
+        "prompt": "Which opening is the best start to a structured history?",
+        "options": [
+          {
+            "id": "h1",
+            "label": "Introduce yourself, confirm identity, gain consent, then explore the presenting complaint and its timeline.",
+            "correct": true,
+            "feedback": "Correct. Communication and consent come first, then a structured history."
+          },
+          {
+            "id": "h2",
+            "label": "Ask only for the diagnosis the patient thinks they have.",
+            "correct": false,
+            "feedback": "Start with the patient's account, not a suggested diagnosis."
+          },
+          {
+            "id": "h3",
+            "label": "Read the previous doctor's note aloud before greeting the patient.",
+            "correct": false,
+            "feedback": "Begin with the patient and check records with appropriate consent."
+          },
+          {
+            "id": "h4",
+            "label": "Ask about every family member's illnesses before the presenting complaint.",
+            "correct": false,
+            "feedback": "Prioritise the presenting complaint, then broaden systematically."
+          }
+        ]
+      },
+      {
+        "id": "examination",
+        "title": "Examination",
+        "prompt": "What belongs in the examination plan for this fictional presentation?",
+        "options": [
+          {
+            "id": "e1",
+            "label": "Focused examination guided by the history, with consent, privacy, hand hygiene and appropriate chaperone.",
+            "correct": true,
+            "feedback": "Correct. Examination should be focused, consented, private and respectful."
+          },
+          {
+            "id": "e2",
+            "label": "A full examination of every system regardless of the complaint.",
+            "correct": false,
+            "feedback": "Be focused and relevant; a full exam may be needed later but start with priorities."
+          },
+          {
+            "id": "e3",
+            "label": "Skip examination because the history is enough.",
+            "correct": false,
+            "feedback": "History and examination are complementary. Follow supervision and local practice."
+          },
+          {
+            "id": "e4",
+            "label": "Examine without explaining or gaining consent.",
+            "correct": false,
+            "feedback": "Consent, privacy and communication are essential."
+          }
+        ]
+      },
+      {
+        "id": "investigation",
+        "title": "Investigations",
+        "prompt": "What is the safest approach to investigations in this fictional scenario?",
+        "options": [
+          {
+            "id": "i1",
+            "label": "Discuss with the supervising clinician, confirm what is indicated, check pregnancy status where relevant, and explain the plan to the patient.",
+            "correct": true,
+            "feedback": "Correct. Investigations should be justified and discussed, not ordered blindly."
+          },
+          {
+            "id": "i2",
+            "label": "Order every available test immediately.",
+            "correct": false,
+            "feedback": "Unnecessary tests can cause harm and waste resources."
+          },
+          {
+            "id": "i3",
+            "label": "Order no tests because the game is fictional.",
+            "correct": false,
+            "feedback": "The learning point is deliberate, supervised investigation."
+          },
+          {
+            "id": "i4",
+            "label": "Promise the patient a diagnosis before results.",
+            "correct": false,
+            "feedback": "Avoid promising outcomes before evidence and review."
+          }
+        ]
+      },
+      {
+        "id": "diagnosis",
+        "title": "Diagnosis",
+        "prompt": "How should you frame a working diagnosis in this clerking exercise?",
+        "options": [
+          {
+            "id": "d1",
+            "label": "Present a prioritised differential with supporting and opposing features to your supervisor.",
+            "correct": true,
+            "feedback": "Correct. Clinical reasoning should be explicit and open to challenge."
+          },
+          {
+            "id": "d2",
+            "label": "Announce one absolute diagnosis without uncertainty.",
+            "correct": false,
+            "feedback": "Working diagnoses need justification and review."
+          },
+          {
+            "id": "d3",
+            "label": "Use the game's answer key as a real diagnosis.",
+            "correct": false,
+            "feedback": "The game is not a diagnostic tool and must never be used for real care."
+          },
+          {
+            "id": "d4",
+            "label": "Avoid discussing uncertainty with the team.",
+            "correct": false,
+            "feedback": "Uncertainty should be communicated clearly to the team and patient appropriately."
+          }
+        ]
+      },
+      {
+        "id": "management",
+        "title": "Management",
+        "prompt": "What is the best in-game management plan?",
+        "options": [
+          {
+            "id": "m1",
+            "label": "Discuss a supervised plan with your team: symptomatic/supportive measures, tests, follow-up and safety-netting within local protocols.",
+            "correct": true,
+            "feedback": "Correct. Management must be supervised, individualised and protocol-based."
+          },
+          {
+            "id": "m2",
+            "label": "Prescribe an antibiotic dose from memory without supervision.",
+            "correct": false,
+            "feedback": "Never prescribe outside supervision or without local guidance."
+          },
+          {
+            "id": "m3",
+            "label": "Discharge without any follow-up or safety net.",
+            "correct": false,
+            "feedback": "A clear plan and safety net are essential."
+          },
+          {
+            "id": "m4",
+            "label": "Tell the patient to ask the internet for treatment.",
+            "correct": false,
+            "feedback": "Direct patients to qualified professionals, not unverified online treatment."
+          }
+        ]
+      }
+    ],
+    "teachingPoint": "The clerking sequence is history → examination → investigations → differential → supervised management. Communication, consent and safety are assessed throughout.",
+    "verifyFlag": "Sample educational content. Verify against official CMUL/LUTH teaching and local protocols."
+  },
+  {
+    "id": "clerking-child-cough",
+    "title": "Child with cough and fast breathing",
+    "posting": "Paediatrics",
+    "presentation": "A fictional 5-year-old is brought in with cough and fast breathing. All details are invented for teaching. Practise structured paediatric clerking.",
+    "fictionalCase": true,
+    "stages": [
+      {
+        "id": "history",
+        "title": "History",
+        "prompt": "What is the best initial paediatric history approach?",
+        "options": [
+          {
+            "id": "ph1",
+            "label": "Introduce yourself; obtain consent from the caregiver; ask about onset, feeding, breathing, fever, urine output and red flags.",
+            "correct": true,
+            "feedback": "Correct. Caregiver consent and a focused paediatric history come first."
+          },
+          {
+            "id": "ph2",
+            "label": "Ask the child to consent alone without the caregiver.",
+            "correct": false,
+            "feedback": "Use appropriate caregiver involvement and child assent where possible."
+          },
+          {
+            "id": "ph3",
+            "label": "Ask only about school performance.",
+            "correct": false,
+            "feedback": "Focus on the presenting complaint first."
+          },
+          {
+            "id": "ph4",
+            "label": "Ignore the caregiver's concerns.",
+            "correct": false,
+            "feedback": "Caregiver concerns are important information."
+          }
+        ]
+      },
+      {
+        "id": "examination",
+        "title": "Examination",
+        "prompt": "Which description fits a safe paediatric examination plan?",
+        "options": [
+          {
+            "id": "pe1",
+            "label": "Observe first, then examine with caregiver present, minimal distress, warmth, privacy and appropriate safeguarding.",
+            "correct": true,
+            "feedback": "Correct. Paediatric examination prioritises observation, comfort and safeguarding."
+          },
+          {
+            "id": "pe2",
+            "label": "Examine forcefully while the child screams and the caregiver is excluded.",
+            "correct": false,
+            "feedback": "Minimise distress and involve the caregiver appropriately."
+          },
+          {
+            "id": "pe3",
+            "label": "Skip observations and go straight to discharge.",
+            "correct": false,
+            "feedback": "Observations and a full assessment are important."
+          },
+          {
+            "id": "pe4",
+            "label": "Ask the caregiver to leave for every step.",
+            "correct": false,
+            "feedback": "Use appropriate caregiver involvement and privacy."
+          }
+        ]
+      },
+      {
+        "id": "investigation",
+        "title": "Investigations",
+        "prompt": "What is the best approach to investigating this fictional child?",
+        "options": [
+          {
+            "id": "pi1",
+            "label": "Discuss with the supervising clinician; consider the child's age, weight, distress and local protocols before any test.",
+            "correct": true,
+            "feedback": "Correct. Paediatric tests need careful justification and supervision."
+          },
+          {
+            "id": "pi2",
+            "label": "Order adult-sized tests and interpret them as if the child were an adult.",
+            "correct": false,
+            "feedback": "Children are not small adults. Use age-appropriate assessment."
+          },
+          {
+            "id": "pi3",
+            "label": "Skip all observations because the child is playing.",
+            "correct": false,
+            "feedback": "A playing child can still be unwell; reassess."
+          },
+          {
+            "id": "pi4",
+            "label": "Promise the caregiver a diagnosis before review.",
+            "correct": false,
+            "feedback": "Avoid promises; explain uncertainty and review."
+          }
+        ]
+      },
+      {
+        "id": "diagnosis",
+        "title": "Diagnosis",
+        "prompt": "How should the differential be presented?",
+        "options": [
+          {
+            "id": "pd1",
+            "label": "Present a prioritised differential, state the most concerning possibilities, and escalate if red flags are present.",
+            "correct": true,
+            "feedback": "Correct. Consider dangerous diagnoses and escalate early."
+          },
+          {
+            "id": "pd2",
+            "label": "Give one diagnosis without considering red flags.",
+            "correct": false,
+            "feedback": "Dangerous diagnoses must be considered."
+          },
+          {
+            "id": "pd3",
+            "label": "Tell the caregiver the game has diagnosed the child.",
+            "correct": false,
+            "feedback": "The game cannot diagnose real patients."
+          },
+          {
+            "id": "pd4",
+            "label": "Ignore changes in breathing or consciousness.",
+            "correct": false,
+            "feedback": "Red flags require immediate escalation in real care."
+          }
+        ]
+      },
+      {
+        "id": "management",
+        "title": "Management",
+        "prompt": "What is the safest in-game management plan?",
+        "options": [
+          {
+            "id": "pm1",
+            "label": "Escalate according to local protocols; discuss supportive care, follow-up, caregiver education and safety-netting with the supervising team.",
+            "correct": true,
+            "feedback": "Correct. Supervised, protocol-based care with safety-netting."
+          },
+          {
+            "id": "pm2",
+            "label": "Give a real drug dose to the child from memory.",
+            "correct": false,
+            "feedback": "Never use the game for real prescribing."
+          },
+          {
+            "id": "pm3",
+            "label": "Discharge without advice to return if worse.",
+            "correct": false,
+            "feedback": "Safety-netting is essential in paediatrics."
+          },
+          {
+            "id": "pm4",
+            "label": "Tell the caregiver not to bother the team with questions.",
+            "correct": false,
+            "feedback": "Encourage questions and clear communication."
+          }
+        ]
+      }
+    ],
+    "teachingPoint": "Paediatric clerking adds caregiver consent, developmental context, safeguarding and careful attention to red flags. Always work under supervision.",
+    "verifyFlag": "Sample educational content. Verify against official CMUL/LUTH teaching and local protocols."
+  },
+  {
+    "id": "clerking-abdominal-pain",
+    "title": "Right lower abdominal pain",
+    "posting": "Surgery",
+    "presentation": "A fictional 21-year-old presents with right lower abdominal pain. No real patient data. Practise surgical clerking and escalation.",
+    "fictionalCase": true,
+    "stages": [
+      {
+        "id": "history",
+        "title": "History",
+        "prompt": "Which history approach is strongest for this fictional surgical presentation?",
+        "options": [
+          {
+            "id": "sh1",
+            "label": "Introduce, consent, then characterise pain onset, location, migration, severity, associated symptoms, menstruation/pregnancy status where relevant, and past surgery.",
+            "correct": true,
+            "feedback": "Correct. A structured pain and relevant-gynaecology history is essential."
+          },
+          {
+            "id": "sh2",
+            "label": "Ask only whether surgery is needed.",
+            "correct": false,
+            "feedback": "Assessment comes before any management decision."
+          },
+          {
+            "id": "sh3",
+            "label": "Skip pregnancy status because the patient looks young.",
+            "correct": false,
+            "feedback": "Relevant pregnancy status must be considered safely and respectfully."
+          },
+          {
+            "id": "sh4",
+            "label": "Do not ask about vomiting, bowels or urine.",
+            "correct": false,
+            "feedback": "System review and red flags matter."
+          }
+        ]
+      },
+      {
+        "id": "examination",
+        "title": "Examination",
+        "prompt": "What is the safest examination plan?",
+        "options": [
+          {
+            "id": "se1",
+            "label": "Consent, privacy, chaperone, hand hygiene; perform a focused abdominal and relevant systems examination, checking for peritonism and instability.",
+            "correct": true,
+            "feedback": "Correct. Respectful, focused examination with escalation if unstable."
+          },
+          {
+            "id": "se2",
+            "label": "Palpate forcefully without consent to test for pain.",
+            "correct": false,
+            "feedback": "Examination must be consented, respectful and clinically appropriate."
+          },
+          {
+            "id": "se3",
+            "label": "Skip examination and order every scan.",
+            "correct": false,
+            "feedback": "Examination guides investigation and urgency."
+          },
+          {
+            "id": "se4",
+            "label": "Fail to escalate unstable observations.",
+            "correct": false,
+            "feedback": "Instability demands immediate escalation."
+          }
+        ]
+      },
+      {
+        "id": "investigation",
+        "title": "Investigations",
+        "prompt": "How should investigations be approached?",
+        "options": [
+          {
+            "id": "si1",
+            "label": "Discuss with the supervising team; prioritise tests relevant to urgency, pregnancy status and local protocol, and explain to the patient.",
+            "correct": true,
+            "feedback": "Correct. Supervised, targeted and respectful investigation."
+          },
+          {
+            "id": "si2",
+            "label": "Order a scan and give a diagnosis before review.",
+            "correct": false,
+            "feedback": "Investigations support, not replace, clinical assessment."
+          },
+          {
+            "id": "si3",
+            "label": "Rely only on one test and ignore observations.",
+            "correct": false,
+            "feedback": "Combine history, examination and results."
+          },
+          {
+            "id": "si4",
+            "label": "Ignore pregnancy status when relevant.",
+            "correct": false,
+            "feedback": "Appropriate pregnancy testing can be essential to safe assessment."
+          }
+        ]
+      },
+      {
+        "id": "diagnosis",
+        "title": "Diagnosis",
+        "prompt": "What should you present to your supervisor?",
+        "options": [
+          {
+            "id": "sd1",
+            "label": "A prioritised differential including surgical and non-surgical causes, with red flags and a clear escalation plan.",
+            "correct": true,
+            "feedback": "Correct. Surgical clerking must consider dangerous alternatives."
+          },
+          {
+            "id": "sd2",
+            "label": "One fixed diagnosis with no alternatives.",
+            "correct": false,
+            "feedback": "Avoid premature closure."
+          },
+          {
+            "id": "sd3",
+            "label": "“It's just constipation” without assessment.",
+            "correct": false,
+            "feedback": "Do not dismiss pain without full assessment."
+          },
+          {
+            "id": "sd4",
+            "label": "Tell the patient they definitely need surgery before review.",
+            "correct": false,
+            "feedback": "Do not promise a plan before senior assessment."
+          }
+        ]
+      },
+      {
+        "id": "management",
+        "title": "Management",
+        "prompt": "Which in-game management plan is safest?",
+        "options": [
+          {
+            "id": "sm1",
+            "label": "Escalate early to the surgical team; discuss analgesia, fasting status and consent within local protocol under supervision.",
+            "correct": true,
+            "feedback": "Correct. Early escalation and supervised care."
+          },
+          {
+            "id": "sm2",
+            "label": "Prescribe and discharge without senior review.",
+            "correct": false,
+            "feedback": "Never manage acute surgical presentations unsupervised."
+          },
+          {
+            "id": "sm3",
+            "label": "Give the patient food and send them home before review.",
+            "correct": false,
+            "feedback": "Follow local fasting and assessment protocols."
+          },
+          {
+            "id": "sm4",
+            "label": "Ignore worsening pain or new fever.",
+            "correct": false,
+            "feedback": "Reassess and escalate changes."
+          }
+        ]
+      }
+    ],
+    "teachingPoint": "Surgical clerking combines a focused pain history, relevant pregnancy status, examination for peritonism, targeted investigation and early senior escalation.",
+    "verifyFlag": "Sample educational content. Verify against official CMUL/LUTH teaching and local protocols."
+  }
+]

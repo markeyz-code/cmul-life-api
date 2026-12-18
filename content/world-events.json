@@ -1,0 +1,72 @@
+[
+  {
+    "id": "world-clear",
+    "kind": "rain",
+    "title": "Campus rain",
+    "description": "A heavy Idi-Araba downpour. Roads glisten, queues slow and everyone is sheltering under the same small awning.",
+    "effectNote": "Navigation stops add 4 game minutes. Movement is slightly slower.",
+    "icon": "rain",
+    "accent": "#78B7D0",
+    "sampleData": true
+  },
+  {
+    "id": "world-transport",
+    "kind": "transport-delay",
+    "title": "Transport delay",
+    "description": "A sample transport snarl around Idi-Araba. The keke you wanted is stuck somewhere near the junction.",
+    "effectNote": "Navigation stops add 10 game minutes. Plan for the delay.",
+    "icon": "bus",
+    "accent": "#FFC53D",
+    "sampleData": true
+  },
+  {
+    "id": "world-power",
+    "kind": "power-outage",
+    "title": "Power outage",
+    "description": "A sample power cut rolls through part of the campus. Screens dim; the map still works and staff keep the queues moving.",
+    "effectNote": "Visual dimming only. No core game data is lost.",
+    "icon": "bolt",
+    "accent": "#7C3AED",
+    "sampleData": true
+  },
+  {
+    "id": "world-queue",
+    "kind": "long-queues",
+    "title": "Long queues",
+    "description": "A sample service bottleneck has filled the corridors. Patience is being tested in three different queues.",
+    "effectNote": "Queue decision steps add 12 game minutes.",
+    "icon": "people",
+    "accent": "#FF5A36",
+    "sampleData": true
+  },
+  {
+    "id": "world-quiz",
+    "kind": "surprise-quiz",
+    "title": "Surprise quiz window",
+    "description": "A sample lecturer drops a short assessment. The campus group chat is suddenly full of question marks.",
+    "effectNote": "Your next submitted quiz earns +10 bonus XP.",
+    "icon": "book",
+    "accent": "#D7FF3F",
+    "sampleData": true
+  },
+  {
+    "id": "world-emergency",
+    "kind": "ward-emergency",
+    "title": "Ward emergency drill",
+    "description": "A fictional emergency drill pulls the team together. Clear communication and handover matter more than speed alone.",
+    "effectNote": "Practitioner shifts earn +20 bonus XP on completion.",
+    "icon": "heart",
+    "accent": "#D7263D",
+    "sampleData": true
+  },
+  {
+    "id": "world-strike",
+    "kind": "strike-notice",
+    "title": "Sample strike notice",
+    "description": "A fictional notice pauses some campus side-hustles. This is a game event, not a claim about any real union or institution.",
+    "effectNote": "Side-hustle work actions are paused until the event rotates.",
+    "icon": "flag",
+    "accent": "#F59E0B",
+    "sampleData": true
+  }
+]

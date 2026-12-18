@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ann-welcome",
+    "title": "Welcome to CMUL Life — sample world",
+    "body": "This is an unofficial educational build. Map routes, cases, fees and procedures are sample data, not official information. Verify everything with LUTH/CMUL. In an emergency, go to the nearest emergency unit.",
+    "level": "warning",
+    "publishedAt": "2026-10-27T00:00:00.000Z",
+    "active": true,
+    "pinned": true
+  },
+  {
+    "id": "ann-orientation",
+    "title": "Orientation Week quest is live",
+    "body": "Complete a wayfinding journey, attend a class and answer five questions to build your first streak. Rewards are Game XP only.",
+    "level": "success",
+    "publishedAt": "2026-10-26T08:00:00.000Z",
+    "active": true,
+    "pinned": false
+  },
+  {
+    "id": "ann-exam",
+    "title": "Exam season: protect your rest",
+    "body": "High stress lowers knowledge gains in-game. Rest, eat and take breaks. Real wellbeing support should come from qualified people and official student services.",
+    "level": "info",
+    "publishedAt": "2026-10-25T08:00:00.000Z",
+    "active": true,
+    "pinned": false
+  }
+]
