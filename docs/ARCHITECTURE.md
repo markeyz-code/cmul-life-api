@@ -69,7 +69,7 @@ The custom Canvas engine is the only intentional stack substitution; all other r
 Browser (React + Canvas + Service Worker)
    │  HTTPS / WSS
    ▼
-nginx or Vercel edge
+nginx / Railway edge
    │  /api/*  and  /socket.io/* proxy
    ▼
 NestJS API ──── Socket.IO gateway (presence + chat)
@@ -79,7 +79,7 @@ NestJS API ──── Socket.IO gateway (presence + chat)
    └── JSON fallback (single-node dev)
 ```
 
-In development, Vite proxies `/api` and `/socket.io` to the API, so the browser remains same-origin. In production Docker, nginx performs the same proxy. When the frontend is on a separate host (e.g. Vercel + Render), set `VITE_API_URL` at build time and `WEB_ORIGIN` on the API.
+In development, Vite proxies `/api` and `/socket.io` to the API, so the browser remains same-origin. In production Docker, nginx performs the same proxy. When the frontend is on a separate host (Railway), the web container receives `VITE_API_URL` at runtime and the API must allow that origin through `WEB_ORIGIN`.
 
 ## 5. Domain model
 

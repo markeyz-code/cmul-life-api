@@ -11,9 +11,9 @@
     "build": "pnpm --filter @cmul/shared build && pnpm --filter @cmul/api build",
     "dev": "pnpm --filter @cmul/shared build && pnpm --filter @cmul/api dev",
     "start": "pnpm --filter @cmul/api start:prod",
-    "typecheck": "pnpm --filter @cmul/shared typecheck && pnpm --filter @cmul/api typecheck",
-    "test": "pnpm --filter @cmul/shared test && pnpm --filter @cmul/api test",
-    "test:e2e": "pnpm --filter @cmul/api test:e2e",
+    "typecheck": "pnpm --filter @cmul/shared build && pnpm --filter @cmul/shared typecheck && pnpm --filter @cmul/api typecheck",
+    "test": "pnpm --filter @cmul/shared build && pnpm --filter @cmul/shared test && pnpm --filter @cmul/api test",
+    "test:e2e": "pnpm --filter @cmul/shared build && pnpm --filter @cmul/api test:e2e",
     "seed": "pnpm --filter @cmul/api seed"
   }
 }
