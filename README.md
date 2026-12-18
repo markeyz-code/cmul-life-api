@@ -97,6 +97,31 @@ This repo is configured for **Railway** with `railway.json` and a production `Do
 
 Optional storage variables: `MONGODB_URI`, `MONGODB_DB`, `REDIS_URL`. Without MongoDB, the JSON store uses `DATA_DIR=/data`; attach a Railway volume at `/data` if progress must survive redeploys. With demo seeding disabled, the administrator is still created from `ADMIN_EMAIL`/`ADMIN_PASSWORD`.
 
+Full supported environment reference:
+
+| Variable | Required | Notes |
+| --- | --- | --- |
+| `WEB_ORIGIN` | yes | Exact web origin; no trailing slash |
+| `JWT_ACCESS_SECRET` | yes | Long random value |
+| `JWT_REFRESH_SECRET` | yes | Different long random value |
+| `ADMIN_EMAIL` | yes | Initial administrator login |
+| `ADMIN_PASSWORD` | yes | Strong initial administrator password |
+| `ADMIN_NAME` | no | Default `Campus Admin` |
+| `SEED_DEMO_PLAYERS` | no | Defaults to `true` in code; set `false` for a private deployment |
+| `PORT` | Railway | Railway provides it; do not set manually |
+| `DATA_DIR` | no | Dockerfile sets `/data`; use with a Railway volume if not using MongoDB |
+| `MONGODB_URI` / `MONGODB_DB` | no | Enables durable MongoDB storage |
+| `REDIS_URL` | no | Distributed cache, rate-limit and Socket.IO adapter |
+| `ACCESS_TOKEN_TTL` / `REFRESH_TOKEN_TTL` | no | Defaults `20m` / `30d` |
+| `SCHOOL_EMAIL_DOMAIN` | no | Default `cmul.edu.ng` |
+| `SCHOOL_VERIFICATION_MODE` | no | Default `dev`; configure SMTP for real email delivery |
+| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM` | no | Required only for real school-email delivery |
+| `CONTENT_DIR` | no | Auto-detected in the container; leave unset |
+| `LOW_BANDWIDTH_DEFAULT` | no | Default `false`; reserved low-bandwidth preference default |
+| `NODE_ENV` | no | Dockerfile sets `production` |
+
+The API listens on `0.0.0.0` and reads Railway's `PORT`. Health check: `/api/health`.
+
 Railway builds directly from the Dockerfile; no build argument is needed. The API must allow the web origin through `WEB_ORIGIN` (CORS and Socket.IO).
 
 ### Local Docker / VPS

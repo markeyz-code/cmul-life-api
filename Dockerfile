@@ -24,8 +24,8 @@ COPY --from=build /app/apps/api/package.json ./apps/api/package.json
 COPY --from=build /app/apps/api/dist ./apps/api/dist
 COPY --from=build /app/packages/shared ./packages/shared
 COPY --from=build /app/content ./content
-RUN mkdir -p /data && chown -R node:node /data
+RUN chmod -R a+rX /app && mkdir -p /data && chown -R node:node /data
 EXPOSE 4310
-HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 CMD-SHELL wget -qO- "http://127.0.0.1:${PORT}/api/health" >/dev/null || exit 1
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 CMD wget -qO- "http://127.0.0.1:${PORT}/api/health" >/dev/null || exit 1
 USER node
 CMD ["node", "apps/api/dist/main.js"]

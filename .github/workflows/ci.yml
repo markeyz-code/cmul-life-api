@@ -25,3 +25,22 @@ jobs:
       - run: pnpm test
       - run: pnpm test:e2e
       - run: pnpm build
+      - name: Build production Docker image
+        run: docker build -t cmul-life-api:ci .
+      - name: Smoke-test production image
+        run: |
+          docker run -d --name cmul-api-ci -p 14310:4310 \
+            -e PORT=4310 \
+            -e WEB_ORIGIN=https://cmul-life-web.example \
+            -e JWT_ACCESS_SECRET=ci-access-secret-0123456789 \
+            -e JWT_REFRESH_SECRET=ci-refresh-secret-0123456789 \
+            -e ADMIN_EMAIL=admin@example.test \
+            -e ADMIN_PASSWORD=ci-admin-password-123 \
+            -e SEED_DEMO_PLAYERS=false \
+            cmul-life-api:ci
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:14310/api/health | grep -q '"status":"ok"'; then break; fi
+            sleep 2
+          done
+          curl -fsS http://localhost:14310/api/health | grep -q '"status":"ok"'
+          docker logs cmul-api-ci --tail 20
