@@ -14,6 +14,7 @@ import { SocialModule } from './social/social.module';
 import { AdminModule } from './admin/admin.module';
 import { RealtimeModule } from './realtime/realtime.module';
 import { SeedModule } from './seed/seed.module';
+import { SurveyModule } from './survey/survey.module';
 import { HealthController } from './health.controller';
 import { AuthGuard } from './common/guards/auth.guard';
 import { RolesGuard } from './common/guards/roles.guard';
@@ -35,6 +36,7 @@ import { ApiExceptionFilter } from './common/filters/api-exception.filter';
     SocialModule,
     AdminModule,
     SeedModule,
+    SurveyModule,
   ],
   controllers: [HealthController],
   providers: [

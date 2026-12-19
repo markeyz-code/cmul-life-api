@@ -402,3 +402,94 @@ describe('CMUL Life API (e2e)', () => {
     await request(http).get('/api/admin/map').set('Authorization', `Bearer ${loginEditor.body.accessToken}`).expect(200);
   });
 });
+
+describe('Survey submissions', () => {
+  let app: INestApplication;
+  let http: any;
+  let adminToken: string;
+
+  beforeAll(async () => {
+    process.env.SURVEY_INGEST_KEY = 'e2e-survey-key';
+    // config is loaded before this block; set the runtime fields directly for the test.
+    const { config } = await import('../src/config');
+    config.surveyOpen = true;
+    config.surveyIngestKey = 'e2e-survey-key';
+    const moduleRef = await Test.createTestingModule({ imports: [AppModule] }).compile();
+    app = moduleRef.createNestApplication();
+    app.setGlobalPrefix('api');
+    app.useGlobalPipes(new ValidationPipe({ whitelist: true, transform: true }));
+    await app.init();
+    http = app.getHttpServer();
+    const admin = await request(http)
+      .post('/api/auth/login')
+      .send({ identifier: 'admin@cmul.life', password: 'AdminLife2026!' })
+      .expect(200);
+    adminToken = admin.body.accessToken;
+  }, 60_000);
+
+  afterAll(async () => {
+    await app?.close();
+  });
+
+  it('refuses submissions while the survey is closed', async () => {
+    const { config } = await import('../src/config');
+    const previous = config.surveyOpen;
+    config.surveyOpen = false;
+    try {
+      await request(http)
+        .post('/api/surveys')
+        .set('x-survey-ingest-key', 'e2e-survey-key')
+        .send({ audience: 'staff', consent: true, answers: { 'staff-q1': 'Internal Medicine' } })
+        .expect(403);
+    } finally {
+      config.surveyOpen = previous;
+    }
+  });
+
+  it('rejects submissions without the ingest key', async () => {
+    await request(http)
+      .post('/api/surveys')
+      .send({ audience: 'students', consent: true, answers: { 'student-q1': 'Nursing' } })
+      .expect(401);
+  });
+
+  it('stores anonymous answers and returns an admin export', async () => {
+    const submitted = await request(http)
+      .post('/api/surveys')
+      .set('x-survey-ingest-key', 'e2e-survey-key')
+      .send({
+        audience: 'students',
+        consent: true,
+        answers: { 'student-q1': 'Nursing', 'student-q1__other': 'Another programme' },
+      })
+      .expect(201);
+    expect(submitted.body.id).toBeTruthy();
+
+    const list = await request(http)
+      .get('/api/admin/surveys?audience=students')
+      .set('Authorization', `Bearer ${adminToken}`)
+      .expect(200);
+    expect(list.body.total).toBe(1);
+    expect(list.body.responses[0].answers['student-q1']).toBe('Nursing');
+
+    const csv = await request(http)
+      .get('/api/admin/surveys/export.csv?audience=students')
+      .set('Authorization', `Bearer ${adminToken}`)
+      .expect(200);
+    expect(csv.text).toContain('student-q1');
+    expect(csv.text).toContain('Nursing');
+  });
+
+  it('rejects an invalid audience and missing consent', async () => {
+    await request(http)
+      .post('/api/surveys')
+      .set('x-survey-ingest-key', 'e2e-survey-key')
+      .send({ audience: 'nobody', consent: true, answers: { 'x': 'y' } })
+      .expect(400);
+    await request(http)
+      .post('/api/surveys')
+      .set('x-survey-ingest-key', 'e2e-survey-key')
+      .send({ audience: 'staff', consent: false, answers: { 'x': 'y' } })
+      .expect(400);
+  });
+});

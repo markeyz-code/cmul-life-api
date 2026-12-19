@@ -18,6 +18,16 @@ Errors: JSON `{ statusCode, message, error? }`. Validation is whitelist-based.
 | GET | `/auth/export` | player | Download account/profile/attempts/journeys JSON. |
 | DELETE | `/auth/account` | player | `{ password, confirmation: "DELETE" }`; cascades profile, sessions, attempts, journeys and social links. |
 
+## Stakeholder surveys
+
+| Method | Path | Auth | Purpose |
+|---|---|---|---|
+| POST | `/surveys` | public + survey ingest key | Accept a gated survey response. Requires header `x-survey-ingest-key`. Body: `{ audience, consent, formVersion?, answers }`. Returns `{ id, receivedAt }`. |
+| GET | `/admin/surveys?audience=` | admin | List stored survey responses. `audience` can be `students`, `staff`, `patients` or `departments`. |
+| GET | `/admin/surveys/export.csv?audience=` | admin | Download a wide CSV of responses. |
+
+`SURVEY_OPEN` must be `true`; otherwise the submission endpoint returns 403. The survey pages stay in preview mode and both services stay closed until institutional, ethics and privacy approvals are complete. The endpoint does not store client IP addresses.
+
 ## Public content
 
 | Method | Path | Purpose |

@@ -57,5 +57,7 @@ export const config = {
   adminName: process.env.ADMIN_NAME ?? 'Campus Admin',
   seedDemoPlayers: (process.env.SEED_DEMO_PLAYERS ?? 'true') === 'true',
   lowBandwidthDefault: (process.env.LOW_BANDWIDTH_DEFAULT ?? 'false') === 'true',
+  surveyOpen: (process.env.SURVEY_OPEN ?? 'false') === 'true',
+  surveyIngestKey: process.env.SURVEY_INGEST_KEY ?? '',
   demoPassword: 'CampusLife2026!',
 };

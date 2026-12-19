@@ -70,6 +70,8 @@ export class StoreService implements OnModuleInit, OnModuleDestroy {
       db.collection('analytics').createIndex({ createdAt: -1 }),
       db.collection('analytics').createIndex({ event: 1, createdAt: -1 }),
       db.collection('chat_messages').createIndex({ createdAt: -1 }),
+      db.collection('survey_responses').createIndex({ createdAt: -1 }),
+      db.collection('survey_responses').createIndex({ audience: 1, createdAt: -1 }),
     ]);
   }
 

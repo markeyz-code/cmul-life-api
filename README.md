@@ -70,6 +70,8 @@ Copy `.env.example` to `.env` and set:
 - `REDIS_URL` — optional shared cache/Socket.IO adapter
 - `DATA_DIR` — JSON store location if Mongo is not configured
 - `RESEND_API_KEY` and `RESEND_FROM` — required for real school verification emails (local development can use the dev-code flow)
+- `SURVEY_OPEN` — `false` by default; set `true` only after survey approvals
+- `SURVEY_INGEST_KEY` — long random secret shared with the landing server; required for survey submissions
 
 Storage fallback order: MongoDB when `MONGODB_URI` is set; otherwise JSON in `DATA_DIR`. Redis is optional. On Railway's ephemeral filesystem, configure MongoDB (or attach a Railway volume at `/data`) for durable data.
 
@@ -105,6 +107,8 @@ This repo is configured for **Railway** with `railway.json` and a production `Do
 | `ADMIN_PASSWORD` | Strong admin password |
 | `ADMIN_NAME` | Campus Admin |
 | `SEED_DEMO_PLAYERS` | `false` by default; `true` for public fictional demo accounts |
+| `SURVEY_OPEN` | `false` until survey approvals |
+| `SURVEY_INGEST_KEY` | Long random secret shared with the landing service |
 
 4. Generate a Railway public domain for the API (`Settings → Networking → Generate Domain`).
 5. Copy the API domain (no trailing slash) into the web service as `VITE_API_URL`.
@@ -123,6 +127,8 @@ Full supported environment reference:
 | `ADMIN_PASSWORD` | yes | Strong initial administrator password |
 | `ADMIN_NAME` | no | Default `Campus Admin` |
 | `SEED_DEMO_PLAYERS` | no | Defaults to `true` in code; set `false` for a private deployment |
+| `SURVEY_OPEN` | no | Defaults to `false`; set `true` only after survey approvals |
+| `SURVEY_INGEST_KEY` | when opening surveys | Long random secret shared with the landing server; without it, survey submission returns 503 |
 | `PORT` | Railway | Railway provides it; do not set manually |
 | `DATA_DIR` | no | Dockerfile sets `/data`; use with a Railway volume if not using MongoDB |
 | `MONGODB_URI` / `MONGODB_DB` | no | Enables durable MongoDB storage |
@@ -161,7 +167,40 @@ See [docs/API.md](docs/API.md) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - `/api/content` — map, cast, scenarios, quiz metadata, announcements, events, public stats
 - `/api/game` — profile, actions, queries, conversations, gameplay state
 - `/api/quiz`, `/api/exams`, `/api/journeys`, `/api/social`, `/api/admin`
+- `/api/surveys` — public survey intake (gated by `SURVEY_OPEN` and the ingest key)
+- `/api/admin/surveys` — admin listing and CSV export
 - `/socket.io` — authenticated presence, chat and state updates
+
+## Stakeholder survey endpoint
+
+The landing page posts to `POST /api/surveys`. The endpoint is public only in the sense that respondents do not have an account; it requires the survey to be open and the server-to-server `x-survey-ingest-key` header to match `SURVEY_INGEST_KEY`.
+
+```http
+POST /api/surveys
+x-survey-ingest-key: <long random secret>
+Content-Type: application/json
+
+{
+  "audience": "students",
+  "consent": true,
+  "formVersion": "1.0",
+  "answers": {
+    "students-q1": "Nursing",
+    "students-q2": "300",
+    "students-q8": ["Library", "Other: A placement route not listed"]
+  }
+}
+```
+
+- Audiences: `students`, `staff`, `patients`, `departments`.
+- No IP address is stored. `consent` must be `true`.
+- Answers are size-checked and stored in the `survey_responses` collection.
+- If `SURVEY_OPEN` is false, the endpoint returns 403. If the ingest key is absent, it returns 401.
+- Admin only:
+  - `GET /api/admin/surveys?audience=students`
+  - `GET /api/admin/surveys/export.csv?audience=students`
+- Both admin endpoints require a signed-in `admin` token.
+- Keep both survey flags false and the ingest key unset until institutional, ethics and privacy approvals are complete. A survey does not make the app official.
 
 ## Safety and data
 

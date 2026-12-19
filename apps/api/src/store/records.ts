@@ -70,6 +70,17 @@ export interface AnalyticsEvent extends BaseRecord {
   createdAt: string;
 }
 
+
+export type SurveyAudience = 'students' | 'staff' | 'patients' | 'departments';
+
+export interface SurveyResponseRecord extends BaseRecord {
+  audience: SurveyAudience;
+  formVersion: string;
+  consent: boolean;
+  answers: Record<string, unknown>;
+  createdAt: string;
+}
+
 export interface CollectionRecords {
   users: UserRecord;
   sessions: SessionRecord;
@@ -91,6 +102,7 @@ export interface CollectionRecords {
   world_events: WorldEvent & BaseRecord;
   npcs: AmbientNpc & BaseRecord;
   analytics: AnalyticsEvent & BaseRecord;
+  survey_responses: SurveyResponseRecord;
   meta: BaseRecord;
 }
 
