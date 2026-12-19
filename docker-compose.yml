@@ -42,11 +42,9 @@ services:
       SEED_DEMO_PLAYERS: ${SEED_DEMO_PLAYERS:-false}
       SCHOOL_EMAIL_DOMAIN: ${SCHOOL_EMAIL_DOMAIN:-cmul.edu.ng}
       SCHOOL_VERIFICATION_MODE: ${SCHOOL_VERIFICATION_MODE:-dev}
-      SMTP_HOST: ${SMTP_HOST:-}
-      SMTP_PORT: ${SMTP_PORT:-587}
-      SMTP_USER: ${SMTP_USER:-}
-      SMTP_PASS: ${SMTP_PASS:-}
-      SMTP_FROM: ${SMTP_FROM:-CMUL Life <no-reply@example.org>}
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
+      RESEND_FROM: ${RESEND_FROM:-CMUL Life <onboarding@resend.dev>}
+      RESEND_REPLY_TO: ${RESEND_REPLY_TO:-}
     depends_on:
       mongo:
         condition: service_healthy

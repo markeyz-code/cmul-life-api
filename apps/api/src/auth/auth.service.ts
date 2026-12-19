@@ -5,12 +5,13 @@ import {
   Injectable,
   Logger,
   NotFoundException,
+  ServiceUnavailableException,
   UnauthorizedException,
 } from '@nestjs/common';
 import * as bcrypt from 'bcryptjs';
 import * as jwt from 'jsonwebtoken';
 import * as crypto from 'node:crypto';
-import * as nodemailer from 'nodemailer';
+import { Resend } from 'resend';
 import { config } from '../config';
 import { StoreService } from '../store/store.service';
 import { CacheService } from '../cache/cache.service';
@@ -225,27 +226,39 @@ export class AuthService {
     };
     await this.store.insert('verifications', record);
     let sent = false;
-    if (config.smtp.host && config.smtp.user && config.smtp.pass) {
-      const transporter = nodemailer.createTransport({
-        host: config.smtp.host,
-        port: config.smtp.port,
-        secure: config.smtp.port === 465,
-        auth: { user: config.smtp.user, pass: config.smtp.pass },
-      });
-      await transporter.sendMail({
-        from: config.smtp.from,
-        to: user.email,
-        subject: 'Your CMUL Life verification code',
-        text: `Your CMUL Life verification code is ${code}. It expires in 10 minutes.`,
-      });
-      sent = true;
+    if (config.resend.apiKey) {
+      try {
+        const resend = new Resend(config.resend.apiKey);
+        const result = await resend.emails.send({
+          from: config.resend.from,
+          to: user.email,
+          subject: 'Your CMUL Life school verification code',
+          text: `Your CMUL Life school verification code is ${code}. It expires in 10 minutes. If you did not request this, you can ignore this email.`,
+          html: `<div style="font-family:Arial,sans-serif;max-width:520px;margin:0 auto;padding:24px;color:#10130f">
+            <h1 style="font-size:22px;margin:0 0 12px">CMUL Life school verification</h1>
+            <p style="font-size:14px;line-height:1.6">Use this code to verify your school email. It expires in 10 minutes.</p>
+            <p style="font-family:monospace;font-size:34px;letter-spacing:8px;font-weight:bold;margin:20px 0">${code}</p>
+            <p style="font-size:12px;line-height:1.6;color:#555">If you did not request this, you can ignore this email. CMUL Life is an unofficial educational game; never send real patient information.</p>
+          </div>`,
+          ...(config.resend.replyTo ? { replyTo: config.resend.replyTo } : {}),
+        });
+        if (result.error) {
+          throw new Error(result.error.message || 'Resend rejected the message');
+        }
+        sent = true;
+      } catch (error) {
+        this.logger.error(`Resend delivery failed: ${(error as Error).message}`);
+        throw new ServiceUnavailableException('Verification email could not be sent right now. Please try again shortly.');
+      }
+    } else if (config.nodeEnv === 'production') {
+      throw new ServiceUnavailableException('Email delivery is not configured. Set RESEND_API_KEY on the API service.');
     } else {
-      this.logger.warn(`SMTP not configured. Dev verification code for ${user.email}: ${code}`);
+      this.logger.warn(`RESEND_API_KEY not configured. Dev verification code for ${user.email}: ${code}`);
     }
     return {
-      sent: sent,
+      sent,
       email: user.email,
-      ...(config.schoolVerificationMode === 'dev' || config.nodeEnv !== 'production' ? { devCode: code } : {}),
+      ...(config.schoolVerificationMode === 'dev' && config.nodeEnv !== 'production' ? { devCode: code } : {}),
     };
   }
 

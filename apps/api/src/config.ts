@@ -42,12 +42,10 @@ export const config = {
   refreshTokenTtl: process.env.REFRESH_TOKEN_TTL ?? '30d',
   schoolEmailDomain: (process.env.SCHOOL_EMAIL_DOMAIN ?? 'cmul.edu.ng').replace(/^@/, ''),
   schoolVerificationMode: process.env.SCHOOL_VERIFICATION_MODE ?? 'dev',
-  smtp: {
-    host: process.env.SMTP_HOST ?? '',
-    port: Number(process.env.SMTP_PORT ?? 587),
-    user: process.env.SMTP_USER ?? '',
-    pass: process.env.SMTP_PASS ?? '',
-    from: process.env.SMTP_FROM ?? 'CMUL Life <no-reply@example.org>',
+  resend: {
+    apiKey: process.env.RESEND_API_KEY ?? '',
+    from: process.env.RESEND_FROM ?? 'CMUL Life <onboarding@resend.dev>',
+    replyTo: process.env.RESEND_REPLY_TO ?? '',
   },
   mongoUri: process.env.MONGODB_URI || '',
   mongoDb: process.env.MONGODB_DB ?? 'cmul_life',

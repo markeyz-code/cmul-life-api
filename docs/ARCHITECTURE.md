@@ -244,6 +244,6 @@ Daily (3) and weekly (2) quests are deterministically picked from templates per 
 3. MBBS is the only programme exposed in the UI; `student.program` exists in the type model for future programmes.
 4. Small-group/mentor features are player social features, not clinical supervision.
 5. The backend uses a generic document repository rather than Mongoose schemas to preserve JSON/Mongo parity; validation lives in services and DTOs.
-6. SMTP is optional. Dev school-email codes are returned to the client and logged; production should configure SMTP and turn off dev code exposure.
+6. Resend email is optional. Dev school-email codes are returned to the client and logged outside production; production uses `RESEND_API_KEY`/`RESEND_FROM` and never returns dev codes.
 7. No real-time voice, file uploads, payments, advertisements, telemedicine or real appointment booking.
 8. Analytics is operational, not clinical research.

@@ -14,7 +14,7 @@ The frontend lives in a separate repository: [markeyz-code/cmul-life-web](https:
 - **50 fictional characters** with deterministic procedural avatars from the shared contract, ambient speech and server-validated conversations.
 - **100 quiz questions**, 7 branching scenarios, 3 clerking cases, 5 OSCE stations, 7 world events and 7 season events.
 - Zero-install JSON storage for development, with optional MongoDB and Redis adapters.
-- Optional SMTP-ready school-email verification using a development code flow.
+- Optional **Resend** school-email verification with a local development code flow.
 - Demo seeding controlled by `SEED_DEMO_PLAYERS`.
 - API e2e, unit and typecheck coverage.
 
@@ -69,9 +69,24 @@ Copy `.env.example` to `.env` and set:
 - `MONGODB_URI` / `MONGODB_DB` — optional durable storage; leave blank to use the JSON store
 - `REDIS_URL` — optional shared cache/Socket.IO adapter
 - `DATA_DIR` — JSON store location if Mongo is not configured
-- `SMTP_*` — optional; school-email verification uses the dev-code flow without SMTP
+- `RESEND_API_KEY` and `RESEND_FROM` — required for real school verification emails (local development can use the dev-code flow)
 
 Storage fallback order: MongoDB when `MONGODB_URI` is set; otherwise JSON in `DATA_DIR`. Redis is optional. On Railway's ephemeral filesystem, configure MongoDB (or attach a Railway volume at `/data`) for durable data.
+
+## School email verification (Resend)
+
+School-email verification uses [Resend](https://resend.com) over its HTTPS API, not SMTP.
+
+```env
+SCHOOL_VERIFICATION_MODE=email
+RESEND_API_KEY=re_your_api_key
+RESEND_FROM="CMUL Life <no-reply@your-verified-domain.example>"
+RESEND_REPLY_TO=privacy@your-domain.example
+```
+
+- Verify the sending domain in Resend before using a custom `RESEND_FROM`. The default `onboarding@resend.dev` sender is only suitable for testing and has delivery restrictions.
+- Local development can use `SCHOOL_VERIFICATION_MODE=dev` with no API key; the code is logged and returned. Production never returns the code.
+- If Resend is not configured in production, the endpoint fails clearly instead of leaking a code.
 
 ## Deploy on Railway
 
@@ -114,8 +129,8 @@ Full supported environment reference:
 | `REDIS_URL` | no | Distributed cache, rate-limit and Socket.IO adapter |
 | `ACCESS_TOKEN_TTL` / `REFRESH_TOKEN_TTL` | no | Defaults `20m` / `30d` |
 | `SCHOOL_EMAIL_DOMAIN` | no | Default `cmul.edu.ng` |
-| `SCHOOL_VERIFICATION_MODE` | no | Default `dev`; configure SMTP for real email delivery |
-| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM` | no | Required only for real school-email delivery |
+| `SCHOOL_VERIFICATION_MODE` | no | Default `dev` for local development; use `email` in production. Production never returns dev codes. |
+| `RESEND_API_KEY`, `RESEND_FROM`, `RESEND_REPLY_TO` | no | Resend API key and verified sender; required for production school-email delivery |
 | `CONTENT_DIR` | no | Auto-detected in the container; leave unset |
 | `LOW_BANDWIDTH_DEFAULT` | no | Default `false`; reserved low-bandwidth preference default |
 | `NODE_ENV` | no | Dockerfile sets `production` |
